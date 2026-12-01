@@ -67,6 +67,151 @@
           ],
           "asDictionary": "false"
         }
+      },
+      {
+        "name": "kommunenummer",
+        "type": "Kommunenummer",
+        "cardinality": "1..*",
+        "description": "nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Inneholder fremtidige, gyldige og utgåtte kommunenummer. Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer",
+          "listedValues": []
+        },
+        "standardType": "kommunenummer"
+      },
+      {
+        "name": "oppdateringsdato",
+        "type": "DateTime",
+        "cardinality": "1",
+        "description": "Tidspunkt for siste endring av stedet eller noen av stedsnavnene i SSR."
+      },
+      {
+        "name": "stedsnavn",
+        "type": "Stedsnavn",
+        "cardinality": "1..*",
+        "description": "Navn som er knyttet til stedet. Et sted kan ha flere navn, for eksempel på norsk, samisk og kvensk, eller et hovednavn og ett eller flere sidenavn.",
+        "attributes": [
+          {
+            "name": "komplettskrivemåte",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "Stedsnavnet slik det skal skrives, i den prioriterte (vedtatte eller godkjente) skrivemåten. Eksempel: «Galdhøpiggen»."
+          },
+          {
+            "name": "språk",
+            "type": "Språk",
+            "cardinality": "1",
+            "description": "Språket navnet tilhører. Stedsnavnloven gir særskilt vern for norske, samiske og kvenske stedsnavn.",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [
+                {
+                  "value": "nor",
+                  "label": "Norsk",
+                  "description": "Norsk stedsnavn (bokmål, nynorsk eller dialektnorm)."
+                },
+                {
+                  "value": "sme",
+                  "label": "Nordsamisk",
+                  "description": "Stedsnavn på nordsamisk."
+                },
+                {
+                  "value": "smj",
+                  "label": "Lulesamisk",
+                  "description": "Stedsnavn på lulesamisk."
+                },
+                {
+                  "value": "sma",
+                  "label": "Sørsamisk",
+                  "description": "Stedsnavn på sørsamisk."
+                },
+                {
+                  "value": "sms",
+                  "label": "Skoltesamisk",
+                  "description": "Stedsnavn på skoltesamisk."
+                },
+                {
+                  "value": "fkv",
+                  "label": "Kvensk",
+                  "description": "Stedsnavn på kvensk."
+                }
+              ],
+              "asDictionary": "false"
+            }
+          },
+          {
+            "name": "navnestatus",
+            "type": "Navnestatus",
+            "cardinality": "1",
+            "description": "Angir navnets rolle for stedet, for eksempel om det er hovednavnet, et sidenavn eller et historisk navn.",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [
+                {
+                  "value": "hovednavn",
+                  "label": "Hovednavn",
+                  "description": "Det primære navnet på stedet på det aktuelle språket."
+                },
+                {
+                  "value": "sidenavn",
+                  "label": "Sidenavn",
+                  "description": "Likestilt alternativt navn på stedet, ofte på et annet språk enn hovednavnet."
+                },
+                {
+                  "value": "undernavn",
+                  "label": "Undernavn",
+                  "description": "Navn på en del av stedet, som ikke er registrert som eget sted."
+                },
+                {
+                  "value": "historisk",
+                  "label": "Historisk",
+                  "description": "Navn som tidligere har vært brukt om stedet, men som ikke lenger er i offisiell bruk."
+                }
+              ],
+              "asDictionary": "false"
+            }
+          },
+          {
+            "name": "skrivemåtestatus",
+            "type": "Skrivemåtestatus",
+            "cardinality": "1",
+            "description": "Angir den formelle statusen til skrivemåten etter stedsnavnloven, for eksempel om den er vedtatt, godkjent eller under behandling.",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [
+                {
+                  "value": "vedtatt",
+                  "label": "Vedtatt",
+                  "description": "Skrivemåten er fastsatt ved vedtak etter stedsnavnloven."
+                },
+                {
+                  "value": "godkjent",
+                  "label": "Godkjent",
+                  "description": "Skrivemåten er godkjent uten formelt enkeltvedtak, for eksempel i forbindelse med kartproduksjon."
+                },
+                {
+                  "value": "samlevedtak",
+                  "label": "Samlevedtak",
+                  "description": "Skrivemåten er fastsatt gjennom et samlevedtak for mange navn samtidig."
+                },
+                {
+                  "value": "uvurdert",
+                  "label": "Uvurdert",
+                  "description": "Skrivemåten er registrert, men ikke vurdert etter stedsnavnloven."
+                },
+                {
+                  "value": "avslått",
+                  "label": "Avslått",
+                  "description": "Skrivemåten er vurdert og avslått, og skal ikke brukes offentlig."
+                }
+              ],
+              "asDictionary": "false"
+            }
+          }
+        ]
       }
     ]
   }
