@@ -3,6 +3,71 @@
     "name": "Sted",
     "description": "Geografisk avgrenset område, objekt eller lokalitet som har ett eller flere stedsnavn registrert i Sentralt stedsnavnregister (SSR).",
     "abstract": false,
-    "attributes": []
+    "attributes": [
+      {
+        "name": "stedsnummer",
+        "type": "Integer",
+        "cardinality": "1",
+        "description": "Unik og varig identifikator for stedet i Sentralt stedsnavnregister (SSR). Nummeret endres ikke selv om navn eller posisjon endres."
+      },
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "cardinality": "1",
+        "description": "Representativt punkt som angir hvor stedet ligger, og hvor stedsnavnet plasseres. For utstrakte steder (f.eks. fjellområder, innsjøer eller elver) er punktet et representativt punkt, ikke en eksakt avgrensning."
+      },
+      {
+        "name": "navneobjekttype",
+        "type": "Navneobjekttype",
+        "cardinality": "1",
+        "description": "Angir hva slags sted navnet knytter seg til, for eksempel by, gård, fjell, innsjø eller elv. Bestemmer også hvordan navnet kan presenteres i kart.",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "by",
+              "label": "By",
+              "description": "Tettbebyggelse med bystatus."
+            },
+            {
+              "value": "tettsted",
+              "label": "Tettsted",
+              "description": "Hussamling med minst 200 bosatte der avstanden mellom husene normalt ikke overstiger 50 meter."
+            },
+            {
+              "value": "gard",
+              "label": "Gård",
+              "description": "Gårdsenhet med eget gårdsnavn, vanligvis knyttet til et gårdsnummer i matrikkelen."
+            },
+            {
+              "value": "fjell",
+              "label": "Fjell",
+              "description": "Markert høyde i terrenget, fjelltopp eller fjellparti."
+            },
+            {
+              "value": "innsjø",
+              "label": "Innsjø",
+              "description": "Stillestående ferskvann, for eksempel vann, tjern eller sjø."
+            },
+            {
+              "value": "elv",
+              "label": "Elv",
+              "description": "Rennende vann av en viss størrelse, inkludert bekker og åer."
+            },
+            {
+              "value": "øy",
+              "label": "Øy",
+              "description": "Landområde omgitt av vann, i sjø eller ferskvann."
+            },
+            {
+              "value": "vik",
+              "label": "Vik",
+              "description": "Innbuktning i kystlinjen eller strandlinjen, mindre enn en fjord."
+            }
+          ],
+          "asDictionary": "false"
+        }
+      }
+    ]
   }
 ]
