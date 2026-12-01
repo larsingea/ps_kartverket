@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Sted",
+    "description": "Geografisk avgrenset område, objekt eller lokalitet som har ett eller flere stedsnavn registrert i Sentralt stedsnavnregister (SSR).",
+    "abstract": false,
+    "attributes": []
+  }
+]
