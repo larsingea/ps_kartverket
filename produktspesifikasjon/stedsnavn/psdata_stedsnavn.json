@@ -144,6 +144,13 @@
         "level": "dataset",
         "levelDescription": "Datamodell (Egen datamodell)"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Stedsnavn for vanlig bruk",
+        "level": "dataset",
+        "levelDescription": "Offisiell SOSI-datamodell «Stedsnavn for vanlig bruk» (versjon 20231001, status gyldig) fra SOSI-modellregisteret. Omfanget dokumenterer den fullstendige applikasjonsmodellen som brukes i Kartverkets leveranser av stedsnavn."
+      }
     }
   ],
   "referenceSystemSection": {
@@ -352,7 +359,7 @@
     "om_produktet": 153,
     "formaal": 38,
     "bruksomraade": 27,
-    "omfang": 27,
+    "omfang": 56,
     "datainnhold_og_struktur": 0,
     "referansesystem": 36,
     "datakvalitet": 86,
@@ -362,7 +369,7 @@
     "leveranse": 52,
     "metadata": 14,
     "tilleggsinformasjon": 24,
-    "datamodell": 550
+    "datamodell": 1915
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
