@@ -1,0 +1,9 @@
+metadataId: 30caed2f-454e-44be-b5cc-26bb5c0110ca
+output_directory: produktspesifikasjon
+product_slug: stedsnavn
+updated: '2026-12-01'
+scopes:
+- name: Stedsnavn
+  url: inputs/stedsnavn/stedsnavn.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
