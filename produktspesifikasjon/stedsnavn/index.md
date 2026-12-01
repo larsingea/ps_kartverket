@@ -131,15 +131,17 @@ Typiske brukere er kommuner, statlige etater, nødetater, kartprodusenter, utvik
 Analyse og presentasjon i GIS-system. Presentasjon av statistikk og analyser. Produksjon av kart og avledede produkter. Grunnlag for kart- og lokasjonstjenester på Internett. Forskning undervisning. Slektsforskning oppslagsregister.
 
 ## Omfang
-Spesifikasjonen har ett omfang som gjelder hele datasettet.
+Spesifikasjonen har to omfang, ett for hver datakilde:
+
+1. **Stedsnavn (forenklet modell)** – en enkel, egendefinert datamodell med objekttypen Sted og datatypen Stedsnavn. Den er laget for å gi en lett tilgjengelig oversikt over datasettet.
+2. **Stedsnavn for vanlig bruk** – den offisielle SOSI-modellen fra SOSI-modellregisteret, med status gyldig. Den beskriver den fullstendige applikasjonsmodellen som ligger til grunn for Kartverkets leveranser.
+
+Ved motstrid mellom de to omfangene gjelder den offisielle SOSI-modellen.
 
 **Geografisk omfang:** Norge – fastlandet og norske havområder. Stedsnavn på Svalbard, Jan Mayen og i bilandene (Bouvetøya, Peter I Øy og Dronning Maud Land) forvaltes av Norsk Polarinstitutt og inngår ikke.
 
-**Innholdsmessig omfang:** Spesifikasjonen dekker steder med posisjon og navneobjekttype, og navnene knyttet til dem med språk, navnestatus og den prioriterte skrivemåten med skrivemåtestatus.
+**Utenfor omfanget** er blant annet:
 
-**Utenfor omfanget** av denne forenklede spesifikasjonen er blant annet:
-
-- alle alternative og historiske skrivemåter for et navn (bare den prioriterte er med),
 - saksbehandlingsinformasjon om navnesaker og vedtak (vedtaksorgan, vedtaksdato, klagebehandling),
 - uttale, kildehenvisninger og merknader,
 - den komplette SSR-modellen, som er tilgjengelig i datasettet «Stedsnavn (komplett SSR)».
@@ -154,6 +156,12 @@ Spesifikasjonen har ett omfang som gjelder hele datasettet.
 **Nivå**: dataset
 
 **Nivåbeskrivelse**: Datamodell (Egen datamodell)
+
+### Stedsnavn for vanlig bruk
+
+**Nivå**: dataset
+
+**Nivåbeskrivelse**: Offisiell SOSI-datamodell «Stedsnavn for vanlig bruk» (versjon 20231001, status gyldig) fra SOSI-modellregisteret. Omfanget dokumenterer den fullstendige applikasjonsmodellen som brukes i Kartverkets leveranser av stedsnavn.
 
 ## Datainnhold og struktur
 Datasettet er organisert rundt ett sentralt begrep: **stedet**. Et sted er det geografiske objektet som navnet viser til – for eksempel en gård, et fjell eller en innsjø – og er uavhengig av hvilket navn eller hvilken skrivemåte som brukes.
@@ -197,6 +205,16 @@ UML-diagram og objektkatalog med alle egenskaper og kodeverdier genereres automa
 
 
 ➡️ [Se full datamodell for omfang "Stedsnavn" (diagram per pakke og objektkatalog)](stedsnavn/objektkatalog.html)
+
+### Datamodell - Stedsnavn for vanlig bruk
+
+
+
+<a href="stedsnavn-for-vanlig-bruk/stedsnavn-for-vanlig-bruk_feature_catalogue.png" title="Klikk for stor visning"><img src="stedsnavn-for-vanlig-bruk/stedsnavn-for-vanlig-bruk_feature_catalogue.png" alt="Datamodell Stedsnavn for vanlig bruk" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Stedsnavn for vanlig bruk" (diagram per pakke og objektkatalog)](stedsnavn-for-vanlig-bruk/objektkatalog.html)
 
 ## Referansesystem
 **Romlig referansesystem:** Primært koordinatsystem for datasettet er EUREF89 UTM sone 32, 2D (EPSG:25832).
