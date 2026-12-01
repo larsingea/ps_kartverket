@@ -7,3 +7,9 @@ scopes:
   url: inputs/stedsnavn/stedsnavn.feature_types.json
   generator: custom
   description: Datamodell (Egen datamodell)
+- name: Stedsnavn for vanlig bruk
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/StedsnavnForVanligBruk-20210101.xml
+  generator: xmi
+  description: Offisiell SOSI-datamodell «Stedsnavn for vanlig bruk» (versjon 20231001, status gyldig) fra SOSI-modellregisteret. Omfanget dokumenterer den fullstendige applikasjonsmodellen som brukes i Kartverkets leveranser av stedsnavn.
+  package: EAPK_FDF80BA0_EAC4_47bb_8BA1_715A9CC6524D
+  package_name: Stedsnavn for vanlig bruk
