@@ -3,7 +3,7 @@
   "title": "N50 Kartdata",
   "format": "text/html",
   "date": {
-    "revision": "2026-10-24"
+    "revision": "2026-12-12"
   },
   "language": "nor",
   "contact": {
@@ -108,16 +108,10 @@
       },
       "geographicDescription": [
         "Norge fastland"
-      ],
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2026-10-24",
-          "endPosition": "2026-10-24"
-        }
-      }
+      ]
     },
     "date": {
-      "revision": "2026-10-24"
+      "revision": "2026-12-12"
     },
     "language": "nor"
   },
@@ -347,18 +341,19 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "Topografisk Norgeskart gråtone WMS",
+          "deliveryMediumName": "Topografisk norgeskart WMTS / cache",
           "deliveryService": {
-            "serviceEndpoint": "https://wms.geonorge.no/skwms1/wms.topograatone?service=wms&request=getcapabilities",
+            "serviceEndpoint": "https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml",
             "serviceProperty": {
-              "type": "Topografisk Norgeskart gråtone WMS",
-              "value": "WMS-tjeneste"
+              "type": "Topografisk norgeskart WMTS / cache",
+              "value": "WMTS-tjeneste"
             }
           }
         },
         "deliveryFormat": [
           {
-            "formatName": "png"
+            "formatName": "OGC WMTS",
+            "version": "1.0.0"
           }
         ],
         "deliveryScope": "Tjeneste"
@@ -388,19 +383,18 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "Topografisk norgeskart WMTS / cache",
+          "deliveryMediumName": "Topografisk Norgeskart gråtone WMS",
           "deliveryService": {
-            "serviceEndpoint": "https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml",
+            "serviceEndpoint": "https://wms.geonorge.no/skwms1/wms.topograatone?service=wms&request=getcapabilities",
             "serviceProperty": {
-              "type": "Topografisk norgeskart WMTS / cache",
-              "value": "WMTS-tjeneste"
+              "type": "Topografisk Norgeskart gråtone WMS",
+              "value": "WMS-tjeneste"
             }
           }
         },
         "deliveryFormat": [
           {
-            "formatName": "OGC WMTS",
-            "version": "1.0.0"
+            "formatName": "png"
           }
         ],
         "deliveryScope": "Tjeneste"
@@ -443,12 +437,50 @@
           }
         ]
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: dgif",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/schema/xsd/INPUT/dgif.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: dgif",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/schema/jsonschema/INPUT/dgif/dgif.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-10-26",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -465,13 +497,17 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://kartverket.no/data/"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/produktark/n50-kartdata"
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 6,
-    "om_produktet": 170,
+    "om_spesifikasjonen": 5,
+    "om_produktet": 168,
     "formaal": 0,
     "bruksomraade": 23,
     "omfang": 24,
@@ -481,10 +517,10 @@
     "datafangst_og_produksjon": 0,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 128,
+    "leveranse": 142,
     "metadata": 12,
-    "tilleggsinformasjon": 24,
-    "datamodell": 34385
+    "tilleggsinformasjon": 26,
+    "datamodell": 36702
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }

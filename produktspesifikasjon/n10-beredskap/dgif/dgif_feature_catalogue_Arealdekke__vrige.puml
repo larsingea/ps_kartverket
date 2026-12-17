@@ -31,21 +31,69 @@ skinparam stereotypeCFontColor #2D201A
 package "Arealdekke_øvrige" {
 
   class Rullebane <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + område [1] : GM_Surface
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + område [0..1] : GM_Surface
   }
 
   class Tregruppe <<featureType>> {
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + posisjon [0..1] : GM_Point
+  }
+
+  class TaxwayAprons <<featureType>> {
     + dgif_FeatureType [1] : CharacterString
     + dgif_FeatureType531 [1] : CharacterString
     + dgif_modificationDateTime [1] : Date
     + dgif_currencyDateTime [1] : Date
     + dgif_sourceIdentifier [1] : CharacterString
-    + posisjon [1] : GM_Point
+  }
+
+  class Runways <<featureType>> {
+    + dgif_FeatureType [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
+    + dgif_modificationDateTime [1] : Date
+    + dgif_currencyDateTime [1] : Date
+    + dgif_sourceIdentifier [1] : CharacterString
+  }
+
+  class Helipads <<featureType>> {
+    + dgif_FeatureType [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
+    + dgif_modificationDateTime [1] : Date
+    + dgif_currencyDateTime [1] : Date
+    + dgif_sourceIdentifier [1] : CharacterString
+  }
+
+  class Lufthavn <<featureType>> {
+    + dgif_FeatureType [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
+    + dgif_modificationDateTime [1] : Date
+    + dgif_currencyDateTime [1] : Date
+    + dgif_sourceIdentifier [1] : CharacterString
+  }
+
+  class RunwayAreas <<featureType>> {
+    + dgif_FeatureType [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
+    + dgif_modificationDateTime [1] : Date
+    + dgif_currencyDateTime [1] : Date
+    + dgif_sourceIdentifier [1] : CharacterString
+  }
+
+  class OffshoreHelipads <<featureType>> {
+    + dgif_FeatureType [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
+    + dgif_modificationDateTime [1] : Date
+    + dgif_currencyDateTime [1] : Date
+    + dgif_sourceIdentifier [1] : CharacterString
   }
 }
 

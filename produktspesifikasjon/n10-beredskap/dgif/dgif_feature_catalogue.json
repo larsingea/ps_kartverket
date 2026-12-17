@@ -39,7 +39,8 @@
               "SOSI_navn": "VERSJONID"
             }
           }
-        ]
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
       },
       {
         "name": "oppdateringsdato",
@@ -113,7 +114,8 @@
               "SOSI_navn": "OBJEKTPEKER"
             }
           }
-        ]
+        ],
+        "typeDescription": "kildehenvisning for det enkelte kartobjekt"
       }
     ],
     "abstract": true,
@@ -199,7 +201,8 @@
               "SOSI_navn": "H-NØYAKTIGHET"
             }
           }
-        ]
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen.\n\nMerknad:\nPosisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI."
       }
     ],
     "abstract": true,
@@ -287,7 +290,8 @@
               "SOSI_navn": "H-NØYAKTIGHET"
             }
           }
-        ]
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen.\n\nMerknad:\nPosisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI."
       }
     ],
     "abstract": true,
@@ -721,36 +725,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -777,43 +886,43 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_inlandWaterType",
         "type": "CharacterString",
         "description": "The type of an inland water based on its principal characteristics.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "vatnLøpenummer",
@@ -837,7 +946,7 @@
         "name": "regulert",
         "type": "Boolean",
         "description": "angir om innsjø er oppdemt/regulert",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "REGULERT"
         }
@@ -850,6 +959,111 @@
         "taggedValues": {
           "SOSI_navn": "LRV"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -869,19 +1083,19 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "treslag",
         "type": "ArealressursTreslag",
         "description": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "kind": "codelist",
           "definition": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær",
@@ -896,24 +1110,129 @@
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -940,36 +1259,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -990,36 +1414,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1046,43 +1575,43 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_aerodromeOfficialName",
         "type": "CharacterString",
         "description": "The primary official name of an aerodrome as designated by an appropriate authority.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_ownerOrOperator",
         "type": "CharacterString",
         "description": "The name or similar designation of the owner or operator of a facility (for example: a warehouse, a store, or an aircraft hangar).",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
@@ -1183,7 +1712,113 @@
               "codeList": "https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse"
             }
           }
-        ]
+        ],
+        "typeDescription": "linjestykke i planet med retning"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -1209,36 +1844,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1259,36 +1999,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1315,36 +2160,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1371,36 +2321,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1427,36 +2482,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1483,31 +2643,31 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
@@ -1640,6 +2800,101 @@
         "taggedValues": {
           "SOSI_navn": "AREAL"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -1659,36 +2914,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1715,31 +3075,31 @@
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "Flate",
         "description": "objektets utstrekning\n\n-- Definition --\narea over which an object extends",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "Flate"
         }
@@ -1748,7 +3108,7 @@
         "name": "arealtype",
         "type": "ArealressursArealtype",
         "description": "hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning\n\n-- Definition --\nmain categorization according to criteria for vegetation, natural drainage and cultural impact",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "ARTYPE"
         }
@@ -1757,7 +3117,7 @@
         "name": "skogbonitet",
         "type": "ArealressursSkogbonitet",
         "description": "inndeling etter arealets evne til å produsere trevirke\n\n-- Definition --\ncategorization according to the ability of the area to produce wood",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "ARSKOGBON"
         }
@@ -1766,7 +3126,7 @@
         "name": "treslag",
         "type": "ArealressursTreslag",
         "description": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær\n\n-- Definition --\ncategorization according to the distribution of crown cover between coniferous and deciduous trees",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "kind": "codelist",
           "definition": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær",
@@ -1781,13 +3141,13 @@
         "name": "jordbruk",
         "type": "ArealressursJordbruk",
         "description": "Temaet ’Jordbruk’ dekker samme geografiske område som klasse 20 (Jordbruk) i temaet ’Arealtype’. Temaet er basert på AR5. Egenskapsverdiene er numeriske.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "vegetasjonsdekke",
         "type": "ArealressursVegetasjonsdekke",
         "description": "informasjon om vegetasjonsdekkets frodighet på snaumark\n\n-- Definition --\ninformation concerning the lushness of the vegetation cover on bare land",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "ARVEGET"
         }
@@ -1796,16 +3156,116 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "kartstandard",
         "type": "ArealressursKartstandard",
         "description": "informasjon om hvilket klassifikasjonssystem som er brukt\n\n-- Definition --\ninformation concerning which classification system has been used",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "ARKARTSTD"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -1887,36 +3347,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -1943,43 +3508,43 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "arealtype",
         "type": "ArealressursArealtype",
         "description": "hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursarealtype"
         },
@@ -1991,7 +3556,7 @@
         "name": "treslag",
         "type": "ArealressursTreslag",
         "description": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "kind": "codelist",
           "definition": "inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær",
@@ -2006,7 +3571,7 @@
         "name": "skogbonitet",
         "type": "ArealressursSkogbonitet",
         "description": "inndeling etter arealets evne til å produsere trevirke",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursskogbonitet"
         },
@@ -2018,7 +3583,7 @@
         "name": "grunnforhold",
         "type": "ArealressursGrunnforhold",
         "description": "inndeling etter tjukkelse, type og fordeling av jorddekket",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursgrunnforhold"
         },
@@ -2030,7 +3595,7 @@
         "name": "klassifiseringsmetode",
         "type": "Klassifiseringsmetode",
         "description": "metode for klassifisering av areal",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "valueDomain": {
           "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/klassifiseringsmetode"
         },
@@ -2042,10 +3607,105 @@
         "name": "verifiseringsdato",
         "type": "Date",
         "description": "dato når dataene er fastslått å være i samsvar med virkeligheten.",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "VERIFISERINGSDATO"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -2065,36 +3725,141 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
         "cardinality": "1"
       }
     ],
@@ -2121,31 +3886,31 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
@@ -2269,6 +4034,101 @@
         "taggedValues": {
           "SOSI_navn": "AREAL"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -2288,37 +4148,142 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning\n\n-- Definition --\narea over which an object extends",
         "cardinality": "0..1"
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -2338,37 +4303,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_inlandWaterType",
         "type": "CharacterString",
         "description": "The type of an inland water based on its principal characteristics.\nIWT1 = lake\nIWT4 = Reservoir",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
@@ -2449,6 +4414,111 @@
         "taggedValues": {
           "SOSI_navn": "AREALNEDBØRFELT"
         }
+      },
+      {
+        "name": "arealbrukhav",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukhavkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbrukkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandhovedklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealbruklandunderklasse",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekke",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "arealdekkeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "fremkommelighet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforhold",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnforholdkode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "grunnkartkilde",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "kommunenummer",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypekode",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva1",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva2",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "okosystemtypeniva3",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitet",
+        "type": "String",
+        "cardinality": "1"
+      },
+      {
+        "name": "skogbonitetkode",
+        "type": "String",
+        "cardinality": "1"
       }
     ],
     "abstract": false,
@@ -2468,37 +4538,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "område",
         "type": "GM_Surface",
         "description": "objektets utstrekning",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2524,37 +4594,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "posisjon",
         "type": "GM_Point",
         "description": "sted som objektet eksisterer på",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2567,8 +4637,8 @@
     "package": "Arealdekke_øvrige"
   },
   {
-    "name": "KonnekteringVann",
-    "description": "kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp\n\n*Kriterier:*\nBenyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.\n\nMerknad:\nKonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.",
+    "name": "TaxwayAprons",
+    "description": "",
     "attributes": [
       {
         "name": "dgif_FeatureType",
@@ -2599,12 +4669,264 @@
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
         "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "Runways",
+    "description": "",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "Helipads",
+    "description": "",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "Lufthavn",
+    "description": "",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "RunwayAreas",
+    "description": "",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "OffshoreHelipads",
+    "description": "",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Arealdekke_øvrige"
+  },
+  {
+    "name": "KonnekteringVann",
+    "description": "kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp\n\n*Kriterier:*\nBenyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.\n\nMerknad:\nKonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.",
+    "attributes": [
+      {
+        "name": "dgif_FeatureType",
+        "type": "CharacterString",
+        "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "dgif_FeatureType531",
+        "type": "CharacterString",
+        "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "dgif_modificationDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "dgif_currencyDateTime",
+        "type": "Date",
+        "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "dgif_sourceIdentifier",
+        "type": "CharacterString",
+        "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
+        "cardinality": "0..1"
       },
       {
         "name": "senterlinje",
         "type": "GM_Curve",
         "description": "fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2624,43 +4946,43 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "senterlinje",
         "type": "GM_Curve",
         "description": "forløp som følger objektets sentrale del",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "vannbredde",
         "type": "VannBredde",
         "description": "grov klassifikasjon av vassdrag etter gjennomsnittelig bredde over lengre strekninger",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2680,37 +5002,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "grense",
         "type": "GM_Curve",
         "description": "forløp som følger overgang mellom ulike fenomener",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2730,37 +5052,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "senterlinje",
         "type": "GM_Curve",
         "description": "Fiktiv senterlinje i innsjø",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2780,37 +5102,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "posisjon",
         "type": "GM_Point",
         "description": "sted som objektet eksisterer på",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2830,43 +5152,43 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "posisjon",
         "type": "GM_Point",
         "description": "sted som objektet eksisterer på",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "retning",
         "type": "Retning",
         "description": "linjestykke i planet med retning",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "attributes": [
           {
             "name": "retningsverdi",
@@ -2901,7 +5223,8 @@
               "codeList": "https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse"
             }
           }
-        ]
+        ],
+        "typeDescription": "linjestykke i planet med retning"
       }
     ],
     "abstract": false,
@@ -2921,37 +5244,37 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "grense",
         "type": "GM_Curve",
         "description": "forløp som følger overgang mellom ulike fenomener",
-        "cardinality": "1"
+        "cardinality": "0..1"
       }
     ],
     "abstract": false,
@@ -2971,25 +5294,25 @@
         "name": "dgif_FeatureType",
         "type": "CharacterString",
         "description": "Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_modificationDateTime",
         "type": "Date",
         "description": "The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "dgif_sourceIdentifier",
         "type": "CharacterString",
         "description": "The identifier of the source data set that was used to define the digital representation of the feature or data set.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "senterlinje",
@@ -3004,13 +5327,13 @@
         "name": "dgif_currencyDateTime",
         "type": "Date",
         "description": "The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.",
-        "cardinality": "1"
+        "cardinality": "0..1"
       },
       {
         "name": "vannBredde",
         "type": "VannBredde",
         "description": "gir informasjon om hvordan elv/bekk og kanal/grøft grovt er klassifisert etter bredde\n\n-- Definition --\ngives information about how a river/brook and a channel/trench are classified according to width",
-        "cardinality": "1",
+        "cardinality": "0..1",
         "taggedValues": {
           "SOSI_navn": "VANNBR"
         }
@@ -3337,7 +5660,8 @@
               "SOSI_navn": "TILGJENGELIGHET"
             }
           }
-        ]
+        ],
+        "typeDescription": "informasjon om hytter i form av identifikasjon, betjeningsgrad og eier\n\n\n-- Definition - -\ninformation about cabins in the form of identification, service level and owner"
       }
     ],
     "abstract": false,
@@ -4768,7 +7092,8 @@
               "codeList": "https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse"
             }
           }
-        ]
+        ],
+        "typeDescription": "linjestykke i planet med retning"
       }
     ],
     "abstract": false,
@@ -5616,7 +7941,7 @@
         "cardinality": "1"
       },
       {
-        "name": "dgif_FeatyreType531",
+        "name": "dgif_FeatureType531",
         "type": "CharacterString",
         "description": "531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.",
         "cardinality": "1"
@@ -5912,7 +8237,8 @@
               "codeList": "https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse"
             }
           }
-        ]
+        ],
+        "typeDescription": "linjestykke i planet med retning"
       }
     ],
     "abstract": false,
@@ -14955,7 +17281,8 @@
               "codeList": "https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse"
             }
           }
-        ]
+        ],
+        "typeDescription": "linjestykke i planet med retning"
       },
       {
         "name": "fylkesnummer",
@@ -15196,7 +17523,8 @@
               "NVDB_ID": "11277"
             }
           }
-        ]
+        ],
+        "typeDescription": "definerer hvilke deler av vegnettet som forvaltningsmessig hører sammen."
       },
       {
         "name": "adressenavn",
@@ -15379,7 +17707,8 @@
               "SOSI_navn": "JERNBANESTATUS"
             }
           }
-        ]
+        ],
+        "typeDescription": "beskrivelse av jernbanen."
       },
       {
         "name": "medium",
@@ -15493,7 +17822,8 @@
                   "SOSI_navn": "TRØST"
                 }
               }
-            ]
+            ],
+            "typeDescription": "tekstens referansepunkt er det stedet på teksten  som en tekstplassering refererer seg til. Hvis teksten består av flere linjer er det fremdeles referert ut fra første del av strengen (dvs i første linje).\nMerknad: Hvis ikke andre verdier er oppgitt, er default plassering av TREF som følger:\nTRNORD = 1, TRØST = 0, dvs nedre venstre punkt til første bokstav."
           },
           {
             "name": "tegnavstand",
@@ -15537,7 +17867,8 @@
               "SOSI_navn": "REFMSTK"
             }
           }
-        ]
+        ],
+        "typeDescription": "presentasjonsegenskaper knyttet til tekst"
       },
       {
         "name": "fulltekst",

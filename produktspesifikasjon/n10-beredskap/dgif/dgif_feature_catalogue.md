@@ -1477,36 +1477,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -1654,43 +1780,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />inland<wbr />Water<wbr />Type</td>
       <td>The type of an inland water based on its principal characteristics.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vatn<wbr />Løpenummer</td>
@@ -1708,13 +1834,139 @@ Egenskaper
       <td>regulert</td>
       <td>angir om innsjø er oppdemt/regulert</td>
       <td>Boolean</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>laveste<wbr />Regulerte<wbr />Vannstand</td>
       <td>laveste regulerte vannstand - LRV</td>
       <td>Integer</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -1858,42 +2110,168 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2041,36 +2419,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2215,36 +2719,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2392,43 +3022,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />aerodrome<wbr />Official<wbr />Name</td>
       <td>The primary official name of an aerodrome as designated by an appropriate authority.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />owner<wbr />Or<wbr />Operator</td>
       <td>The name or similar designation of the owner or operator of a facility (for example: a warehouse, a store, or an aircraft hangar).</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -2488,6 +3118,132 @@ Egenskaper
       <td>- retningsreferanse</td>
       <td>referansesystem for retning</td>
       <td><a href="#kodeliste-retningsreferanse">Retningsreferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2635,36 +3391,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2809,36 +3691,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2986,36 +3994,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3163,36 +4297,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3340,36 +4600,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3517,31 +4903,31 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -3626,6 +5012,120 @@ Egenskaper
       <td>beregnet areal for området oppgitt i kvadratmeter<br /><br />-- Definition --<br />estimated acreage for the area stated in square metres</td>
       <td>Real</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -3769,36 +5269,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3946,72 +5572,192 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
       <td>Flate</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>arealtype</td>
       <td>hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning<br /><br />-- Definition --<br />main categorization according to criteria for vegetation, natural drainage and cultural impact</td>
       <td>Arealressurs<wbr />Arealtype</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>skogbonitet</td>
       <td>inndeling etter arealets evne til å produsere trevirke<br /><br />-- Definition --<br />categorization according to the ability of the area to produce wood</td>
       <td>Arealressurs<wbr />Skogbonitet</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær<br /><br />-- Definition --<br />categorization according to the distribution of crown cover between coniferous and deciduous trees</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>jordbruk</td>
       <td>Temaet ’Jordbruk’ dekker samme geografiske område som klasse 20 (Jordbruk) i temaet ’Arealtype’. Temaet er basert på AR5. Egenskapsverdiene er numeriske.</td>
       <td>Arealressurs<wbr />Jordbruk</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vegetasjonsdekke</td>
       <td>informasjon om vegetasjonsdekkets frodighet på snaumark<br /><br />-- Definition --<br />information concerning the lushness of the vegetation cover on bare land</td>
       <td>Arealressurs<wbr />Vegetasjonsdekke</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>kartstandard</td>
       <td>informasjon om hvilket klassifikasjonssystem som er brukt<br /><br />-- Definition --<br />information concerning which classification system has been used</td>
       <td>Arealressurs<wbr />Kartstandard</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4336,36 +6082,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4513,72 +6385,186 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>arealtype</td>
       <td>hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning</td>
       <td><a href="#kodeliste-arealressursarealtype">Arealressurs<wbr />Arealtype</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>skogbonitet</td>
       <td>inndeling etter arealets evne til å produsere trevirke</td>
       <td><a href="#kodeliste-arealressursskogbonitet">Arealressurs<wbr />Skogbonitet</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>grunnforhold</td>
       <td>inndeling etter tjukkelse, type og fordeling av jorddekket</td>
       <td><a href="#kodeliste-arealressursgrunnforhold">Arealressurs<wbr />Grunnforhold</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>klassifiseringsmetode</td>
       <td>metode for klassifisering av areal</td>
       <td><a href="#kodeliste-klassifiseringsmetode">Klassifiseringsmetode</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>verifiseringsdato</td>
       <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
       <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4717,36 +6703,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4894,31 +7006,31 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -4997,6 +7109,120 @@ Egenskaper
       <td>beregnet areal for området oppgitt i kvadratmeter<br /><br />-- Definition --<br />estimated acreage for the area stated in square metres</td>
       <td>Real</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -5140,37 +7366,163 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
       <td>GM_<wbr />Surface</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -5314,37 +7666,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />inland<wbr />Water<wbr />Type</td>
       <td>The type of an inland water based on its principal characteristics.<br />IWT1 = lake<br />IWT4 = Reservoir</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -5399,6 +7751,132 @@ Egenskaper
       <td>areal av det nedbørfelt som drenerer til et punkt eller linje<br /><br />-- Definition --<br />area of the ??watershed/catchment basin which drains towards a point or line</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -5542,37 +8020,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -5719,37 +8197,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -5873,9 +8351,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### KonnekteringVann
-
-kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp<br /><br />*Kriterier:*<br />Benyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.<br /><br />Merknad:<br />KonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.
+#### TaxwayAprons
 
 Egenskaper
 
@@ -5919,11 +8395,295 @@ Egenskaper
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
+  </tbody>
+</table>
+
+#### Runways
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Helipads
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Lufthavn
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### RunwayAreas
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### OffshoreHelipads
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### KonnekteringVann
+
+kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp<br /><br />*Kriterier:*<br />Benyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.<br /><br />Merknad:<br />KonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
     <tr>
       <td>senterlinje</td>
       <td>fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6067,43 +8827,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
       <td>forløp som følger objektets sentrale del</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vannbredde</td>
       <td>grov klassifikasjon av vassdrag etter gjennomsnittelig bredde over lengre strekninger</td>
       <td>Vann<wbr />Bredde</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6247,37 +9007,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>grense</td>
       <td>forløp som følger overgang mellom ulike fenomener</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6421,37 +9181,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
       <td>Fiktiv senterlinje i innsjø</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6595,37 +9355,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6769,43 +9529,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>retning</td>
       <td>linjestykke i planet med retning</td>
       <td>Retning<br />(datatype)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>- retningsverdi</td>
@@ -6967,37 +9727,37 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>grense</td>
       <td>forløp som følger overgang mellom ulike fenomener</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -7141,25 +9901,25 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
@@ -7171,13 +9931,13 @@ Egenskaper
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vann<wbr />Bredde</td>
       <td>gir informasjon om hvordan elv/bekk og kanal/grøft grovt er klassifisert etter bredde<br /><br />-- Definition --<br />gives information about how a river/brook and a channel/trench are classified according to width</td>
       <td>Vann<wbr />Bredde</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -14376,7 +17136,7 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>dgif_<wbr />Featyre<wbr />Type531</td>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
       <td>1</td>

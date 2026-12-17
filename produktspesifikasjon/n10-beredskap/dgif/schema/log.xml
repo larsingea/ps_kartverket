@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?><ShapeChangeResult xmlns="http://www.interactive-instruments.de/ShapeChange/Result" xmlns:r="http://www.interactive-instruments.de/ShapeChange/Result" config="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/n10-beredskap/dgif/schema/shapechange-config.xml" end="Thu Dec 17 15:24:58 UTC 2026" resultCode="0" start="Thu Dec 17 15:24:50 UTC 2026" version="4.0.0">
+  <Messages>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: START ----------"/>
+    <Info message="Validating input parameters."/>
+    <Info message="Validation of input parameters completed."/>
+    <Info message="Validating log parameters."/>
+    <Info message="Validation of log parameters completed."/>
+    <ProcessFlowInfo message="--- Validating target with @class 'de.interactive_instruments.shapechange.core.target.xmlschema.XmlSchema' and @inputs 'INPUT' ..."/>
+    <ProcessFlowInfo message="--- Validating target with @class 'de.interactive_instruments.shapechange.core.target.json.JsonSchemaTarget' and @inputs 'INPUT' ..."/>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: COMPLETE ----------"/>
+    <Warning message="The type 'featureFunction' of property 'Hospitals.dgif_featureFunction' was not found.">
+      <Detail message="Context: Property 'dgif::POI::Hospitals::dgif_featureFunction'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursNaturgrunnlagForJordbruk' of property 'Samferdsel.naturgrunnlagForJordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::naturgrunnlagForJordbruk'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursDyrkbarjord' of property 'Samferdsel.dyrkbarjord' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::dyrkbarjord'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursVegetasjonsdekke' of property 'Samferdsel.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::vegetasjonsdekke'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursGruppertEnkel' of property 'Samferdsel.arealressursGruppertEnkel' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::arealressursGruppertEnkel'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursGruppertVanlig' of property 'Samferdsel.arealressursGruppertVanlig' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::arealressursGruppertVanlig'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursKartstandard' of property 'Samferdsel.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::kartstandard'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursJordbruk' of property 'Snaumark.jordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::jordbruk'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursVegetasjonsdekke' of property 'Snaumark.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::vegetasjonsdekke'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursKartstandard' of property 'Snaumark.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::kartstandard'"/>
+    </Warning>
+    <Warning message="Restriction of property 'verifiseringsdato' in class 'Innmarksbeite' from supertype 'Fellesegenskaper'."/>
+    <Warning message="The type 'ArealressursNaturgrunnlagForJordbruk' of property 'Jordbruk.naturgrunnlagForJordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::naturgrunnlagForJordbruk'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursDyrkbarjord' of property 'Jordbruk.dyrkbarjord' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::dyrkbarjord'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursVegetasjonsdekke' of property 'Jordbruk.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::vegetasjonsdekke'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursGruppertEnkel' of property 'Jordbruk.arealressursGruppertEnkel' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::arealressursGruppertEnkel'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursGruppertVanlig' of property 'Jordbruk.arealressursGruppertVanlig' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::arealressursGruppertVanlig'"/>
+    </Warning>
+    <Warning message="The type 'ArealressursKartstandard' of property 'Jordbruk.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::kartstandard'"/>
+    </Warning>
+    <Warning message="The type 'ChracterString' of property 'Teiggrensepunkt.dgif_sourceIdentifier' was not found.">
+      <Detail message="Context: Property 'dgif::Administrative_områder::Teiggrensepunkt::dgif_sourceIdentifier'"/>
+    </Warning>
+    <Warning message="The class 'Tank' is modelled as a feature type, object type, data type, mixin, or union, but has more than one supertype of the same kind. Some targets (e.g. the XmlSchema target) ignore all but one (arbitrary) supertype.">
+      <Detail message="Context: Class 'dgif::Byg_og_anlegg::Tank'"/>
+    </Warning>
+    <Warning message="The type 'int' of property 'Parkeringsområde.dgif_modificationDateTime' was not found.">
+      <Detail message="Context: Property 'dgif::Byg_og_anlegg::Parkeringsområde::dgif_modificationDateTime'"/>
+    </Warning>
+    <Warning message="The type 'int' of property 'Parkeringsområde.dgif_currencyDateTime' was not found.">
+      <Detail message="Context: Property 'dgif::Byg_og_anlegg::Parkeringsområde::dgif_currencyDateTime'"/>
+    </Warning>
+    <ProcessFlowInfo message="Application schema found, package name: 'dgif', target namespace: 'https://skjema.geonorge.no/SOSI/produktspesifikasjon/n10-beredskap/dgif/1.0'"/>
+    <ProcessFlowInfo message="Now processing target 'XML Schema' for input 'INPUT'."/>
+    <Error message="The type 'featureFunction' of property 'Hospitals.dgif_featureFunction' was not found.">
+      <Detail message="Context: Property 'dgif::POI::Hospitals::dgif_featureFunction'"/>
+    </Error>
+    <Error message="The type 'ArealressursNaturgrunnlagForJordbruk' of property 'Jordbruk.naturgrunnlagForJordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::naturgrunnlagForJordbruk'"/>
+    </Error>
+    <Error message="The type 'ArealressursDyrkbarjord' of property 'Jordbruk.dyrkbarjord' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::dyrkbarjord'"/>
+    </Error>
+    <Error message="The type 'ArealressursVegetasjonsdekke' of property 'Jordbruk.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::vegetasjonsdekke'"/>
+    </Error>
+    <Error message="The type 'ArealressursGruppertEnkel' of property 'Jordbruk.arealressursGruppertEnkel' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::arealressursGruppertEnkel'"/>
+    </Error>
+    <Error message="The type 'ArealressursGruppertVanlig' of property 'Jordbruk.arealressursGruppertVanlig' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::arealressursGruppertVanlig'"/>
+    </Error>
+    <Error message="The type 'ArealressursKartstandard' of property 'Jordbruk.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Jordbruk::kartstandard'"/>
+    </Error>
+    <Error message="The type 'int' of property 'Parkeringsområde.dgif_modificationDateTime' was not found.">
+      <Detail message="Context: Property 'dgif::Byg_og_anlegg::Parkeringsområde::dgif_modificationDateTime'"/>
+    </Error>
+    <Error message="The type 'int' of property 'Parkeringsområde.dgif_currencyDateTime' was not found.">
+      <Detail message="Context: Property 'dgif::Byg_og_anlegg::Parkeringsområde::dgif_currencyDateTime'"/>
+    </Error>
+    <Error message="The type 'ArealressursNaturgrunnlagForJordbruk' of property 'Samferdsel.naturgrunnlagForJordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::naturgrunnlagForJordbruk'"/>
+    </Error>
+    <Error message="The type 'ArealressursDyrkbarjord' of property 'Samferdsel.dyrkbarjord' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::dyrkbarjord'"/>
+    </Error>
+    <Error message="The type 'ArealressursVegetasjonsdekke' of property 'Samferdsel.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::vegetasjonsdekke'"/>
+    </Error>
+    <Error message="The type 'ArealressursGruppertEnkel' of property 'Samferdsel.arealressursGruppertEnkel' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::arealressursGruppertEnkel'"/>
+    </Error>
+    <Error message="The type 'ArealressursGruppertVanlig' of property 'Samferdsel.arealressursGruppertVanlig' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::arealressursGruppertVanlig'"/>
+    </Error>
+    <Error message="The type 'ArealressursKartstandard' of property 'Samferdsel.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Samferdsel::kartstandard'"/>
+    </Error>
+    <Error message="The type 'ArealressursJordbruk' of property 'Snaumark.jordbruk' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::jordbruk'"/>
+    </Error>
+    <Error message="The type 'ArealressursVegetasjonsdekke' of property 'Snaumark.vegetasjonsdekke' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::vegetasjonsdekke'"/>
+    </Error>
+    <Error message="The type 'ArealressursKartstandard' of property 'Snaumark.kartstandard' was not found.">
+      <Detail message="Context: Property 'dgif::Arealdekke::Snaumark::kartstandard'"/>
+    </Error>
+    <Error message="The type 'ChracterString' of property 'Teiggrensepunkt.dgif_sourceIdentifier' was not found.">
+      <Detail message="Context: Property 'dgif::Administrative_områder::Teiggrensepunkt::dgif_sourceIdentifier'"/>
+    </Error>
+    <ProcessFlowInfo message="Executed target class 'de.interactive_instruments.shapechange.core.target.xmlschema.XmlSchema' for input ID: 'INPUT'.&#10;-------------------------------------------------"/>
+    <ProcessFlowInfo message="Application schema found, package name: 'dgif', target namespace: 'https://skjema.geonorge.no/SOSI/produktspesifikasjon/n10-beredskap/dgif/1.0'"/>
+    <ProcessFlowInfo message="Now processing target 'JSON Schema' for input 'INPUT'."/>
+    <Info message="Type 'CharacterString' has been mapped to 'string', as defined by the configuration."/>
+    <Warning message="JSON Schema definition for type 'featureFunction' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursNaturgrunnlagForJordbruk' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursDyrkbarjord' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursVegetasjonsdekke' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursGruppertEnkel' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursGruppertVanlig' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursKartstandard' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'int' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ArealressursJordbruk' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="JSON Schema definition for type 'ChracterString' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <ProcessFlowInfo message="Executed target class 'de.interactive_instruments.shapechange.core.target.json.JsonSchemaTarget' for input ID: 'INPUT'.&#10;-------------------------------------------------"/>
+  </Messages>
+  <Results>
+    <Result href="file:/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/n10-beredskap/dgif/schema/xsd/INPUT/dgif.xsd" scope="https://skjema.geonorge.no/SOSI/produktspesifikasjon/n10-beredskap/dgif/1.0" target="XML Schema">dgif.xsd</Result>
+    <Result href="file:/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/n10-beredskap/dgif/schema/jsonschema/INPUT/dgif/dgif.json" target="JSON Schema">dgif.json</Result>
+  </Results>
+</ShapeChangeResult>

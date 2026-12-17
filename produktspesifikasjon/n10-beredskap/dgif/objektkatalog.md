@@ -10,564 +10,7 @@
 
 <a href="dgif_feature_catalogue_Administrative_omr_der.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Administrative_omr_der.png" alt="Datamodell DGIF - Administrative_områder" style="max-width: 100%; height: auto;" /></a>
 
-#### Pakke: Arealdekke
-
-<a href="dgif_feature_catalogue_Arealdekke.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Arealdekke.png" alt="Datamodell DGIF - Arealdekke" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Arealdekke_øvrige
-
-<a href="dgif_feature_catalogue_Arealdekke__vrige.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Arealdekke__vrige.png" alt="Datamodell DGIF - Arealdekke_øvrige" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Byg_og_anlegg
-
-<a href="dgif_feature_catalogue_Byg_og_anlegg.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Byg_og_anlegg.png" alt="Datamodell DGIF - Byg_og_anlegg" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Bygninger
-
-<a href="dgif_feature_catalogue_Bygninger.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Bygninger.png" alt="Datamodell DGIF - Bygninger" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Generelle typer
-
-<a href="dgif_feature_catalogue_Generelle_typer.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Generelle_typer.png" alt="Datamodell DGIF - Generelle typer" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Hydrografi
-
-<a href="dgif_feature_catalogue_Hydrografi.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Hydrografi.png" alt="Datamodell DGIF - Hydrografi" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Høyde
-
-<a href="dgif_feature_catalogue_H_yde.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_H_yde.png" alt="Datamodell DGIF - Høyde" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Interessepunkt (POI)
-
-<a href="dgif_feature_catalogue_Interessepunkt_POI.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Interessepunkt_POI.png" alt="Datamodell DGIF - Interessepunkt (POI)" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: POI
-
-<a href="dgif_feature_catalogue_POI.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_POI.png" alt="Datamodell DGIF - POI" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Restriksjonsområder
-
-<a href="dgif_feature_catalogue_Restriksjonsomr_der.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Restriksjonsomr_der.png" alt="Datamodell DGIF - Restriksjonsområder" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Samferdsel
-
-<a href="dgif_feature_catalogue_Samferdsel.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Samferdsel.png" alt="Datamodell DGIF - Samferdsel" style="max-width: 100%; height: auto;" /></a>
-
-#### Pakke: Stedsnavn
-
-<a href="dgif_feature_catalogue_Stedsnavn.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Stedsnavn.png" alt="Datamodell DGIF - Stedsnavn" style="max-width: 100%; height: auto;" /></a>
-
-#### Komplett diagram
-
-<a href="dgif_feature_catalogue.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue.png" alt="Datamodell DGIF" style="max-width: 100%; height: auto;" /></a>
-
-#### Fellesegenskaper (abstrakt)
-
-abstrakt objekttype som bærer sentrale egenskaper som er anbefalt for bruk i produktspesifikasjoner.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-#### KvalitetPåkrevd (abstrakt)
-
-abstrakt objekttype med påkrevet kvalitetsangivelse
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-Fellesegenskaper
-
-#### KvalitetOpsjonell (abstrakt)
-
-abstrakt objekttype med valgfri kvalitetsangivelse
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-Fellesegenskaper
-
-#### Konnekteringspunkt
-
-punkter for temaene kraftlinjer, veger, stier, bygninger, jernbane, elver, innsjøkontur og enkelte midtlinjer for innsjøer og elver som krysser riksgrensen mellom Norge og Sverige.<br /><br />Merknad:  Dataene for de respektive landene kan da settes sammen slik at man får et godt kartbilde. Det er de nasjonale kartverkene i Sverige og Norge som vedlikeholder datasettet. Kilde for endringer er fotogrammetrisk konstruksjon og digitalisering fra ortofoto.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>posisjon</td>
-      <td>konnekteringspunktets posisjon</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Teiggrensepunkt
+##### Teiggrensepunkt
 
 koordinatbestemt punkt som er påvist, beskrevet og/eller markert spesielt i den geografiske avgrensinga av teigen
 
@@ -753,7 +196,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Fylke
+##### Fylke
 
 administrativ inndeling av nasjonen på regionalt nivå<br /><br />Merknad: Tilsvarer NUTS 3 på internasjonalt statistisk nivå
 
@@ -960,7 +403,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Grense – rolle: avgrensesAvGrense – kardinalitet: 0..*
 
-#### Kommune
+##### Kommune
 
 inndeling i administrative og politiske enheter innenfor fylket<br /><br />Merknad: Tilsvarer NUTS 5 og LAU 2 på internasjonalt statistisk nivå
 
@@ -1173,7 +616,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Grense – rolle: avgrensesAvGrense – kardinalitet: 0..*
 
-#### Grense
+##### Grense
 
 Generell avgrensingslinje
 
@@ -1365,7 +808,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Grunnlinjepunkt
+##### Grunnlinjepunkt
 
 knekkpunkt på grunnlinjen
 
@@ -1521,7 +964,109 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### IdrettsOmr
+##### <a id="kodeliste-grensepunkttype"></a>«CodeList» Grensepunkttype
+
+**Definisjon:** Angivelse av hva slags grensemerke som er brukt i terrenget.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/grensepunkttype">https://register.geonorge.no/sosi-kodelister/kartdata/grensepunkttype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-fylkesnummer"></a>«CodeList» Fylkesnummer
+
+**Definisjon:** nummerering av fylker
+
+Merknad: Inneholder fremtidige, gyldige og utgåtte nummer. Fylket skal alltid ha 2 sifre, dvs. eventuelt med ledende null.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-kommunenummer"></a>«CodeList» Kommunenummer
+
+**Definisjon:** nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre
+
+Merknad 1: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.
+
+Merknad 2: Modelleringsverktøyet Enterprise Architect håndterer ikke samiske tegn eller tankestrek. Det betyr at det vil forekomme avvik mellom definisjonene i denne lista i SOSI modellregister og definisjonene i offisielt standarddokument.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-typeavgrensning"></a>«CodeList» TypeAvgrensning
+
+**Definisjon:** oversikt over ulike typer avgrensingslinjer.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-avgrensning">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-avgrensning</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Arealdekke
+
+<a href="dgif_feature_catalogue_Arealdekke.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Arealdekke.png" alt="Datamodell DGIF - Arealdekke" style="max-width: 100%; height: auto;" /></a>
+
+##### IdrettsOmr
 
 område hvor det utøves sport og idrett<br /><br />*Kriterier:*<br />Idrettsplass større enn 400 m² og bredere enn 5 meter skal med i N10 Beredskap. For motorsportanlegg se SpesiellDetalj.
 
@@ -1541,36 +1086,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -1698,7 +1369,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Innsjø
+##### Innsjø
 
 en ferskvannsflate som ikke er renndende vann<br /><br />*Kriterier:*<br />Innsjøer og øyer over 100 m² og bredere enn 3 meter skal med i N10 Beredskap. Øyer i innsjø som er større enn 100 m² og bredere enn 3 meter skal med i N10 Beredskap. Innsjøer over 2 500 m² skal være påført løpenummer for innsjø (vatnLøpenummer). For alle oppdemte og regulerte innsjøer der reguleringen er i drift kodes innsjøen med egenskapen Regulert. Det skal tilstrebes at alle innsjøer skal ha egenskapen høyde. Høyden skal angis i hele meter.
 
@@ -1718,43 +1389,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />inland<wbr />Water<wbr />Type</td>
       <td>The type of an inland water based on its principal characteristics.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vatn<wbr />Løpenummer</td>
@@ -1772,13 +1443,139 @@ Egenskaper
       <td>regulert</td>
       <td>angir om innsjø er oppdemt/regulert</td>
       <td>Boolean</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>laveste<wbr />Regulerte<wbr />Vannstand</td>
       <td>laveste regulerte vannstand - LRV</td>
       <td>Integer</td>
       <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
@@ -1902,7 +1699,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Skog
+##### Skog
 
 Skog, delt inn i barskog, lauvskog og blandingsskog<br /><br />*Kriterier:*<br />Skogområder som er større enn 800 m² og bredere enn 10 meter skal med i N10 Beredskap. Skog som dekker hele øyer som er mindre enn minstemålet for skog, tas også med.
 
@@ -1922,42 +1719,168 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2085,7 +2008,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Elveflate
+##### Elveflate
 
 større vannvei for rennende vann representert ved flate<br /><br />*Kriterier:*<br />Elver bredere enn 3 meter og lengre enn 10 meter danner elveflater (flater med vannBredde 3 - 5). Øy i elv som er større enn 100 m² og bredere enn 5 meter skal med i N10 Beredskap.
 
@@ -2105,36 +2028,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2259,7 +2308,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Gravplass
+##### Gravplass
 
 areal hvor gravlegging kan finne sted i en grav  innenfor gravfelt<br /><br />*Kriterier:*<br />Gravplass/kirkegård større enn 400 m² og bredere enn 5 meter tas med. Gravplassen skal registreres fullstendig. Interne veger, gangveger og tilhørende areal skal inngå i arealbruksflaten
 
@@ -2279,36 +2328,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2436,7 +2611,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### LufthavnOmr
+##### LufthavnOmr
 
 land- eller sjøområde (med bygninger, installasjoner og utstyr) som helt eller delvis brukes for luftfartøyers avgang, landing og annen manøvrering på bakken<br /><br />*Kriterier:*<br />Alle lufthavner som er større enn 20 000 m² og bredere enn 10 meter skal med i N10 Beredskap og avlegges som flate. I tillegg tas objekttypen Rullebane med som flate, og Lufthavn som punkt. Det er lufthavnpunktet som skal ha den utdypende informasjonen om lufthavnen. Lufthavnpunktet på lufthavnene avsettes tilnærmet på midten av rullebanen og roteres i rullebanens retning. Alle helikopterplasser skal med i Topografisk grunndatabase, selv om de ligger på eller like ved bygninger.
 
@@ -2456,43 +2631,43 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />aerodrome<wbr />Official<wbr />Name</td>
       <td>The primary official name of an aerodrome as designated by an appropriate authority.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />owner<wbr />Or<wbr />Operator</td>
       <td>The name or similar designation of the owner or operator of a facility (for example: a warehouse, a store, or an aircraft hangar).</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -2554,6 +2729,132 @@ Egenskaper
       <td><a href="#kodeliste-retningsreferanse">Retningsreferanse</a><br />(kodeliste)</td>
       <td>1</td>
     </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
     </tr>
@@ -2679,7 +2980,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Bergverk
+##### Bergverk
 
 Objekt som er avgrenset som grustak eller steintipp i FKB-arealbruk, eller steinbrudd eller steintipp i N50-arealdekke. I tillegg kommer områder planlagt til råstoffutvinning i kommuneplan, eller registrert som mineralressurs hos NGU, dersom andre kartlag kan bekrefte at området er opparbeida.
 
@@ -2699,36 +3000,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -2853,7 +3280,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Alpinbakke
+##### Alpinbakke
 
 nedfart for ski med permanent karakter<br /><br />*Kriterier:*<br />Alle alpinbakker skal med i N10 Beredskap. Alpinbakke skal registreres fullstedig, avgrensingen skal være i samsvar med utstrekningen av Skitrekk/Stolheis og preparerte løyper.
 
@@ -2873,36 +3300,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3030,7 +3583,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Industri
+##### Industri
 
 område, bebygd eller ubebygd, benyttet til industri- og næringsformål<br /><br />Merknad:<br />Omfatter også anlegg for vannforsyning, avfallshåndtering og rensing, samt kraftstasjon, transformatorstasjon o.l. I N10 Beredskap inkluderes næringsområder/næringsparker der det drives ulike typer næringsvirksomhet, f.eks kontorlokaler, produksjonsbedrifter eller lager. Handel-/forretningsvirksomhet kan også forekomme i industriområder.<br /><br />*Kriterier:*<br />Industriområder som er større enn 3000 m² og bredere enn 20 meter skal med i N10 Beredskap. Industriområder under minstemålet innlemmes i tettbebyggelsen der disse grenser til hverandre.
 
@@ -3050,36 +3603,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3207,7 +3886,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Golfbane
+##### Golfbane
 
 område for golfspilling<br /><br />*Kriterier:*<br />Alle baneanlegg med minst 6 hull skal med i N10 Beredskap. Mindre skogflater innenfor flaten kan avsettes som tregrupper. Golfbanen skal registreres fullstendig. Interne veger og tilhørende areal skal inngå i arealbruksflaten, ikke bare spilleflaten på de forskjellige hullene
 
@@ -3227,36 +3906,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3384,7 +4189,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### SnøIsbre
+##### SnøIsbre
 
 grense mellom snø eller isbre og barmark der det er usikkert om det er isbre eller snø<br /><br />Merknad:<br />Masse av is og tettpakket snø som vesentlig ligger på land, der isen er i bevegelse, i motsetning til snømassen som ligger i ro. Isbre og snøfonn er slått sammen i definisjonen fordi det ofte kan være vanskelig å skille mellom dem.<br /><br />*Kriterier:*<br />Breer som er større enn 6 000 m² og bredere enn 20 meter skal med i N10 Beredskap. Mindre isfrie områder beholdes dersom de er større enn 2 000 m² og bredere en 20 meter. Ett unntak fra regelen: Dersom terrengpunkt ligger på isfritt terreng, skal dette vises.
 
@@ -3404,36 +4209,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3561,7 +4492,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Samferdsel
+##### Samferdsel
 
 et sammenhengende areal som er tilordnet de samme egenskapsverdiene i henhold til et Arealressursklassifikasjonssystem<br /><br /><br />-- Definition --<br />a continuous area which has been assigned the same attribute values in accordance with an area resource classification system
 
@@ -3581,31 +4512,31 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -3691,6 +4622,120 @@ Egenskaper
       <td>Real</td>
       <td>0..1</td>
     </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
     </tr>
@@ -3813,7 +4858,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Hav
+##### Hav
 
 havområde som avgrenses av Kystkontur<br />*Kriterier:*<br />Alle øyer som er større enn 100 m² og bredere enn 5 meter skal med i N10 Beredskap. Øyer under minstemålet kodes som skjær.
 
@@ -3833,36 +4878,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -3990,7 +5161,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Snaumark
+##### Snaumark
 
 et sammenhengende areal som er tilordnet de samme egenskapsverdiene i henhold til et Arealressursklassifikasjonssystem<br /><br /><br />-- Definition --<br />a continuous area which has been assigned the same attribute values in accordance with an area resource classification system
 
@@ -4010,72 +5181,192 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
       <td>Flate</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>arealtype</td>
       <td>hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning<br /><br />-- Definition --<br />main categorization according to criteria for vegetation, natural drainage and cultural impact</td>
       <td>Arealressurs<wbr />Arealtype</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>skogbonitet</td>
       <td>inndeling etter arealets evne til å produsere trevirke<br /><br />-- Definition --<br />categorization according to the ability of the area to produce wood</td>
       <td>Arealressurs<wbr />Skogbonitet</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær<br /><br />-- Definition --<br />categorization according to the distribution of crown cover between coniferous and deciduous trees</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>jordbruk</td>
       <td>Temaet ’Jordbruk’ dekker samme geografiske område som klasse 20 (Jordbruk) i temaet ’Arealtype’. Temaet er basert på AR5. Egenskapsverdiene er numeriske.</td>
       <td>Arealressurs<wbr />Jordbruk</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>vegetasjonsdekke</td>
       <td>informasjon om vegetasjonsdekkets frodighet på snaumark<br /><br />-- Definition --<br />information concerning the lushness of the vegetation cover on bare land</td>
       <td>Arealressurs<wbr />Vegetasjonsdekke</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>kartstandard</td>
       <td>informasjon om hvilket klassifikasjonssystem som er brukt<br /><br />-- Definition --<br />information concerning which classification system has been used</td>
       <td>Arealressurs<wbr />Kartstandard</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4200,7 +5491,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Kanal
+##### Kanal
 
 større menneskeskapt vannvei for rennende vann representert ved flate<br /><br />*Kriterier:*<br />Alle kanal bredere enn 3 meter (vannBredde 3-5) skal med i N10 Beredskap
 
@@ -4380,7 +5671,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Myr
+##### Myr
 
 område med myrvegitasjon<br /><br />*Kriterier:*<br />Myr som er større enn 2000 m² og bredere enn 10 meter skal med i N10 Beredskap
 
@@ -4400,36 +5691,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4557,7 +5974,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Innmarksbeite
+##### Innmarksbeite
 
 et sammenhengende areal som er tilordnet de samme egenskapsverdiene i henhold til et Arealressursklassifikasjonssystem
 
@@ -4577,72 +5994,186 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>arealtype</td>
       <td>hovedinndeling etter kriterier for vegetasjon, naturlig drenering og kulturpåvirkning</td>
       <td><a href="#kodeliste-arealressursarealtype">Arealressurs<wbr />Arealtype</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>treslag</td>
       <td>inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær</td>
       <td><a href="#kodeliste-arealressurstreslag">Arealressurs<wbr />Treslag</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>skogbonitet</td>
       <td>inndeling etter arealets evne til å produsere trevirke</td>
       <td><a href="#kodeliste-arealressursskogbonitet">Arealressurs<wbr />Skogbonitet</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>grunnforhold</td>
       <td>inndeling etter tjukkelse, type og fordeling av jorddekket</td>
       <td><a href="#kodeliste-arealressursgrunnforhold">Arealressurs<wbr />Grunnforhold</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>klassifiseringsmetode</td>
       <td>metode for klassifisering av areal</td>
       <td><a href="#kodeliste-klassifiseringsmetode">Klassifiseringsmetode</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>verifiseringsdato</td>
       <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
       <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4761,7 +6292,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Park
+##### Park
 
 grøntområde i by- eller tettbygd område, opparbeidet og vedlikeholdt med plenareal, beplantninger, vannpartier og lignende<br /><br />*Kriterier:*<br />Områder større enn 400 m² og bredere enn 5 meter skal med i N10 Beredskap. Fornøyelsesparker inngår ikke i denne kategorien.
 
@@ -4781,36 +6312,162 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -4938,7 +6595,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-#### Jordbruk
+##### Jordbruk
 
 et sammenhengende areal som er tilordnet de samme egenskapsverdiene i henhold til et Arealressursklassifikasjonssystem<br /><br /><br />-- Definition --<br />a continuous area which has been assigned the same attribute values in accordance with an area resource classification system
 
@@ -4958,31 +6615,31 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
@@ -5062,6 +6719,120 @@ Egenskaper
       <td>Real</td>
       <td>0..1</td>
     </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
     </tr>
@@ -5184,7 +6955,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Bebygd
+##### Bebygd
 
 areal som blant annet avgrenser markslagsregistreringer<br /><br /><br />-- Definition --<br />area which delimits soil type registrations, etc.
 
@@ -5204,35 +6975,895 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>område</td>
       <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
+      <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### InnsjøRegulert
+
+en ferskvannsflate som ikke er renndende vann<br /><br /><br />-- Definition --<br />Freshwater surface which is not running water.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />inland<wbr />Water<wbr />Type</td>
+      <td>The type of an inland water based on its principal characteristics.<br />IWT1 = lake<br />IWT4 = Reservoir</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
+      <td>Flate</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vatn<wbr />Løpenummer</td>
+      <td>unik identifikasjon på innsjøer som fortløpende løpenummer i henhold til NVEs Innsjøregister<br /><br />-- Definition --<br />unique identification of lakes as consecutive serial number in accordance with the lake register of the NVE (The Norwegian Water Resources and Energy Administration)</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vannstand<wbr />Høyeste<wbr />Regulert</td>
+      <td>høyeste regulerte vannstand<br /><br />-- Definition --<br />highest regulated water level</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vannstand<wbr />Lavest<wbr />Regulert</td>
+      <td>laveste regulerte vannstand<br /><br />-- Definition --<br />lowest regulated water level</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vannstand<wbr />Reg<wbr />Høyest<wbr />Registrerte</td>
+      <td>høyeste registrerte vannstand i regulerte vann<br /><br />-- Definition --<br />highest water level registered in regulated lake/reservoir</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vannstand<wbr />Høyest<wbr />Registrert</td>
+      <td>høyeste registrerte vannstand i uregulert vann<br /><br />-- Definition --<br />highest water level registered in unregulated lake</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vannstand<wbr />Lavest<wbr />Registrert</td>
+      <td>laveste registrerte vannstand i uregulert vann, gitt i meter<br /><br />-- Definition --<br />lowest water level registered in unregulated lake, given in metres</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vassdragsnummer</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>areal<wbr />Nedbørfelt</td>
+      <td>areal av det nedbørfelt som drenerer til et punkt eller linje<br /><br />-- Definition --<br />area of the ??watershed/catchment basin which drains towards a point or line</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhav</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukhavkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbrukkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandhovedklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealbruklandunderklasse</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekke</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>arealdekkeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>fremkommelighet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforhold</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnforholdkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grunnkartkilde</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypekode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva1</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva2</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>okosystemtypeniva3</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitet</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skogbonitetkode</td>
+      <td></td>
+      <td>String</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### <a id="kodeliste-arealressurstreslag"></a>«CodeList» ArealressursTreslag
+
+**Definisjon:** inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressurstreslag">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressurstreslag</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-lufthavntype"></a>«CodeList» Lufthavntype
+
+**Definisjon:** angivelse av type lufthavn
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/lufthavntype">https://register.geonorge.no/sosi-kodelister/kartdata/lufthavntype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-trafikktype"></a>«CodeList» Trafikktype
+
+**Definisjon:** angivelse av type rutetrafikk
+
+Merknad: Benyttes i N50 Kartdata i forhold til luftfart
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/trafikktype">https://register.geonorge.no/sosi-kodelister/kartdata/trafikktype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-retningsenhet"></a>«CodeList» Retningsenhet
+
+**Definisjon:** enhet for retning
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/retningsenhet">https://register.geonorge.no/sosi-kodelister/kartdata/retningsenhet</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-retningsreferanse"></a>«CodeList» Retningsreferanse
+
+**Definisjon:** referansesystem for retning
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse">https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-vannbredde"></a>«CodeList» VannBredde
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/vann/5.0/vannbredde">https://register.geonorge.no/sosi-kodelister/fkb/vann/5.0/vannbredde</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-arealressursarealtype"></a>«CodeList» ArealressursArealtype
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursarealtype">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursarealtype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-arealressursskogbonitet"></a>«CodeList» ArealressursSkogbonitet
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursskogbonitet">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursskogbonitet</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-arealressursgrunnforhold"></a>«CodeList» ArealressursGrunnforhold
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursgrunnforhold">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursgrunnforhold</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-klassifiseringsmetode"></a>«CodeList» Klassifiseringsmetode
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/klassifiseringsmetode">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/klassifiseringsmetode</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Arealdekke_øvrige
+
+<a href="dgif_feature_catalogue_Arealdekke__vrige.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Arealdekke__vrige.png" alt="Datamodell DGIF - Arealdekke_øvrige" style="max-width: 100%; height: auto;" /></a>
+
+##### Rullebane
+
+avgrenset, rektangulært område på en flyplass på land innrettet for landing og avgang med luftfartøyer<br /><br />*Kriterier:*<br />Alle rullebaner skal med i N10 Beredskap
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
       <td>GM_<wbr />Surface</td>
       <td>0..1</td>
     </tr>
@@ -5358,9 +7989,12 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### InnsjøRegulert
+**Assosiasjoner**
+Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
 
-en ferskvannsflate som ikke er renndende vann<br /><br /><br />-- Definition --<br />Freshwater surface which is not running water.
+##### Tregruppe
+
+enkeltstående tre eller trær i små grupper<br /><br />*Kriterier:*<br />Skogflater under minstemålet for skog kan omgjøres til tregrupper. Avstanden mellom tregrupper, og fra tregrupper til arealflater som skog og innsjø, skal være minimum 30 meter. Der tregruppen er i konflikt med gjeldene tema utelates tregruppen. Dette inkluderer veg, traktorveg, sti, kraftlinjer, navn, høydepunkt, bygningspunkt og grunnriss. Skog som dekker hele øyer som er mindre enn minstemålet avlegges likevel som skog.
 
 Egenskaper
 
@@ -5378,100 +8012,46 @@ Egenskaper
       <td>dgif_<wbr />Feature<wbr />Type</td>
       <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />inland<wbr />Water<wbr />Type</td>
-      <td>The type of an inland water based on its principal characteristics.<br />IWT1 = lake<br />IWT4 = Reservoir</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
-      <td>Flate</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <td>vatn<wbr />Løpenummer</td>
-      <td>unik identifikasjon på innsjøer som fortløpende løpenummer i henhold til NVEs Innsjøregister<br /><br />-- Definition --<br />unique identification of lakes as consecutive serial number in accordance with the lake register of the NVE (The Norwegian Water Resources and Energy Administration)</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vannstand<wbr />Høyeste<wbr />Regulert</td>
-      <td>høyeste regulerte vannstand<br /><br />-- Definition --<br />highest regulated water level</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vannstand<wbr />Lavest<wbr />Regulert</td>
-      <td>laveste regulerte vannstand<br /><br />-- Definition --<br />lowest regulated water level</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vannstand<wbr />Reg<wbr />Høyest<wbr />Registrerte</td>
-      <td>høyeste registrerte vannstand i regulerte vann<br /><br />-- Definition --<br />highest water level registered in regulated lake/reservoir</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vannstand<wbr />Høyest<wbr />Registrert</td>
-      <td>høyeste registrerte vannstand i uregulert vann<br /><br />-- Definition --<br />highest water level registered in unregulated lake</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vannstand<wbr />Lavest<wbr />Registrert</td>
-      <td>laveste registrerte vannstand i uregulert vann, gitt i meter<br /><br />-- Definition --<br />lowest water level registered in unregulated lake, given in metres</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>vassdragsnummer</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>areal<wbr />Nedbørfelt</td>
-      <td>areal av det nedbørfelt som drenerer til et punkt eller linje<br /><br />-- Definition --<br />area of the ??watershed/catchment basin which drains towards a point or line</td>
-      <td>Character<wbr />String</td>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
       <td>0..1</td>
     </tr>
     <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
     </tr>
     <tr>
       <td>kvalitet</td>
       <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
       <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>- datafangstmetode</td>
@@ -5584,11 +8164,9 @@ Egenskaper
 Relasjoner
 
 **Arv**
-KvalitetOpsjonell
+KvalitetPåkrevd
 
-#### Rullebane
-
-avgrenset, rektangulært område på en flyplass på land innrettet for landing og avgang med luftfartøyer<br /><br />*Kriterier:*<br />Alle rullebaner skal med i N10 Beredskap
+##### TaxwayAprons
 
 Egenskaper
 
@@ -5613,6 +8191,300 @@ Egenskaper
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Runways
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Helipads
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Lufthavn
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+##### RunwayAreas
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+##### OffshoreHelipads
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Byg_og_anlegg
+
+<a href="dgif_feature_catalogue_Byg_og_anlegg.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Byg_og_anlegg.png" alt="Datamodell DGIF - Byg_og_anlegg" style="max-width: 100%; height: auto;" /></a>
+
+##### Molo
+
+kunstig eller naturlig oppbygning som demper eller tilintetgjør bølgebevegelser i sjøen
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
+      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
@@ -5760,12 +8632,9 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-**Assosiasjoner**
-Kystkontur – rolle: avgrensesAvKystkontur – kardinalitet: 0..*
+##### Pir
 
-#### Tregruppe
-
-enkeltstående tre eller trær i små grupper<br /><br />*Kriterier:*<br />Skogflater under minstemålet for skog kan omgjøres til tregrupper. Avstanden mellom tregrupper, og fra tregrupper til arealflater som skog og innsjø, skal være minimum 30 meter. Der tregruppen er i konflikt med gjeldene tema utelates tregruppen. Dette inkluderer veg, traktorveg, sti, kraftlinjer, navn, høydepunkt, bygningspunkt og grunnriss. Skog som dekker hele øyer som er mindre enn minstemålet avlegges likevel som skog.
+markert utstikkende brygge, normalt med vann under, i sjø<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen lengre enn 25 meter skal med i N10 Beredskap.
 
 Egenskaper
 
@@ -5781,7 +8650,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
@@ -5790,6 +8659,558 @@ Egenskaper
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
+      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Transformatorstasjon
+
+område for omforming og fordeling av elektrisk energi.<br /><br />Oftest et tydelig avgrenset/inngjerdet område med mange kabler inn og ut.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Ledning
+
+linje som fører elektrisk kraft over store avstander og der det er usikkert om det er lav- eller høyspentlinje<br /><br />Merknad:<br />Kan benyttes dersom ..MEDIUM L og ..LEDNING * 3 8
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />cable<wbr />Type</td>
+      <td>The type of a cable based on its use.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>eier</td>
+      <td>eier av ledningsnettet</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>ledningstrase</td>
+      <td>angivelse av antall kraftlinjer</td>
+      <td><a href="#kodeliste-flerlinjer">Fler<wbr />Linjer</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>hovedbruk</td>
+      <td>hovedbruken for objektet<br /><br />Merknad FKB:<br />Hovedregelen er at eieres hovedbruk av objektet bestemmer angitt bruksområde.</td>
+      <td><a href="#kodeliste-ledningsnettverkstype">Ledningsnettverkstype</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Navigasjonsinstallasjon
+
+objekt som hjelper sjøfarende å navigere på sjøen<br /><br />*Kriterier:*<br />Alle fyr og fyrlykter registrert av Kystverket (ekskludert HIB (Hurtigbåtmerke med indirekte belysning), skal med i topografisk grunndatabase. Fyr er en innretning med lys som skal vise skip og båter hvor det er trygt å ferdes på havet, langs kysten og inn til havn når det er mørkt. Fyrlykt har mindre rekkevidde enn fyr, men skal også med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
@@ -5937,9 +9358,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### KonnekteringVann
-
-kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp<br /><br />*Kriterier:*<br />Benyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.<br /><br />Merknad:<br />KonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.
+##### Skytebane
 
 Egenskaper
 
@@ -5955,7 +9374,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
@@ -5979,13 +9398,589 @@ Egenskaper
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Taubane
+
+innretning hvor tau eller vaiere bærer og eller trekker last over en strekning<br /><br />*Kriterier:*<br />Alle Taubaner lenger enn 50 meter skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />cableway<wbr />Type</td>
+      <td>Cableway Type. The type of a cableway based on structure and/or function.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
-      <td>fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>taubanetype</td>
+      <td>hva slags type taubane</td>
+      <td><a href="#kodeliste-taubanetype">Taubanetype</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Gjerde
+
+oppsatt stengsel som hindrer passering. Står ofte i grensa mellom eiendommer<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 25 meter skal med i N10 Beredskap<br /><br />Fence: A man-made barrier of relatively light structure used as an enclosure or boundary.<br />Similar structures that are constructed of heavy materials (for example: stone, rock or masonry) are classified as walls.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />fence<wbr />Function</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />fence<wbr />Type</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />struct<wbr />Mat<wbr />Type</td>
+      <td>Structural Material Type. The primary type(s) of material composing a feature, exclusive of the surface.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>gjerdetype</td>
+      <td>Type gjerde</td>
+      <td><a href="#kodeliste-gjerdetype">Gjerdetype</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Rørgate
+
+rør som leder vann frem til foredlingsanlegg<br /><br />merknad<br />rør som leder vann frem til foredlingsanlegg, kraftverk, annet vassdrag, fjernvarmeanlegg, tømmerrenne, osv. Skal ligge på og/eller over bakken og være godt synlig i terrenget.<br /><br />*Kriterier:*<br />Objekter som tilfredsstiller definisjonen og som er lengre enn 25 meter skal med i N10 Beredskap. Rørgate som inngår i tettbebyggelse og bymessig bebyggelse tas ikke med som selvstendige objekter. Rørgate skal unntaksvis tas med i industriområde.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />vertical<wbr />Relative<wbr />Location</td>
+      <td>Vertical Relative Location. The relationship between the feature and the underlying ground (terrain) or waterbody bottom.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
       <td>GM_<wbr />Curve</td>
       <td>1</td>
     </tr>
@@ -6111,9 +10106,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### ElvBekk
+##### Oppdrettslokalitet
 
-mindre vannvei for rennende vann representert ved senterlinje<br /><br />*Kriterier:*<br />Naturlig rennende vann med bredde opptil 3 meter registreres som midtlinje (vannBredde 1-2). Er vannbredden over 3 meter brukes Elvekant og Elv.<br /><br />Merknad: Det skal etableres nodepunkt mellom ElvBekk (midtlinje) og andre tilstøtende vannobjekter. Der det er naturlig skal det lages nodepunkt i 3D.
+fast anlegg for oppdrett av fisk i vann<br /><br />*Kriterier:*<br />alle oppdrettslokaliteter skal med i N10 Beredskap.
 
 Egenskaper
 
@@ -6129,13 +10124,1675 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />aquaculture<wbr />Facility<wbr />Type</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Tank
+
+lukkede kar for oppbevaring av gass eller væsker som ikke er registrert som bygning<br /><br />*Kriterier:*<br />Alle objekter større enn 100 m² avlegges som flate, mindre enn 100 m² som punkt. Tank vist som punkt tas ikke med i bymessig bebyggelse, tettbebyggelse og industriområde. Tank som flate kan derimot tas med i industriområde.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd, KvalitetOpsjonell
+
+##### Lysløype
+
+løypetrasé som har belysning<br /><br />*Kriterier:*<br />Lysløyper i samsvar med definisjonen skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### KaiBrygge
+
+platformkonstruksjon langs land eller fra land og ut i vannet, brukt som fortøyningssted for større eller mindre fartøyer. Merknad: KaiBrygge kan være bygget over vann slik at vannkonturen registeres under konstruksjonen
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
+      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Mast
+
+En mast defineres som en konstruksjon som hovedsakelig er utformet for å bære ledningsnett eller tekniske komponenter over bakkenivå.<br /><br />(For N10 velges masttype Ledningsmast)<br />Pylon - AT042 -  A pylon or pole used to support one or more cables.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />maximum<wbr />Obstacle<wbr />Height</td>
+      <td>The maximum distance from the bottom to the top of a terrain (or waterbody floor) obstacle.</td>
+      <td>Real</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>belysning</td>
+      <td>angir om det er montert ett eller flere lysarmaturer i masta</td>
+      <td>Boolean</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>konstruksjon</td>
+      <td>hvordan masta er utformet</td>
+      <td><a href="#kodeliste-mastekonstruksjon">Mastekonstruksjon</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>linjebredde</td>
+      <td>største avstanden mellom ytterfasene (ledningene) i ei mast<br /><br />Enhet: meter</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>masttype</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>vertikal<wbr />Avstand</td>
+      <td>mastens maksimale vertikale høyde over under-/omkringliggende terreng eller vannoverflate<br /><br />Enhet: meter</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Slipp
+
+A ramp-like structure on a shoreline that is intended to facilitate the movement of vessels and/or materials (for example: logs) into or out of the water.<br />BB082<br /><br />Slipp: bane som mindre og middelstore fartøyer kan hales opp ved landsetting, bedding
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />shoreline<wbr />Ramp<wbr />Type</td>
+      <td>SLR: The type of a shoreline ramp based on its design and intended use.<br /><br />SLR = 3 Slipway (Slipp). The prepared and usually reinforced inclined surface on which keel- and bilge-blocks are laid for supporting a vessel under construction.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Demning
+
+konstruksjon for å heve vannspeilet og danne et kunstig vannmagasin, samt regulere vannføringen<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 10 meter skal med i N10 Beredskap. Demning omfatter oppbygde hindringer som skal sikre jevn vannføring til vannforsyningsanlegg eller kraftverk, eller som skal skape grunnlag for fiskeoppdrett.<br /><br />DGIF<br />Dam (BI020)<br />A barrier constructed to hold back water and raise its level to form a reservoir or to prevent flooding.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Voll
+
+opphøyd terrengformasjon anlagt for å hindre støy, ukontrollert gjennomstrømming av vann, skade fra  prosjektiler på skytebane o.l.<br /><br />*Kriterier:*<br />Alle enkeltstående voller lengre enn 25 meter skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>skjermingsfunksjon</td>
+      <td>hvilken funksjon vollen har</td>
+      <td><a href="#kodeliste-characterstring">Character<wbr />String</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høyde<wbr />Over<wbr />Bakken</td>
+      <td>objekts høyde over bakken</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Mur
+
+vegg, vern, gjerde eller annet skille av (mur)stein eller betong<br /><br />*Kriterier:*<br />Alle enkeltstående murer lengre enn 25 meter skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>grense</td>
+      <td>forløp som følger overgang mellom ulike fenomener</td>
+      <td>GM_<wbr />Curve</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Skjerm
+
+frittstående konstruksjon laget for å skjerme mot støy eller snø, eller hindre/begrense ras og flom.<br /><br />*Kriterier:*<br />Alle enkeltstående skjermer lengre enn 25 meter skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />fence<wbr />Function</td>
+      <td>The purpose(s) of, or intended role(s) served by, the fence<br />(FEF)</td>
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
@@ -6164,10 +11821,22 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>vannbredde</td>
-      <td>grov klassifikasjon av vassdrag etter gjennomsnittelig bredde over lengre strekninger</td>
-      <td>Vann<wbr />Bredde</td>
+      <td>skjermingsfunksjon</td>
+      <td>hvilken funksjon skjermen har</td>
+      <td><a href="#kodeliste-skjermingsfunksjon">Skjermings<wbr />Funksjon</a><br />(kodeliste)</td>
       <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høyde<wbr />Over<wbr />Bakken</td>
+      <td>høyde over bakken (angitt i meter)</td>
+      <td>Real</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -6291,183 +11960,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Flomløpkant
+##### Campingplass
 
-begrensningslinje for store markerte elveløp hvor det pga regulering eller andre årsaker bare det en sjelden gang er vannføring<br /><br />*Kriterier:*<br />Benyttes kun på elveløp bredere enn 5 meter. Smalere flomløp enn<br />5 meter framstilles som elvbekk.<br /><br />Merknad:<br />Flomløp finnes fortrinnsvis i regulerte vassdrag.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>grense</td>
-      <td>forløp som følger overgang mellom ulike fenomener</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### MidtlinjeElvInnsjø
-
-kunstig objekt hvor senterlinjen er en fiktiv linje som skjøter sammen en-strekselver gjennom en innsjø, - eller elveflate<br /><br />*Kriterier:*<br />Det skal etableres midtlinjer for alle elver og innsjøflatene som er en del av elvenettverket i N10 Beredskap
+CampSite - AK060<br />A designated place for recreational camping.<br /><br />faste anlegg med vaskerom, campinghytter o.l.<br /><br />*Kriterier:*<br />Campingplassen skal represebteres som ett punkt, innenfor registrert arealbruk Campingplass.
 
 Egenskaper
 
@@ -6483,189 +11978,15 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>Fiktiv senterlinje i innsjø</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Skjær
-
-generalisert punktobjekt for små øyer eller landareal<br /><br />*Kriterier:*<br />Alle øyer under 100 m² og smalere enn 3 meter skal med som skjær. Kun skjær som har høyde lik eller høyere enn den lokale MHV-verdien skal registreres.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
@@ -6813,9 +12134,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Foss
+##### Hoppbakke
 
-vann i tilnærmet fritt fall<br /><br />*Kriterier:*<br />Større fosser av nasjonal- eller turistinteresse skal med i N10 Beredskap. Det skal etterstrebes at alle fosser er navnsatt.<br /><br />Merknad:<br />Foss representeres med et punkt på toppen av fossen. Der elva er et kurveobjekt knyttes punktsymbolet til kurven, og roteres slik at det står vinkelrett på elva. Er elva avlagt som flate legges punktet midt i elva og punktsymbolet roteres slik at dette står vinkelrett på elva.
+anlegg for skihopping med kunstig eller naturlig tilløp<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 50 meter, målt i grunnriss, fra toppen av tilløpet til enden av unnarennet skal med i N10 Beredskap.<br /><br />Merknad<br />Egenskapen lengde sier noe om størrelsen til hoppbakken og egenskapen retning er vinkelen et punktsymbol skal roteres med for å få riktig retning på hoppsymbolet. Vinkelen er satt i forhold til koordinatsystemet Euref89 UTM sone 33.
 
 Egenskaper
 
@@ -6831,15 +12152,15 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
@@ -6863,6 +12184,12 @@ Egenskaper
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>lengde</td>
+      <td>bakkens lengde i meter</td>
+      <td>Integer</td>
       <td>1</td>
     </tr>
     <tr>
@@ -7011,9 +12338,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Kystkontur
+##### Pipe
 
-grense mellom land og sjø, definert som midlere høyvannslinje<br /><br />Merknad:<br />Tilsvarer COALNE i S-57<br /><br />*Kriterier:*<br />Kystkonturen skal være registrert fullstendig og sammenhengende.
+frittstående rørformete innretninger for transport av avgasser<br /><br />*Kriterier:*<br />Piper med høyde over 10 meter skal med i N10 Beredskap.
 
 Egenskaper
 
@@ -7029,15 +12356,21 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />building<wbr />Superstruct<wbr />Type</td>
+      <td>BuildingSuperstructTypeCode</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
@@ -7058,9 +12391,15 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>grense</td>
-      <td>forløp som følger overgang mellom ulike fenomener</td>
-      <td>GM_<wbr />Curve</td>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>koordinatregistering utført på topp eller bunn av et objekt</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -7185,9 +12524,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### KanalGrøft
+##### Anleggsområde
 
-rennende vann der forløpet er menneskeskapt<br /><br /><br />-- Definition --<br />Running water where the water course is made by humans.
+område der det pågår anleggsarbeid<br /><br /><br />-- Definition --<br />area with ongoing construction activity
 
 Egenskaper
 
@@ -7203,7 +12542,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
     </tr>
@@ -7214,8 +12553,194 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
+      <td>dgif_<wbr />physical<wbr />Condition</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
+      <td>Flate</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Skytebaneinnretning
+
+Tekniske anlegg på skytebane - standplass og skiver som ikke blir registrert som f.eks bygninger og murer<br /><br />*Tilleggsbeskrivelse for produktspesifikasjonen*<br />Anlegg med standplass og nedslagsfelt/skiveholdere beregnet for skyting med håndvåpen.<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen med avstand mellom standplass og nedslagsfelt/skiveholdere lengre enn 25 meter skal med i N10 Beredskap. Anlegget representeres alltid med 2 punkter. Første punkt er senter standplass, andre punkt er senter skiveholdere. Bygninger i umiddelbar nærhet av skytebanen skal utelates. I tillegg registreres omrisset av det tekniske anlegget.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
       <td>1</td>
     </tr>
@@ -7227,9 +12752,171 @@ Egenskaper
     </tr>
     <tr>
       <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del<br /><br />-- Definition --<br />cource follwed by the central part of the object</td>
-      <td>Kurve</td>
+      <td>forløp som følger objektets sentrale del</td>
+      <td>GM_<wbr />Curve</td>
       <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Ruin
+
+Synlig mur som er rester etter tidligere byggverk<br /><br />*Kriterier:*<br />Ruin brukes kun om gamle, forfalne murer. For nye/vedlikeholdte murer/byggverk brukes andre objekttyper.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>høydereferanse</td>
+      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
+      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
@@ -7238,9 +12925,15 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>vann<wbr />Bredde</td>
-      <td>gir informasjon om hvordan elv/bekk og kanal/grøft grovt er klassifisert etter bredde<br /><br />-- Definition --<br />gives information about how a river/brook and a channel/trench are classified according to width</td>
-      <td>Vann<wbr />Bredde</td>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -7365,7 +13058,1433 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Takoverbygg
+##### Gruve
+
+ikke dagbrudd og skjerp, hvor gruveinngangen er tydelig<br /><br />*Kriterier:*<br />Tunnel eller system av utsprengte ganger i fast fjell hvor tunnelinngangen er tydelig og hvorfra det utvinnes, eller har blitt utvunnet, malm eller mineraler. Alle objekter som tilfredsstiller definisjonen skal med. Punktet plasseres så nær gruveinngangen om mulig. Gruve omfatter ikke masseuttak (dagbrudd).
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />extraction<wbr />Mine<wbr />Type</td>
+      <td>Extraction Mine Type Code: The type of an extraction mine.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Svømmebasseng
+
+basseng for svømming og vannlek<br /><br />*Kriterier:*<br />Alle objekter større enn 100 m² skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Tårn
+
+(pakke BygningsmessigeAnlegg)<br />høy bygningsmessig konstruksjon hvor høyden er stor i forhold til bygningens areal i grunnplanet<br />Merknad: Omfatter alle tårn med unntak av de tårn som har en mer spesifisert beskrivelse- som f.eks Silo og tank.<br />Eksempel: Måletårn og stupetårn<br /><br />*Kriterier:*<br />Objekter høyere enn 10 meter skal med i N10 Beredskap. Tårn tas ikke med i bymessig bebyggelse, tettbebyggelse og industriområde.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### Vindturbin
+
+vindturbin er en mekanisk innretning som omdanner vindenergi til rotasjonsenergi, og som inngår som en viktig komponent i et vindkraftverk.<br /><br />*Kriterier:*<br />Alle objektene i samsvar med definisjonen skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />rotor<wbr />Diameter</td>
+      <td>The diameter of a rotor</td>
+      <td>Real</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />maximum<wbr />Obstacle<wbr />Height</td>
+      <td>The maximum distance from the bottom to the top of a terrain (or waterbody floor) obstacle.</td>
+      <td>Real</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>posisjon</td>
+      <td>sted som objektet eksisterer på</td>
+      <td>GM_<wbr />Point</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>rotorbladlengde</td>
+      <td>lengde rotorblad<br /><br />Enhet: meter</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>navhøyde</td>
+      <td>vertikal avstand fra omkringliggende terreng eller vann og til topp vindturbintårn<br /><br />Enhet: meter</td>
+      <td>Real</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetPåkrevd
+
+##### FlyteBrygge
+
+flytende plattform som er forankret til bunn og hvor plasseringen kan avhenge av vind og strømretning<br /><br />-- Definition --<br />An artificial structure attached to land bordering a body of water and fixed in position.<br />-- Description --<br />It is usually fixed to the waterbody bottom (for example: a mole) but may occasionally be fixed in position (for example: attached to the shore at one end and held between pilings at the other), but floating. Shoreline constructions are normally used for berthing and/or protection.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
+      <td>The type of a shoreline construction (for example: a pier, a wharf, or a quay).<br />(FlytteBrygge, KaiBrygge, Molo, Pir)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Parkeringsområde
+
+Område for parkering av kjøretøy<br /><br />*Kriterier:*<br />Alle parkeringsområder som er naturlig utgangspunkt for tur- og friluftsliv skal med i N10 Beredskap. Parkeringsområder i tettbebyggelse og bymessigbebyggelse med flate over 500 kvm skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>int</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>int</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### Tribune
+
+opparbeidet anlegg av metall- stein- mur eller tre for betjening av publikum på kulturarenaer, særlig idrettsanlegg<br />Merknad: Tribune som er innredet for bruk, f.eks. som kontor eller butikk, vil være en bygningsenhet.<br /><br />*Kriterier:*<br />Alle flater over 500 m² skal med i N10 Beredskap.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
+      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
+      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>dgif_<wbr />source<wbr />Identifier</td>
+      <td></td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>område</td>
+      <td>objektets utstrekning</td>
+      <td>GM_<wbr />Surface</td>
+      <td>1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+    </tr>
+    <tr>
+      <td>kvalitet</td>
+      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
+      <td>Posisjonskvalitet<br />(datatype)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode</td>
+      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- synbarhet</td>
+      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
+      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- datafangstmetode<wbr />Høyde</td>
+      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
+      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>- nøyaktighet<wbr />Høyde</td>
+      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
+      <td>Integer</td>
+      <td>0..1</td>
+    </tr>
+    <tr class="inherited-from">
+      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>unik identifikasjon av et objekt</td>
+      <td>Identifikasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- lokal<wbr />Id</td>
+      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- navnerom</td>
+      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- versjon<wbr />Id</td>
+      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>oppdateringsdato</td>
+      <td>tidspunkt for siste endring på objektet</td>
+      <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
+      <td>Date</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>sluttdato</td>
+      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
+      <td>Date<wbr />Time</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>verifiseringsdato</td>
+      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>informasjon</td>
+      <td>generell opplysning.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>opphav</td>
+      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
+      <td>Opphavsinformasjon<br />(datatype)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- opphav<wbr />Data</td>
+      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>- objektpeker</td>
+      <td>arvet id fra opphavData</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
+
+Relasjoner
+
+**Arv**
+KvalitetOpsjonell
+
+##### <a id="kodeliste-flerlinjer"></a>«CodeList» FlerLinjer
+
+**Definisjon:** angivelse av antall kraftlinjer
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/flerlinjer">https://register.geonorge.no/sosi-kodelister/kartdata/flerlinjer</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-ledningsnettverkstype"></a>«CodeList» Ledningsnettverkstype
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/ledningsnettverkstype">https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/ledningsnettverkstype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-taubanetype"></a>«CodeList» Taubanetype
+
+**Definisjon:** hva slags type taubane
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/taubanetype">https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/taubanetype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-høydereferanse"></a>«CodeList» Høydereferanse
+
+**Definisjon:** koordinatregistering utført på topp eller bunn av et objekt
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/hoydereferanse">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/hoydereferanse</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-gjerdetype"></a>«CodeList» Gjerdetype
+
+**Definisjon:** Type gjerde
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/gjerdetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/gjerdetype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-mastekonstruksjon"></a>«CodeList» Mastekonstruksjon
+
+**Definisjon:** hvordan masta er konstruert
+
+Merknad: Enkelte av kodene er stereotypet for å fortelle hvor konstruksjonstypen er hentet fra.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/mastekonstruksjon">https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/mastekonstruksjon</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-characterstring"></a>«CodeList» CharacterString
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/skjermingsfunksjon">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/skjermingsfunksjon</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-skjermingsfunksjon"></a>«CodeList» SkjermingsFunksjon
+
+**Definisjon:** ulike funksjoner en skjerm kan ha
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/skjermingsfunksjon">https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/skjermingsfunksjon</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Bygninger
+
+<a href="dgif_feature_catalogue_Bygninger.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Bygninger.png" alt="Datamodell DGIF - Bygninger" style="max-width: 100%; height: auto;" /></a>
+
+##### Takoverbygg
 
 byggverk med ingen eller få vegger, og som ikke er registrert som bygning i matrikkelen<br />Eksempel:  'carport' eller tak over bensinpumper<br /><br />*Kriterier:*<br />Alle flater over 200 m² skal med i N10 Beredskap.
 
@@ -7539,7 +14658,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Grunnmur
+##### Grunnmur
 
 bygningens ytteravgrensning langs grunnmur<br /><br />*Kriterier:*<br />Bygningens ytteravgrensning langs grunnmur. Benyttes hovedsaklig for bygning under oppføring. For bygninger som revet/nedbrent benyttes objekttype ruin. Grunnmur større enn 50 m² og med minste bredde 5 meter registreres som flateobjekt.
 
@@ -7725,7 +14844,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd, KvalitetPåkrevd
 
-#### Bygningsflate
+##### Bygningsflate
 
 Egenskaper
 
@@ -7903,7 +15022,7 @@ Relasjoner
 **Arv**
 KvalitetOpsjonell
 
-#### Bygningspunkt
+##### Bygningspunkt
 
 bygning som er registrert i Matrikkelen samt et utvalg av bygninger fra FKB AnnenBygning<br /><br />*Kriterier:*<br />Bygninger større enn 50 m² og med minste bredde 5 meter registreres som flateobjekt, øvrige som punkt.I bygninger med atrium («hull») må atriet være større enn 50 m² for at dette skal med. Er det mindre, inngår atriet i den omkringliggende bygningsflaten.<br /><br />I tillegg til bygningsflaten, vil enkelte bygninger angis med symbol.
 
@@ -8149,9 +15268,113 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd, KvalitetPåkrevd
 
-#### Molo
+##### <a id="kodeliste-bygningstypekode"></a>«CodeList» BygningstypeKode
 
-kunstig eller naturlig oppbygning som demper eller tilintetgjør bølgebevegelser i sjøen
+**Definisjon:** bygningstype sier hva bygningen er brukt til
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/bygningstypekode">https://register.geonorge.no/sosi-kodelister/kartdata/bygningstypekode</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-betjeningsgrad"></a>«CodeList» Betjeningsgrad
+
+**Definisjon:** beskrivelse av hvilke servicefunksjoner som er tilgengelige
+
+
+-- Definition - -
+description of which service functions are available
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/betjeningsgrad">https://register.geonorge.no/sosi-kodelister/kartdata/betjeningsgrad</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-hytteeier"></a>«CodeList» Hytteeier
+
+**Definisjon:** eieren av en turisthytte
+
+
+-- Definition - -
+the owner of a cabin
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/hytteeier">https://register.geonorge.no/sosi-kodelister/kartdata/hytteeier</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-tilgjengelighet"></a>«CodeList» Tilgjengelighet
+
+**Definisjon:** beskriver om hytta er låst eller ulåst.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/tilgjengelighet">https://register.geonorge.no/sosi-kodelister/kartdata/tilgjengelighet</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Generelle typer
+
+<a href="dgif_feature_catalogue_Generelle_typer.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Generelle_typer.png" alt="Datamodell DGIF - Generelle typer" style="max-width: 100%; height: auto;" /></a>
+
+##### Fellesegenskaper (abstrakt)
+
+abstrakt objekttype som bærer sentrale egenskaper som er anbefalt for bruk i produktspesifikasjoner.
 
 Egenskaper
 
@@ -8165,90 +15388,6 @@ Egenskaper
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
-      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
     <tr>
       <td>identifikasjon</td>
       <td>unik identifikasjon av et objekt</td>
@@ -8324,14 +15463,9 @@ Egenskaper
   </tbody>
 </table>
 
-Relasjoner
+##### KvalitetPåkrevd (abstrakt)
 
-**Arv**
-KvalitetOpsjonell
-
-#### Pir
-
-markert utstikkende brygge, normalt med vann under, i sjø<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen lengre enn 25 meter skal med i N10 Beredskap.
+abstrakt objekttype med påkrevet kvalitetsangivelse
 
 Egenskaper
 
@@ -8345,51 +15479,6 @@ Egenskaper
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
-      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
     <tr>
       <td>kvalitet</td>
       <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
@@ -8507,11 +15596,11 @@ Egenskaper
 Relasjoner
 
 **Arv**
-KvalitetPåkrevd
+Fellesegenskaper
 
-#### Transformatorstasjon
+##### KvalitetOpsjonell (abstrakt)
 
-område for omforming og fordeling av elektrisk energi.<br /><br />Oftest et tydelig avgrenset/inngjerdet område med mange kabler inn og ut.
+abstrakt objekttype med valgfri kvalitetsangivelse
 
 Egenskaper
 
@@ -8525,45 +15614,6 @@ Egenskaper
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
     <tr>
       <td>kvalitet</td>
       <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
@@ -8681,209 +15731,11 @@ Egenskaper
 Relasjoner
 
 **Arv**
-KvalitetOpsjonell
+Fellesegenskaper
 
-#### Ledning
+##### Konnekteringspunkt
 
-linje som fører elektrisk kraft over store avstander og der det er usikkert om det er lav- eller høyspentlinje<br /><br />Merknad:<br />Kan benyttes dersom ..MEDIUM L og ..LEDNING * 3 8
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />cable<wbr />Type</td>
-      <td>The type of a cable based on its use.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>eier</td>
-      <td>eier av ledningsnettet</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>ledningstrase</td>
-      <td>angivelse av antall kraftlinjer</td>
-      <td><a href="#kodeliste-flerlinjer">Fler<wbr />Linjer</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>hovedbruk</td>
-      <td>hovedbruken for objektet<br /><br />Merknad FKB:<br />Hovedregelen er at eieres hovedbruk av objektet bestemmer angitt bruksområde.</td>
-      <td><a href="#kodeliste-ledningsnettverkstype">Ledningsnettverkstype</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Navigasjonsinstallasjon
-
-objekt som hjelper sjøfarende å navigere på sjøen<br /><br />*Kriterier:*<br />Alle fyr og fyrlykter registrert av Kystverket (ekskludert HIB (Hurtigbåtmerke med indirekte belysning), skal med i topografisk grunndatabase. Fyr er en innretning med lys som skal vise skip og båter hvor det er trygt å ferdes på havet, langs kysten og inn til havn når det er mørkt. Fyrlykt har mindre rekkevidde enn fyr, men skal også med i N10 Beredskap.
+punkter for temaene kraftlinjer, veger, stier, bygninger, jernbane, elver, innsjøkontur og enkelte midtlinjer for innsjøer og elver som krysser riksgrensen mellom Norge og Sverige.<br /><br />Merknad:  Dataene for de respektive landene kan da settes sammen slik at man får et godt kartbilde. Det er de nasjonale kartverkene i Sverige og Norge som vedlikeholder datasettet. Kilde for endringer er fotogrammetrisk konstruksjon og digitalisering fra ortofoto.
 
 Egenskaper
 
@@ -8897,39 +15749,9 @@ Egenskaper
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
     <tr>
       <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
+      <td>konnekteringspunktets posisjon</td>
       <td>GM_<wbr />Point</td>
       <td>1</td>
     </tr>
@@ -9055,7 +15877,61 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Skytebane
+##### <a id="kodeliste-datafangstmetode"></a>«CodeList» Datafangstmetode
+
+**Definisjon:** metode for datafangst.
+
+Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-synbarhet"></a>«CodeList» Synbarhet
+
+**Definisjon:** synbarhet beskriver hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/synbarhet">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/synbarhet</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Hydrografi
+
+<a href="dgif_feature_catalogue_Hydrografi.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Hydrografi.png" alt="Datamodell DGIF - Hydrografi" style="max-width: 100%; height: auto;" /></a>
+
+##### KonnekteringVann
+
+kunstig objekt hvor senterlinjen representerer en fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp<br /><br />*Kriterier:*<br />Benyttes for å lage sammenhengende vannregistrering i områder der geometrien ikke er sammenhengende. Kan brukes for å knytte sammen bekkeforløp over dyrket mark, myrområder og liknende.<br /><br />Merknad:<br />KonnekteringVann er kun til analyseformål og bør ikke brukes i kartsammenheng.
 
 Egenskaper
 
@@ -9071,48 +15947,48 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set</td>
+      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
+      <td>senterlinje</td>
+      <td>fiktiv linje som skjøter sammen lenker der det er hull i beskrivelsen av vannforløp</td>
+      <td>GM_<wbr />Curve</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
+      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
     </tr>
     <tr>
       <td>kvalitet</td>
       <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
       <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>- datafangstmetode</td>
@@ -9225,11 +16101,11 @@ Egenskaper
 Relasjoner
 
 **Arv**
-KvalitetOpsjonell
+KvalitetPåkrevd
 
-#### Taubane
+##### ElvBekk
 
-innretning hvor tau eller vaiere bærer og eller trekker last over en strekning<br /><br />*Kriterier:*<br />Alle Taubaner lenger enn 50 meter skal med i N10 Beredskap.
+mindre vannvei for rennende vann representert ved senterlinje<br /><br />*Kriterier:*<br />Naturlig rennende vann med bredde opptil 3 meter registreres som midtlinje (vannBredde 1-2). Er vannbredden over 3 meter brukes Elvekant og Elv.<br /><br />Merknad: Det skal etableres nodepunkt mellom ElvBekk (midtlinje) og andre tilstøtende vannobjekter. Der det er naturlig skal det lages nodepunkt i 3D.
 
 Egenskaper
 
@@ -9245,7 +16121,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -9256,1353 +16132,33 @@ Egenskaper
       <td>0..1</td>
     </tr>
     <tr>
-      <td>dgif_<wbr />cableway<wbr />Type</td>
-      <td>Cableway Type. The type of a cableway based on structure and/or function.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
       <td>forløp som følger objektets sentrale del</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>taubanetype</td>
-      <td>hva slags type taubane</td>
-      <td><a href="#kodeliste-taubanetype">Taubanetype</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Gjerde
-
-oppsatt stengsel som hindrer passering. Står ofte i grensa mellom eiendommer<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 25 meter skal med i N10 Beredskap<br /><br />Fence: A man-made barrier of relatively light structure used as an enclosure or boundary.<br />Similar structures that are constructed of heavy materials (for example: stone, rock or masonry) are classified as walls.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />fence<wbr />Function</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />fence<wbr />Type</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />struct<wbr />Mat<wbr />Type</td>
-      <td>Structural Material Type. The primary type(s) of material composing a feature, exclusive of the surface.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>gjerdetype</td>
-      <td>Type gjerde</td>
-      <td><a href="#kodeliste-gjerdetype">Gjerdetype</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Rørgate
-
-rør som leder vann frem til foredlingsanlegg<br /><br />merknad<br />rør som leder vann frem til foredlingsanlegg, kraftverk, annet vassdrag, fjernvarmeanlegg, tømmerrenne, osv. Skal ligge på og/eller over bakken og være godt synlig i terrenget.<br /><br />*Kriterier:*<br />Objekter som tilfredsstiller definisjonen og som er lengre enn 25 meter skal med i N10 Beredskap. Rørgate som inngår i tettbebyggelse og bymessig bebyggelse tas ikke med som selvstendige objekter. Rørgate skal unntaksvis tas med i industriområde.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />vertical<wbr />Relative<wbr />Location</td>
-      <td>Vertical Relative Location. The relationship between the feature and the underlying ground (terrain) or waterbody bottom.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Oppdrettslokalitet
-
-fast anlegg for oppdrett av fisk i vann<br /><br />*Kriterier:*<br />alle oppdrettslokaliteter skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />aquaculture<wbr />Facility<wbr />Type</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Tank
-
-lukkede kar for oppbevaring av gass eller væsker som ikke er registrert som bygning<br /><br />*Kriterier:*<br />Alle objekter større enn 100 m² avlegges som flate, mindre enn 100 m² som punkt. Tank vist som punkt tas ikke med i bymessig bebyggelse, tettbebyggelse og industriområde. Tank som flate kan derimot tas med i industriområde.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd, KvalitetOpsjonell
-
-#### Lysløype
-
-løypetrasé som har belysning<br /><br />*Kriterier:*<br />Lysløyper i samsvar med definisjonen skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### KaiBrygge
-
-platformkonstruksjon langs land eller fra land og ut i vannet, brukt som fortøyningssted for større eller mindre fartøyer. Merknad: KaiBrygge kan være bygget over vann slik at vannkonturen registeres under konstruksjonen
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
-      <td>Shoreline Construction Type. The type of a shoreline construction (for example: a pier, a wharf, or a quay).</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Mast
-
-En mast defineres som en konstruksjon som hovedsakelig er utformet for å bære ledningsnett eller tekniske komponenter over bakkenivå.<br /><br />(For N10 velges masttype Ledningsmast)<br />Pylon - AT042 -  A pylon or pole used to support one or more cables.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />maximum<wbr />Obstacle<wbr />Height</td>
-      <td>The maximum distance from the bottom to the top of a terrain (or waterbody floor) obstacle.</td>
-      <td>Real</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>belysning</td>
-      <td>angir om det er montert ett eller flere lysarmaturer i masta</td>
-      <td>Boolean</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>konstruksjon</td>
-      <td>hvordan masta er utformet</td>
-      <td><a href="#kodeliste-mastekonstruksjon">Mastekonstruksjon</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>linjebredde</td>
-      <td>største avstanden mellom ytterfasene (ledningene) i ei mast<br /><br />Enhet: meter</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>masttype</td>
-      <td></td>
-      <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <td>vertikal<wbr />Avstand</td>
-      <td>mastens maksimale vertikale høyde over under-/omkringliggende terreng eller vannoverflate<br /><br />Enhet: meter</td>
-      <td>Real</td>
+      <td>vannbredde</td>
+      <td>grov klassifikasjon av vassdrag etter gjennomsnittelig bredde over lengre strekninger</td>
+      <td>Vann<wbr />Bredde</td>
       <td>0..1</td>
     </tr>
     <tr class="inherited-from">
@@ -10727,195 +16283,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Slipp
+##### Flomløpkant
 
-A ramp-like structure on a shoreline that is intended to facilitate the movement of vessels and/or materials (for example: logs) into or out of the water.<br />BB082<br /><br />Slipp: bane som mindre og middelstore fartøyer kan hales opp ved landsetting, bedding
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />shoreline<wbr />Ramp<wbr />Type</td>
-      <td>SLR: The type of a shoreline ramp based on its design and intended use.<br /><br />SLR = 3 Slipway (Slipp). The prepared and usually reinforced inclined surface on which keel- and bilge-blocks are laid for supporting a vessel under construction.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Demning
-
-konstruksjon for å heve vannspeilet og danne et kunstig vannmagasin, samt regulere vannføringen<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 10 meter skal med i N10 Beredskap. Demning omfatter oppbygde hindringer som skal sikre jevn vannføring til vannforsyningsanlegg eller kraftverk, eller som skal skape grunnlag for fiskeoppdrett.<br /><br />DGIF<br />Dam (BI020)<br />A barrier constructed to hold back water and raise its level to form a reservoir or to prevent flooding.
+begrensningslinje for store markerte elveløp hvor det pga regulering eller andre årsaker bare det en sjelden gang er vannføring<br /><br />*Kriterier:*<br />Benyttes kun på elveløp bredere enn 5 meter. Smalere flomløp enn<br />5 meter framstilles som elvbekk.<br /><br />Merknad:<br />Flomløp finnes fortrinnsvis i regulerte vassdrag.
 
 Egenskaper
 
@@ -10931,7 +16301,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -10945,397 +16315,25 @@ Egenskaper
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Voll
-
-opphøyd terrengformasjon anlagt for å hindre støy, ukontrollert gjennomstrømming av vann, skade fra  prosjektiler på skytebane o.l.<br /><br />*Kriterier:*<br />Alle enkeltstående voller lengre enn 25 meter skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
-      <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>skjermingsfunksjon</td>
-      <td>hvilken funksjon vollen har</td>
-      <td><a href="#kodeliste-characterstring">Character<wbr />String</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høyde<wbr />Over<wbr />Bakken</td>
-      <td>objekts høyde over bakken</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Mur
-
-vegg, vern, gjerde eller annet skille av (mur)stein eller betong<br /><br />*Kriterier:*<br />Alle enkeltstående murer lengre enn 25 meter skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
     </tr>
     <tr>
       <td>grense</td>
       <td>forløp som følger overgang mellom ulike fenomener</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -11459,9 +16457,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Skjerm
+##### MidtlinjeElvInnsjø
 
-frittstående konstruksjon laget for å skjerme mot støy eller snø, eller hindre/begrense ras og flom.<br /><br />*Kriterier:*<br />Alle enkeltstående skjermer lengre enn 25 meter skal med i N10 Beredskap.
+kunstig objekt hvor senterlinjen er en fiktiv linje som skjøter sammen en-strekselver gjennom en innsjø, - eller elveflate<br /><br />*Kriterier:*<br />Det skal etableres midtlinjer for alle elver og innsjøflatene som er en del av elvenettverket i N10 Beredskap
 
 Egenskaper
 
@@ -11477,7 +16475,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -11488,51 +16486,27 @@ Egenskaper
       <td>0..1</td>
     </tr>
     <tr>
-      <td>dgif_<wbr />fence<wbr />Function</td>
-      <td>The purpose(s) of, or intended role(s) served by, the fence<br />(FEF)</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
+      <td>Fiktiv senterlinje i innsjø</td>
       <td>GM_<wbr />Curve</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>skjermingsfunksjon</td>
-      <td>hvilken funksjon skjermen har</td>
-      <td><a href="#kodeliste-skjermingsfunksjon">Skjermings<wbr />Funksjon</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høyde<wbr />Over<wbr />Bakken</td>
-      <td>høyde over bakken (angitt i meter)</td>
-      <td>Real</td>
       <td>0..1</td>
     </tr>
     <tr class="inherited-from">
@@ -11657,9 +16631,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Campingplass
+##### Skjær
 
-CampSite - AK060<br />A designated place for recreational camping.<br /><br />faste anlegg med vaskerom, campinghytter o.l.<br /><br />*Kriterier:*<br />Campingplassen skal represebteres som ett punkt, innenfor registrert arealbruk Campingplass.
+generalisert punktobjekt for små øyer eller landareal<br /><br />*Kriterier:*<br />Alle øyer under 100 m² og smalere enn 3 meter skal med som skjær. Kun skjær som har høyde lik eller høyere enn den lokale MHV-verdien skal registreres.
 
 Egenskaper
 
@@ -11675,7 +16649,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -11689,25 +16663,25 @@ Egenskaper
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr class="inherited-from">
       <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
@@ -11831,9 +16805,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Hoppbakke
+##### Foss
 
-anlegg for skihopping med kunstig eller naturlig tilløp<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen som er lengre enn 50 meter, målt i grunnriss, fra toppen av tilløpet til enden av unnarennet skal med i N10 Beredskap.<br /><br />Merknad<br />Egenskapen lengde sier noe om størrelsen til hoppbakken og egenskapen retning er vinkelen et punktsymbol skal roteres med for å få riktig retning på hoppsymbolet. Vinkelen er satt i forhold til koordinatsystemet Euref89 UTM sone 33.
+vann i tilnærmet fritt fall<br /><br />*Kriterier:*<br />Større fosser av nasjonal- eller turistinteresse skal med i N10 Beredskap. Det skal etterstrebes at alle fosser er navnsatt.<br /><br />Merknad:<br />Foss representeres med et punkt på toppen av fossen. Der elva er et kurveobjekt knyttes punktsymbolet til kurven, og roteres slik at det står vinkelrett på elva. Er elva avlagt som flate legges punktet midt i elva og punktsymbolet roteres slik at dette står vinkelrett på elva.
 
 Egenskaper
 
@@ -11849,7 +16823,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -11863,37 +16837,31 @@ Egenskaper
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>posisjon</td>
       <td>sted som objektet eksisterer på</td>
       <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>lengde</td>
-      <td>bakkens lengde i meter</td>
-      <td>Integer</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>retning</td>
       <td>linjestykke i planet med retning</td>
       <td>Retning<br />(datatype)</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>- retningsverdi</td>
@@ -12035,195 +17003,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Pipe
+##### Kystkontur
 
-frittstående rørformete innretninger for transport av avgasser<br /><br />*Kriterier:*<br />Piper med høyde over 10 meter skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />building<wbr />Superstruct<wbr />Type</td>
-      <td>BuildingSuperstructTypeCode</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>koordinatregistering utført på topp eller bunn av et objekt</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Anleggsområde
-
-område der det pågår anleggsarbeid<br /><br /><br />-- Definition --<br />area with ongoing construction activity
+grense mellom land og sjø, definert som midlere høyvannslinje<br /><br />Merknad:<br />Tilsvarer COALNE i S-57<br /><br />*Kriterier:*<br />Kystkonturen skal være registrert fullstendig og sammenhengende.
 
 Egenskaper
 
@@ -12239,187 +17021,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />physical<wbr />Condition</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning<br /><br />-- Definition --<br />area over which an object extends</td>
-      <td>Flate</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Skytebaneinnretning
-
-Tekniske anlegg på skytebane - standplass og skiver som ikke blir registrert som f.eks bygninger og murer<br /><br />*Tilleggsbeskrivelse for produktspesifikasjonen*<br />Anlegg med standplass og nedslagsfelt/skiveholdere beregnet for skyting med håndvåpen.<br /><br />*Kriterier:*<br />Alle objekter i samsvar med definisjonen med avstand mellom standplass og nedslagsfelt/skiveholdere lengre enn 25 meter skal med i N10 Beredskap. Anlegget representeres alltid med 2 punkter. Første punkt er senter standplass, andre punkt er senter skiveholdere. Bygninger i umiddelbar nærhet av skytebanen skal utelates. I tillegg registreres omrisset av det tekniske anlegget.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -12433,23 +17035,23 @@ Egenskaper
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
-      <td>senterlinje</td>
-      <td>forløp som følger objektets sentrale del</td>
+      <td>grense</td>
+      <td>forløp som følger overgang mellom ulike fenomener</td>
       <td>GM_<wbr />Curve</td>
       <td>0..1</td>
     </tr>
@@ -12575,9 +17177,9 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Ruin
+##### KanalGrøft
 
-Synlig mur som er rester etter tidligere byggverk<br /><br />*Kriterier:*<br />Ruin brukes kun om gamle, forfalne murer. For nye/vedlikeholdte murer/byggverk brukes andre objekttyper.
+rennende vann der forløpet er menneskeskapt<br /><br /><br />-- Definition --<br />Running water where the water course is made by humans.
 
 Egenskaper
 
@@ -12593,7 +17195,7 @@ Egenskaper
   <tbody>
     <tr>
       <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
+      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values. EXAMPLE: transportationSystemType.</td>
       <td>Character<wbr />String</td>
       <td>0..1</td>
     </tr>
@@ -12607,756 +17209,30 @@ Egenskaper
       <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
       <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>høydereferanse</td>
-      <td>angivelse av om registreringen er utført på topp eller bunn av et element- f.eks. en skråning- mur osv.</td>
-      <td><a href="#kodeliste-høydereferanse">Høydereferanse</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
+      <td>0..1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />source<wbr />Identifier</td>
       <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
       <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
+      <td>senterlinje</td>
+      <td>forløp som følger objektets sentrale del<br /><br />-- Definition --<br />cource follwed by the central part of the object</td>
+      <td>Kurve</td>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Gruve
-
-ikke dagbrudd og skjerp, hvor gruveinngangen er tydelig<br /><br />*Kriterier:*<br />Tunnel eller system av utsprengte ganger i fast fjell hvor tunnelinngangen er tydelig og hvorfra det utvinnes, eller har blitt utvunnet, malm eller mineraler. Alle objekter som tilfredsstiller definisjonen skal med. Punktet plasseres så nær gruveinngangen om mulig. Gruve omfatter ikke masseuttak (dagbrudd).
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />extraction<wbr />Mine<wbr />Type</td>
-      <td>Extraction Mine Type Code: The type of an extraction mine.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
     </tr>
     <tr>
       <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
       <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
       <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Svømmebasseng
-
-basseng for svømming og vannlek<br /><br />*Kriterier:*<br />Alle objekter større enn 100 m² skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Tårn
-
-(pakke BygningsmessigeAnlegg)<br />høy bygningsmessig konstruksjon hvor høyden er stor i forhold til bygningens areal i grunnplanet<br />Merknad: Omfatter alle tårn med unntak av de tårn som har en mer spesifisert beskrivelse- som f.eks Silo og tank.<br />Eksempel: Måletårn og stupetårn<br /><br />*Kriterier:*<br />Objekter høyere enn 10 meter skal med i N10 Beredskap. Tårn tas ikke med i bymessig bebyggelse, tettbebyggelse og industriområde.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetPåkrevd</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetPåkrevd
-
-#### Vindturbin
-
-vindturbin er en mekanisk innretning som omdanner vindenergi til rotasjonsenergi, og som inngår som en viktig komponent i et vindkraftverk.<br /><br />*Kriterier:*<br />Alle objektene i samsvar med definisjonen skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />rotor<wbr />Diameter</td>
-      <td>The diameter of a rotor</td>
-      <td>Real</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />maximum<wbr />Obstacle<wbr />Height</td>
-      <td>The maximum distance from the bottom to the top of a terrain (or waterbody floor) obstacle.</td>
-      <td>Real</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>posisjon</td>
-      <td>sted som objektet eksisterer på</td>
-      <td>GM_<wbr />Point</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>rotorbladlengde</td>
-      <td>lengde rotorblad<br /><br />Enhet: meter</td>
-      <td>Real</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>navhøyde</td>
-      <td>vertikal avstand fra omkringliggende terreng eller vann og til topp vindturbintårn<br /><br />Enhet: meter</td>
-      <td>Real</td>
+      <td>vann<wbr />Bredde</td>
+      <td>gir informasjon om hvordan elv/bekk og kanal/grøft grovt er klassifisert etter bredde<br /><br />-- Definition --<br />gives information about how a river/brook and a channel/trench are classified according to width</td>
+      <td>Vann<wbr />Bredde</td>
       <td>0..1</td>
     </tr>
     <tr class="inherited-from">
@@ -13481,529 +17357,11 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### FlyteBrygge
+#### Pakke: Høyde
 
-flytende plattform som er forankret til bunn og hvor plasseringen kan avhenge av vind og strømretning<br /><br />-- Definition --<br />An artificial structure attached to land bordering a body of water and fixed in position.<br />-- Description --<br />It is usually fixed to the waterbody bottom (for example: a mole) but may occasionally be fixed in position (for example: attached to the shore at one end and held between pilings at the other), but floating. Shoreline constructions are normally used for berthing and/or protection.
+<a href="dgif_feature_catalogue_H_yde.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_H_yde.png" alt="Datamodell DGIF - Høyde" style="max-width: 100%; height: auto;" /></a>
 
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />shoreline<wbr />Construction<wbr />Type</td>
-      <td>The type of a shoreline construction (for example: a pier, a wharf, or a quay).<br />(FlytteBrygge, KaiBrygge, Molo, Pir)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Parkeringsområde
-
-Område for parkering av kjøretøy<br /><br />*Kriterier:*<br />Alle parkeringsområder som er naturlig utgangspunkt for tur- og friluftsliv skal med i N10 Beredskap. Parkeringsområder i tettbebyggelse og bymessigbebyggelse med flate over 500 kvm skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>int</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>int</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td>The identifier of the source data set that was used to define the digital representation of the feature or data set.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Tribune
-
-opparbeidet anlegg av metall- stein- mur eller tre for betjening av publikum på kulturarenaer, særlig idrettsanlegg<br />Merknad: Tribune som er innredet for bruk, f.eks. som kontor eller butikk, vil være en bygningsenhet.<br /><br />*Kriterier:*<br />Alle flater over 500 m² skal med i N10 Beredskap.
-
-Egenskaper
-
-<table class="feature-attribute-table">
-  <thead>
-    <tr>
-      <th>Egenskap</th>
-      <th>Beskrivelse</th>
-      <th>Type</th>
-      <th>Multiplisitet</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type</td>
-      <td>Alpha Code: A code consisting of the short name: upper camel case for feature types (e.g. GeneralBuilding) and lower camel case for attributes and values<br />EXAMPLE: transportationSystemType.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />Feature<wbr />Type531</td>
-      <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />modification<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time when a digital representation (for example: of a feature or a geographic name) was created or modified.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />currency<wbr />Date<wbr />Time</td>
-      <td>The date and, optionally, time assigned to a data set (for example: the digital representation of a single feature or a set of features) as a whole that provides an overall assessment of its currency.</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>dgif_<wbr />source<wbr />Identifier</td>
-      <td></td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>område</td>
-      <td>objektets utstrekning</td>
-      <td>GM_<wbr />Surface</td>
-      <td>1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra KvalitetOpsjonell</th>
-    </tr>
-    <tr>
-      <td>kvalitet</td>
-      <td>beskrivelse av kvaliteten på stedfestingen<br /><br />Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</td>
-      <td>Posisjonskvalitet<br />(datatype)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode</td>
-      <td>metode for datafangst.<br />Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- synbarhet</td>
-      <td>beskrivelse av hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).</td>
-      <td><a href="#kodeliste-synbarhet">Synbarhet</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- datafangstmetode<wbr />Høyde</td>
-      <td>metoden brukt for høyderegistrering av posisjon.<br /><br />Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</td>
-      <td><a href="#kodeliste-datafangstmetode">Datafangstmetode</a><br />(kodeliste)</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>- nøyaktighet<wbr />Høyde</td>
-      <td>standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm<br /><br />I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.<br /><br />Merknad:<br />Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</td>
-      <td>Integer</td>
-      <td>0..1</td>
-    </tr>
-    <tr class="inherited-from">
-      <th colspan="4" scope="rowgroup">Arvet fra Fellesegenskaper</th>
-    </tr>
-    <tr>
-      <td>identifikasjon</td>
-      <td>unik identifikasjon av et objekt</td>
-      <td>Identifikasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- lokal<wbr />Id</td>
-      <td>lokal identifikator av et objekt<br /><br />Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- navnerom</td>
-      <td>navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI<br /><br />Eksempel: <a href="http://data.geonorge.no/SentraltStedsnavnsregister/1.0">http://data.geonorge.no/SentraltStedsnavnsregister/1.0</a><br /><br />Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- versjon<wbr />Id</td>
-      <td>identifikasjon av en spesiell versjon av et geografisk objekt (instans)</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>oppdateringsdato</td>
-      <td>tidspunkt for siste endring på objektet</td>
-      <td>Date<wbr />Time</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>datafangstdato</td>
-      <td>dato når objektet siste gang ble registrert/observert/målt i terrenget</td>
-      <td>Date</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>sluttdato</td>
-      <td>Tid for når denne versjonen av objektet var erstattet eller opphørt å eksistere.</td>
-      <td>Date<wbr />Time</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>verifiseringsdato</td>
-      <td>dato når dataene er fastslått å være i samsvar med virkeligheten.</td>
-      <td>Date</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>informasjon</td>
-      <td>generell opplysning.</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>opphav</td>
-      <td>referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde<br /><br />Merknad:<br />Kan også beskrive navn på person og årsak til oppdatering</td>
-      <td>Opphavsinformasjon<br />(datatype)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- opphav<wbr />Data</td>
-      <td>kilde til kartdataobjekt<br /><br />Eksempel:<br />FKB-AR5, FKB-bygning eller N50 Kartdata</td>
-      <td>Character<wbr />String</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>- objektpeker</td>
-      <td>arvet id fra opphavData</td>
-      <td>Character<wbr />String</td>
-      <td>0..1</td>
-    </tr>
-  </tbody>
-</table>
-
-Relasjoner
-
-**Arv**
-KvalitetOpsjonell
-
-#### Høydekurve
+##### Høydekurve
 
 linje i terrenget med fast høydeverdi (z-verdi) over referansehøyden<br /><br />Merknad: Høydekurver skal ikke krysse hverandre, bortsett fra der dette er tilfelle (overheng). N10 Beredskap skal ha en ekvidistanse på 5 m.<br /><br />ElevationContour: A line connecting points having the same elevation value relative to a vertical datum.
 
@@ -14213,7 +17571,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Terrengpunkt
+##### Terrengpunkt
 
 punkt i terrenget med målt høydeverdi som brukes for å angi høyde på markerte flater i terrenget som for eksempel sadler og store flater, i veg- og gatekryss og andre kryss mellom samferdselslinjer, på gårdsplasser utenfor hovedinnganger og på parkeringsplasser
 
@@ -14417,7 +17775,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Trigonometriskpunkt
+##### Trigonometriskpunkt
 
 punkt i terrenget med målt høydeverdi som brukes for å angi høyde på markerte flater i terrenget som for eksempel sadler og store flater, i veg- og gatekryss og andre kryss mellom samferdselslinjer, på gårdsplasser utenfor hovedinnganger og på parkeringsplasser
 
@@ -14440,7 +17798,7 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>dgif_<wbr />Featyre<wbr />Type531</td>
+      <td>dgif_<wbr />Feature<wbr />Type531</td>
       <td>531 Code: A code consisting of 5 characters (2 letters and 3 numbers) for feature types.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
@@ -14627,7 +17985,87 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Interessepunkt
+##### <a id="kodeliste-høydekurvetype"></a>«CodeList» Høydekurvetype
+
+**Definisjon:** type høydekurve
+
+Eksempel: høydekurve, hjelpekurve eller forsenkningskurve
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydekurvetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydekurvetype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-mediumhøyde"></a>«CodeList» MediumHøyde
+
+**Definisjon:** objektets beliggenhet i forhold til jordoverflaten
+
+Eksempel:
+Veg på bro, i tunnel, inne i et bygningsmessig anlegg, etc.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/mediumh%C3%B8yde">https://register.geonorge.no/sosi-kodelister/kartdata/mediumh%C3%B8yde</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-høydepunkttype"></a>«CodeList» Høydepunkttype
+
+**Definisjon:** Type høydepunkt
+
+Eksempel: forsenkningspunkt, toppunkt, trigonometriskPunkt eller terrengpunkt
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydepunkttype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydepunkttype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Interessepunkt (POI)
+
+<a href="dgif_feature_catalogue_Interessepunkt_POI.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Interessepunkt_POI.png" alt="Datamodell DGIF - Interessepunkt (POI)" style="max-width: 100%; height: auto;" /></a>
+
+##### Interessepunkt
 
 en spesifikk lokalitet som noen kan finne nyttig eller interessant
 
@@ -14819,7 +18257,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Flyplass
+##### Flyplass
 
 Egenskaper
 
@@ -15051,7 +18489,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Sykehus
+##### Sykehus
 
 Egenskaper
 
@@ -15235,7 +18673,62 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### ReligiousBuildings
+##### <a id="kodeliste-iatakode"></a>«CodeList» IATAKode
+
+**Definisjon:** unik kode for lufthavner.
+
+Merknad1: Ikke alle lufthavner har IATA kode.
+Merknad 2: Bare norske lufthavner er tatt med her.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/iatakode">https://register.geonorge.no/sosi-kodelister/kartdata/iatakode</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-icaokode"></a>«CodeList» ICAOKode
+
+**Definisjon:** angivelse av lufthavn ved &lt;a href="C:\\wiki\\Kode"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;kode&lt;/u&gt;&lt;/font&gt;&lt;/a&gt; på fire &lt;a href="C:\\w\\index.php?title=Alfanumerisk&amp;action=edit&amp;redlink=1"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;alfanumeriske&lt;/u&gt;&lt;/font&gt;&lt;/a&gt; &lt;a href="C:\\wiki\\Tegn"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;tegn&lt;/u&gt;&lt;/font&gt;&lt;/a&gt;.
+
+Merknad: Den første bokstaven tilordnes etter kontinent og angir et land eller en gruppe land på det samme kontinentet. Den andre bokstaven angir landet og de to siste angir lufthavn.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/icaokode">https://register.geonorge.no/sosi-kodelister/kartdata/icaokode</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: POI
+
+<a href="dgif_feature_catalogue_POI.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_POI.png" alt="Datamodell DGIF - POI" style="max-width: 100%; height: auto;" /></a>
+
+##### ReligiousBuildings
 
 Egenskaper
 
@@ -15390,7 +18883,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### WasteWaterTreatmentPlants
+##### WasteWaterTreatmentPlants
 
 Egenskaper
 
@@ -15665,7 +19158,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Museums
+##### Museums
 
 Egenskaper
 
@@ -15814,7 +19307,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### SurveillanceProhibitedAreas
+##### SurveillanceProhibitedAreas
 
 Egenskaper
 
@@ -15999,7 +19492,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PowerPlants
+##### PowerPlants
 
 Egenskaper
 
@@ -16154,7 +19647,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### RestrictedAirspace
+##### RestrictedAirspace
 
 Egenskaper
 
@@ -16339,7 +19832,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Embassies
+##### Embassies
 
 Egenskaper
 
@@ -16506,7 +19999,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### CulturalEnvironmentsUNESCO
+##### CulturalEnvironmentsUNESCO
 
 Egenskaper
 
@@ -16649,7 +20142,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### HarboursAggregatedPoints
+##### HarboursAggregatedPoints
 
 Egenskaper
 
@@ -16816,7 +20309,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### HazardousMaterialsFacilities
+##### HazardousMaterialsFacilities
 
 Egenskaper
 
@@ -17007,7 +20500,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PoliceStations
+##### PoliceStations
 
 Egenskaper
 
@@ -17132,7 +20625,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PleasureBoats
+##### PleasureBoats
 
 Egenskaper
 
@@ -17353,7 +20846,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### BaseStations
+##### BaseStations
 
 Egenskaper
 
@@ -17472,7 +20965,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### AirRaidShelters
+##### AirRaidShelters
 
 Egenskaper
 
@@ -17759,7 +21252,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### MilitaryShipRepair
+##### MilitaryShipRepair
 
 Egenskaper
 
@@ -17980,7 +21473,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### UNESCO
+##### UNESCO
 
 Egenskaper
 
@@ -18123,7 +21616,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Culturalsites
+##### Culturalsites
 
 Egenskaper
 
@@ -18266,7 +21759,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### MajorAccidentFacilities
+##### MajorAccidentFacilities
 
 Egenskaper
 
@@ -18475,7 +21968,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### MetalIndustry
+##### MetalIndustry
 
 Egenskaper
 
@@ -18678,7 +22171,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Immovableobjects
+##### Immovableobjects
 
 Egenskaper
 
@@ -18815,7 +22308,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### AnchoringAreaPoints
+##### AnchoringAreaPoints
 
 Egenskaper
 
@@ -18982,7 +22475,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### AirportHelipadTouchdownPoints
+##### AirportHelipadTouchdownPoints
 
 Egenskaper
 
@@ -19377,7 +22870,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### DischargePoints
+##### DischargePoints
 
 Egenskaper
 
@@ -19652,7 +23145,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### CattleFarms
+##### CattleFarms
 
 Egenskaper
 
@@ -19855,7 +23348,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### CivilianShipyards
+##### CivilianShipyards
 
 Egenskaper
 
@@ -20076,7 +23569,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### DroneNoFlyZones
+##### DroneNoFlyZones
 
 Egenskaper
 
@@ -20261,7 +23754,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### FireStation
+##### FireStation
 
 Egenskaper
 
@@ -20464,7 +23957,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### EmergencyResponseServiceCenters
+##### EmergencyResponseServiceCenters
 
 Egenskaper
 
@@ -20595,7 +24088,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### ISPSPorts
+##### ISPSPorts
 
 Egenskaper
 
@@ -20762,7 +24255,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Daycares
+##### Daycares
 
 Egenskaper
 
@@ -20965,7 +24458,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PharamaceuticalRawMaterials
+##### PharamaceuticalRawMaterials
 
 Egenskaper
 
@@ -21174,7 +24667,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### GasStations
+##### GasStations
 
 Egenskaper
 
@@ -21317,7 +24810,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PorkFarms
+##### PorkFarms
 
 Egenskaper
 
@@ -21520,7 +25013,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Hospitals
+##### Hospitals
 
 Egenskaper
 
@@ -21597,7 +25090,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Schools
+##### Schools
 
 Egenskaper
 
@@ -21794,7 +25287,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### SportsCenters
+##### SportsCenters
 
 Egenskaper
 
@@ -21997,7 +25490,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### FireStationAreas
+##### FireStationAreas
 
 Egenskaper
 
@@ -22146,7 +25639,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Transformers
+##### Transformers
 
 Egenskaper
 
@@ -22289,7 +25782,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Prisons
+##### Prisons
 
 Egenskaper
 
@@ -22444,7 +25937,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### SheepFarms
+##### SheepFarms
 
 Egenskaper
 
@@ -22647,7 +26140,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PoultryFarms
+##### PoultryFarms
 
 Egenskaper
 
@@ -22850,7 +26343,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### MixedLivestockFarms
+##### MixedLivestockFarms
 
 Egenskaper
 
@@ -23053,7 +26546,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### FireContagionAreas
+##### FireContagionAreas
 
 Egenskaper
 
@@ -23184,7 +26677,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### GoatFarms
+##### GoatFarms
 
 Egenskaper
 
@@ -23387,7 +26880,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### SmallWaterworks
+##### SmallWaterworks
 
 Egenskaper
 
@@ -23602,7 +27095,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### Laundromats
+##### Laundromats
 
 Egenskaper
 
@@ -23757,7 +27250,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### ExplosiveFacilities
+##### ExplosiveFacilities
 
 Egenskaper
 
@@ -23960,7 +27453,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### ShipRepair
+##### ShipRepair
 
 Egenskaper
 
@@ -24181,7 +27674,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### PharmaceuticalPreparations
+##### PharmaceuticalPreparations
 
 Egenskaper
 
@@ -24396,7 +27889,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### UrbanAreas
+##### UrbanAreas
 
 Egenskaper
 
@@ -24521,7 +28014,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### CustomsOffices
+##### CustomsOffices
 
 Egenskaper
 
@@ -24682,7 +28175,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### AsylumReceptionCenters
+##### AsylumReceptionCenters
 
 Egenskaper
 
@@ -24819,7 +28312,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### MilitaryShipyards
+##### MilitaryShipyards
 
 Egenskaper
 
@@ -25040,7 +28533,11 @@ Egenskaper
   </tbody>
 </table>
 
-#### Naturvernområde
+#### Pakke: Restriksjonsområder
+
+<a href="dgif_feature_catalogue_Restriksjonsomr_der.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Restriksjonsomr_der.png" alt="Datamodell DGIF - Restriksjonsområder" style="max-width: 100%; height: auto;" /></a>
+
+##### Naturvernområde
 
 naturvernområde
 
@@ -25253,7 +28750,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Naturverngrense – rolle: avgrensesAvNaturverngrense – kardinalitet: 0..*
 
-#### Allmenning
+##### Allmenning
 
 område som alle, eller en bestemt gruppe har bruksrett til<br /><br />Merknad: Det er ofte vilkår om at den brukerettigede må ha en eiendom av en viss størrelse. Eksempel på rettigheter er beiterett, hogstrett og fiskerett.
 
@@ -25448,7 +28945,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Allmenninggrense – rolle: avgrensesAvAllmenninggrense – kardinalitet: 0..*
 
-#### Skytefeltgrense
+##### Skytefeltgrense
 
 avgrenser skytefelt
 
@@ -25622,7 +29119,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Naturverngrense
+##### Naturverngrense
 
 avgrenser et naturvernområde
 
@@ -25796,7 +29293,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Flyplassavgrensning
+##### Flyplassavgrensning
 
 avgrensning av flyplassområde
 
@@ -25970,7 +29467,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Skytefelt
+##### Skytefelt
 
 område for militære avdelingers skarpskyteøvelse til lands og/eller til vanns<br /><br />Merknad: Gjelder også testfelt knyttet til våpen- spregningsindustri
 
@@ -26165,7 +29662,7 @@ KvalitetOpsjonell
 **Assosiasjoner**
 Skytefeltgrense – rolle: avgrensesAvSkytefeltgrense – kardinalitet: 0..*
 
-#### Allmenninggrense
+##### Allmenninggrense
 
 avgrensning av allmenning
 
@@ -26339,7 +29836,80 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Stasjon
+##### <a id="kodeliste-verneform"></a>«CodeList» Verneform
+
+**Definisjon:** verneformer som sorterer under forskjellig lovverk og restriksjoner
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/verneform">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/verneform</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-allmenningtype"></a>«CodeList» Allmenningtype
+
+**Definisjon:** nærmere inndeling av allmenninger
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/allmenningtype">https://register.geonorge.no/sosi-kodelister/kartdata/allmenningtype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-skytefeltstatus"></a>«CodeList» Skytefeltstatus
+
+**Definisjon:** angir skytefeltstatus
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/skytefeltstatus">https://register.geonorge.no/sosi-kodelister/kartdata/skytefeltstatus</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Samferdsel
+
+<a href="dgif_feature_catalogue_Samferdsel.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Samferdsel.png" alt="Datamodell DGIF - Samferdsel" style="max-width: 100%; height: auto;" /></a>
+
+##### Stasjon
 
 representasjonspunkt for stasjon, holdeplass eller godsterminal<br /><br />*Kriterier*<br />Alle jernbanestasjoner som har av- og påstigning for passasjerer eller lasting/lossing skal med i N10 Beredskap. Nedlagte stasjoner tas ikke med. Stasjonspunktet skal knyttes til jernbanelinjen.
 
@@ -26561,7 +30131,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Vegsperring
+##### Vegsperring
 
 An obstruction associated with a transportation route (for example: a road, a railway, a tunnel, a bridge, etc.) to constrain, restrict, and/or prevent passage of vehicles.<br />VehicleBarrier<br />AP041<br /><br />fysisk sperring av vegen
 
@@ -26753,7 +30323,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Veglenke
+##### Veglenke
 
 objekttype som representerer lenker i vegnettet<br />Eksempel: NVDB Referanselenkedeler<br />*Tilleggsbeskrivelse for produktspesifikasjonen:*<br />Trasé for transportmiddel (f.eks. bil, traktor, ferje) eller gående.<br /><br />*Kriterier:*<br />Alle bilferjeruter i privat og offentlig vegsamband tas med. Ruten må være fast i hele eller deler av året. Strekninger der kjøretøyet må heises om bord i ferjen kodes som Passasjerferje.<br /><br />Der bilferje- og passasjerferjestrekningen er sammenfallende fra anløp- til anløpssted beholdes kun bilferjestrekningen. Dersom en ferjestrekning har to forskjellige vegnummer, brukes det laveste nummeret.<br /><br />Passasjerferje på innsjøer og hav mellom faste anløpssteder, tas med. Ruten må være fast i hele eller deler av året.<br /><br />DGIF<br />-- Definition --<br />A distinct strip of land or way used for the purpose of ground transit by vehicles, people and/or animals, with the exception of vehicles that travel along rails.<br />-- Description --<br />It may be formally planned, prepared and/or marked for the purpose, for example; a road, sidewalk, footway or trail. Or it may also be created by the consequence of regular use that has changed the surface condition from the surrounding area thus distinguishing the way, for example; a drove or 'desire path/line'.
 
@@ -27047,7 +30617,7 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### Bane
+##### Bane
 
 teoretisk linje som representerer ett enkelt eller flere parallelle spor som del av en banestrekning<br /><br />*Kriterier:*<br />Banestrekningen behøver ikke å ha regelmessig trafikk. Bane innenfor industriområder tas også med.<br /><br />DGIF<br />-- Definition --<br />One or more railway tracks that is operated for the conveyance of passengers and/or goods.<br />-- Description --<br />These tracks may be part of a larger railway network or they may be isolated sections to support specific activities inside, or between, facilities.
 
@@ -27281,7 +30851,224 @@ Relasjoner
 **Arv**
 KvalitetPåkrevd
 
-#### FellesTekst (abstrakt)
+##### <a id="kodeliste-vegsperringtype"></a>«CodeList» Vegsperringtype
+
+**Definisjon:** angir type vegsperring
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typevegsperring">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typevegsperring</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-typeveg"></a>«CodeList» TypeVeg
+
+**Definisjon:** angir type veg
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typeveg">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typeveg</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-vegkategori"></a>«CodeList» Vegkategori
+
+**Definisjon:** kategorisering som angir på hvilket nivå vegmyndigheten for strekningen ligger
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/vegkategori">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/vegkategori</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-vegfase"></a>«CodeList» Vegfase
+
+**Definisjon:** angir vegens fase i livet
+
+Eksempel:
+EksisterendeVeg, PlanlagtVeg eller VegUnderBygging
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/vegfase">https://register.geonorge.no/sosi-kodelister/kartdata/vegfase</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-motorvegtype"></a>«CodeList» Motorvegtype
+
+**Definisjon:** klassifisering av veger etter grad av vilkår med hensyn til f.eks. fart, avkjøringer/kryss og antall kjørefelt
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/motorvegtype">https://register.geonorge.no/sosi-kodelister/kartdata/motorvegtype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-rutemerking"></a>«CodeList» RuteMerking
+
+**Definisjon:** forteller om det er merking  langs en sti, løype, veg, sykkelvei mv
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/rutemerking">https://register.geonorge.no/sosi-kodelister/kartdata/rutemerking</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-medium"></a>«CodeList» Medium
+
+**Definisjon:** objektets beliggenhet i forhold til jordoverflaten
+
+Eksempel:
+Veg på bro, i tunnel, inne i et bygningsmessig anlegg, etc.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/medium">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/medium</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-jernbanetype"></a>«CodeList» Jernbanetype
+
+**Definisjon:** klassifisering av jernbaneanlegg i hht. konstruksjon/dimensjonering
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanetype</a></td>
+    </tr>
+  </tbody>
+</table>
+
+##### <a id="kodeliste-jernbanestatus"></a>«CodeList» Jernbanestatus
+
+**Definisjon:** definerer status for drift på en banestrekning
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanestatus">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanestatus</a></td>
+    </tr>
+  </tbody>
+</table>
+
+#### Pakke: Stedsnavn
+
+<a href="dgif_feature_catalogue_Stedsnavn.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue_Stedsnavn.png" alt="Datamodell DGIF - Stedsnavn" style="max-width: 100%; height: auto;" /></a>
+
+##### FellesTekst (abstrakt)
 
 abstrakt objekt som bærer en felles egenskaper som brukes på tekstobjektene
 
@@ -27378,7 +31165,7 @@ Egenskaper
   </tbody>
 </table>
 
-#### StedsnavnTekst
+##### StedsnavnTekst
 
 StedsnavnTekst er stedsnavn fra SSR tilpasset visning på kart
 
@@ -27555,7 +31342,7 @@ Relasjoner
 **Arv**
 FellesTekst
 
-#### PresentasjonTekst
+##### PresentasjonTekst
 
 PresentasjonTekst benyttes for høydetall som skal presenteres på kartet.<br /><br />Merknad: Kodelista teksttype angir hva slags type objekt høydetall står til.
 
@@ -27678,1040 +31465,7 @@ Relasjoner
 **Arv**
 FellesTekst
 
-### Kodelister
-
-#### <a id="kodeliste-datafangstmetode"></a>«CodeList» Datafangstmetode
-
-**Definisjon:** metode for datafangst.
-
-Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-synbarhet"></a>«CodeList» Synbarhet
-
-**Definisjon:** synbarhet beskriver hvor godt objektene framgår i datagrunnlaget for posisjonering (f.eks. flybildene).
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/synbarhet">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/synbarhet</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-grensepunkttype"></a>«CodeList» Grensepunkttype
-
-**Definisjon:** Angivelse av hva slags grensemerke som er brukt i terrenget.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/grensepunkttype">https://register.geonorge.no/sosi-kodelister/kartdata/grensepunkttype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-fylkesnummer"></a>«CodeList» Fylkesnummer
-
-**Definisjon:** nummerering av fylker
-
-Merknad: Inneholder fremtidige, gyldige og utgåtte nummer. Fylket skal alltid ha 2 sifre, dvs. eventuelt med ledende null.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-kommunenummer"></a>«CodeList» Kommunenummer
-
-**Definisjon:** nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre
-
-Merknad 1: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.
-
-Merknad 2: Modelleringsverktøyet Enterprise Architect håndterer ikke samiske tegn eller tankestrek. Det betyr at det vil forekomme avvik mellom definisjonene i denne lista i SOSI modellregister og definisjonene i offisielt standarddokument.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-typeavgrensning"></a>«CodeList» TypeAvgrensning
-
-**Definisjon:** oversikt over ulike typer avgrensingslinjer.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-avgrensning">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-avgrensning</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-arealressurstreslag"></a>«CodeList» ArealressursTreslag
-
-**Definisjon:** inndeling etter fordeling av kronedekket mellom bartrær og lauvtrær
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressurstreslag">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressurstreslag</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-lufthavntype"></a>«CodeList» Lufthavntype
-
-**Definisjon:** angivelse av type lufthavn
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/lufthavntype">https://register.geonorge.no/sosi-kodelister/kartdata/lufthavntype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-trafikktype"></a>«CodeList» Trafikktype
-
-**Definisjon:** angivelse av type rutetrafikk
-
-Merknad: Benyttes i N50 Kartdata i forhold til luftfart
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/trafikktype">https://register.geonorge.no/sosi-kodelister/kartdata/trafikktype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-retningsenhet"></a>«CodeList» Retningsenhet
-
-**Definisjon:** enhet for retning
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/retningsenhet">https://register.geonorge.no/sosi-kodelister/kartdata/retningsenhet</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-retningsreferanse"></a>«CodeList» Retningsreferanse
-
-**Definisjon:** referansesystem for retning
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse">https://register.geonorge.no/sosi-kodelister/kartdata/retningsreferanse</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-vannbredde"></a>«CodeList» VannBredde
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/vann/5.0/vannbredde">https://register.geonorge.no/sosi-kodelister/fkb/vann/5.0/vannbredde</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-arealressursarealtype"></a>«CodeList» ArealressursArealtype
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursarealtype">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursarealtype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-arealressursskogbonitet"></a>«CodeList» ArealressursSkogbonitet
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursskogbonitet">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursskogbonitet</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-arealressursgrunnforhold"></a>«CodeList» ArealressursGrunnforhold
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursgrunnforhold">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/arealressursgrunnforhold</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-klassifiseringsmetode"></a>«CodeList» Klassifiseringsmetode
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/klassifiseringsmetode">https://register.geonorge.no/sosi-kodelister/fkb/ar5/5.0/klassifiseringsmetode</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-høydereferanse"></a>«CodeList» Høydereferanse
-
-**Definisjon:** koordinatregistering utført på topp eller bunn av et objekt
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/hoydereferanse">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/hoydereferanse</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-bygningstypekode"></a>«CodeList» BygningstypeKode
-
-**Definisjon:** bygningstype sier hva bygningen er brukt til
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/bygningstypekode">https://register.geonorge.no/sosi-kodelister/kartdata/bygningstypekode</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-betjeningsgrad"></a>«CodeList» Betjeningsgrad
-
-**Definisjon:** beskrivelse av hvilke servicefunksjoner som er tilgengelige
-
-
--- Definition - -
-description of which service functions are available
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/betjeningsgrad">https://register.geonorge.no/sosi-kodelister/kartdata/betjeningsgrad</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-hytteeier"></a>«CodeList» Hytteeier
-
-**Definisjon:** eieren av en turisthytte
-
-
--- Definition - -
-the owner of a cabin
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/hytteeier">https://register.geonorge.no/sosi-kodelister/kartdata/hytteeier</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-tilgjengelighet"></a>«CodeList» Tilgjengelighet
-
-**Definisjon:** beskriver om hytta er låst eller ulåst.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/tilgjengelighet">https://register.geonorge.no/sosi-kodelister/kartdata/tilgjengelighet</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-flerlinjer"></a>«CodeList» FlerLinjer
-
-**Definisjon:** angivelse av antall kraftlinjer
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/flerlinjer">https://register.geonorge.no/sosi-kodelister/kartdata/flerlinjer</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-ledningsnettverkstype"></a>«CodeList» Ledningsnettverkstype
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/ledningsnettverkstype">https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/ledningsnettverkstype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-taubanetype"></a>«CodeList» Taubanetype
-
-**Definisjon:** hva slags type taubane
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/taubanetype">https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/taubanetype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-gjerdetype"></a>«CodeList» Gjerdetype
-
-**Definisjon:** Type gjerde
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/gjerdetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/gjerdetype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-mastekonstruksjon"></a>«CodeList» Mastekonstruksjon
-
-**Definisjon:** hvordan masta er konstruert
-
-Merknad: Enkelte av kodene er stereotypet for å fortelle hvor konstruksjonstypen er hentet fra.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/mastekonstruksjon">https://register.geonorge.no/sosi-kodelister/fkb/ledning/5.0/mastekonstruksjon</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-characterstring"></a>«CodeList» CharacterString
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-interessepunkt">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/type-interessepunkt</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-skjermingsfunksjon"></a>«CodeList» SkjermingsFunksjon
-
-**Definisjon:** ulike funksjoner en skjerm kan ha
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/skjermingsfunksjon">https://register.geonorge.no/sosi-kodelister/fkb/bygnanlegg/5.0/skjermingsfunksjon</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-høydekurvetype"></a>«CodeList» Høydekurvetype
-
-**Definisjon:** type høydekurve
-
-Eksempel: høydekurve, hjelpekurve eller forsenkningskurve
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydekurvetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydekurvetype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-mediumhøyde"></a>«CodeList» MediumHøyde
-
-**Definisjon:** objektets beliggenhet i forhold til jordoverflaten
-
-Eksempel:
-Veg på bro, i tunnel, inne i et bygningsmessig anlegg, etc.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/mediumh%C3%B8yde">https://register.geonorge.no/sosi-kodelister/kartdata/mediumh%C3%B8yde</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-høydepunkttype"></a>«CodeList» Høydepunkttype
-
-**Definisjon:** Type høydepunkt
-
-Eksempel: forsenkningspunkt, toppunkt, trigonometriskPunkt eller terrengpunkt
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydepunkttype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/h%C3%B8ydepunkttype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-iatakode"></a>«CodeList» IATAKode
-
-**Definisjon:** unik kode for lufthavner.
-
-Merknad1: Ikke alle lufthavner har IATA kode.
-Merknad 2: Bare norske lufthavner er tatt med her.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/iatakode">https://register.geonorge.no/sosi-kodelister/kartdata/iatakode</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-icaokode"></a>«CodeList» ICAOKode
-
-**Definisjon:** angivelse av lufthavn ved &lt;a href="C:\\wiki\\Kode"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;kode&lt;/u&gt;&lt;/font&gt;&lt;/a&gt; på fire &lt;a href="C:\\w\\index.php?title=Alfanumerisk&amp;action=edit&amp;redlink=1"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;alfanumeriske&lt;/u&gt;&lt;/font&gt;&lt;/a&gt; &lt;a href="C:\\wiki\\Tegn"&gt;&lt;font color="#0000ff"&gt;&lt;u&gt;tegn&lt;/u&gt;&lt;/font&gt;&lt;/a&gt;.
-
-Merknad: Den første bokstaven tilordnes etter kontinent og angir et land eller en gruppe land på det samme kontinentet. Den andre bokstaven angir landet og de to siste angir lufthavn.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/icaokode">https://register.geonorge.no/sosi-kodelister/kartdata/icaokode</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-verneform"></a>«CodeList» Verneform
-
-**Definisjon:** verneformer som sorterer under forskjellig lovverk og restriksjoner
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/verneform">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/verneform</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-allmenningtype"></a>«CodeList» Allmenningtype
-
-**Definisjon:** nærmere inndeling av allmenninger
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/allmenningtype">https://register.geonorge.no/sosi-kodelister/kartdata/allmenningtype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-skytefeltstatus"></a>«CodeList» Skytefeltstatus
-
-**Definisjon:** angir skytefeltstatus
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/skytefeltstatus">https://register.geonorge.no/sosi-kodelister/kartdata/skytefeltstatus</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-vegsperringtype"></a>«CodeList» Vegsperringtype
-
-**Definisjon:** angir type vegsperring
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typevegsperring">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typevegsperring</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-typeveg"></a>«CodeList» TypeVeg
-
-**Definisjon:** angir type veg
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typeveg">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/typeveg</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-vegkategori"></a>«CodeList» Vegkategori
-
-**Definisjon:** kategorisering som angir på hvilket nivå vegmyndigheten for strekningen ligger
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/vegkategori">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/vegkategori</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-vegfase"></a>«CodeList» Vegfase
-
-**Definisjon:** angir vegens fase i livet
-
-Eksempel:
-EksisterendeVeg, PlanlagtVeg eller VegUnderBygging
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/vegfase">https://register.geonorge.no/sosi-kodelister/kartdata/vegfase</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-motorvegtype"></a>«CodeList» Motorvegtype
-
-**Definisjon:** klassifisering av veger etter grad av vilkår med hensyn til f.eks. fart, avkjøringer/kryss og antall kjørefelt
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/motorvegtype">https://register.geonorge.no/sosi-kodelister/kartdata/motorvegtype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-rutemerking"></a>«CodeList» RuteMerking
-
-**Definisjon:** forteller om det er merking  langs en sti, løype, veg, sykkelvei mv
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/kartdata/rutemerking">https://register.geonorge.no/sosi-kodelister/kartdata/rutemerking</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-medium"></a>«CodeList» Medium
-
-**Definisjon:** objektets beliggenhet i forhold til jordoverflaten
-
-Eksempel:
-Veg på bro, i tunnel, inne i et bygningsmessig anlegg, etc.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/medium">https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/medium</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-jernbanetype"></a>«CodeList» Jernbanetype
-
-**Definisjon:** klassifisering av jernbaneanlegg i hht. konstruksjon/dimensjonering
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanetype">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanetype</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-jernbanestatus"></a>«CodeList» Jernbanestatus
-
-**Definisjon:** definerer status for drift på en banestrekning
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanestatus">https://register.geonorge.no/sosi-kodelister/topografisk-grunndatabase/jernbanestatus</a></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-tekstreferansepunktnord"></a>«CodeList» TekstReferansePunktNord
+##### <a id="kodeliste-tekstreferansepunktnord"></a>«CodeList» TekstReferansePunktNord
 
 **Definisjon:** vertikal plassering av teksten
 
@@ -28734,7 +31488,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-tekstreferansepunktøst"></a>«CodeList» TekstReferansePunktØst
+##### <a id="kodeliste-tekstreferansepunktøst"></a>«CodeList» TekstReferansePunktØst
 
 **Definisjon:** horisontal plassering av teksten
 
@@ -28757,7 +31511,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-skriftkode"></a>«CodeList» Skriftkode
+##### <a id="kodeliste-skriftkode"></a>«CodeList» Skriftkode
 
 **Definisjon:** koblingsnøkkel mot presentasjonsinformasjon. Forslag til presentasjon av stedsnavn og høydetall basert på skriftkoder.
 
@@ -28780,7 +31534,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-navneobjekthovedgruppe"></a>«CodeList» Navneobjekthovedgruppe
+##### <a id="kodeliste-navneobjekthovedgruppe"></a>«CodeList» Navneobjekthovedgruppe
 
 **Definisjon:** hovedgruppene følger i hovedsak Inspire "NamedPlaceTypeValue", men populatedPlace og building er samlet under bebyggelse og hydrography er delt mellom sjø og ferskvann.
 
@@ -28803,7 +31557,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-navneobjektgruppe"></a>«CodeList» Navneobjektgruppe
+##### <a id="kodeliste-navneobjektgruppe"></a>«CodeList» Navneobjektgruppe
 
 **Definisjon:** inndeling i kategorier under hver hovedgruppe.
 
@@ -28826,7 +31580,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-navneobjekttype"></a>«CodeList» Navneobjekttype
+##### <a id="kodeliste-navneobjekttype"></a>«CodeList» Navneobjekttype
 
 **Definisjon:** stedets navneobjekttype er en underinndeling av navneobjektgruppene som igjen er inndeling av navneobjekthovedgruppene.
 
@@ -28849,7 +31603,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-språkkode"></a>«CodeList» SpråkKode
+##### <a id="kodeliste-språkkode"></a>«CodeList» SpråkKode
 
 **Definisjon:** subsett av ISO 639-3 som inneholder trebokstavs-koder de språkene som trengs for å konvertere innholdet fra SSR. Kodelisten kan utvides ved behov etter produksjonssetting.
 
@@ -28872,7 +31626,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-språkprioriteringkode"></a>«CodeList» SpråkprioriteringKode
+##### <a id="kodeliste-språkprioriteringkode"></a>«CodeList» SpråkprioriteringKode
 
 **Definisjon:** kodeliste som angir visningsrekkefølgen til stedsnavn på forskjellig språk.
 
@@ -28897,7 +31651,7 @@ Profilparametre i tagged values
   </tbody>
 </table>
 
-#### <a id="kodeliste-teksttype"></a>«CodeList» Teksttype
+##### <a id="kodeliste-teksttype"></a>«CodeList» Teksttype
 
 **Definisjon:** beskriver hva teksten står til.
 
@@ -28919,3 +31673,7 @@ Profilparametre i tagged values
     </tr>
   </tbody>
 </table>
+
+#### Komplett diagram
+
+<a href="dgif_feature_catalogue.png" title="Klikk for stor visning"><img src="dgif_feature_catalogue.png" alt="Datamodell DGIF" style="max-width: 100%; height: auto;" /></a>
