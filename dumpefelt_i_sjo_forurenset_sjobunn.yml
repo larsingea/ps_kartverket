@@ -1,7 +1,7 @@
 metadataId: d1b5217b-871d-4591-9597-a76f5a5668fc
 output_directory: produktspesifikasjon
 product_slug: dumpefelt_i_sjo_forurenset_sjobunn
-updated: '2026-10-08'
+updated: '2026-12-17'
 outputs: geopackage
 scopes:
 - name: Datamodell for Dumpefelt
