@@ -1,7 +1,7 @@
 metadataId: 173f4a15-dead-4f82-b92e-f37396b72cea
 output_directory: produktspesifikasjon
 product_slug: tettsteder
-updated: '2026-10-15'
+updated: '2026-12-17'
 outputs: geopackage,pygeoapi,ldproxy
 scopes:
 - name: Datamodell for tettsted fra PostGIS
