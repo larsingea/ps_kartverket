@@ -1,6 +1,6 @@
 ---
 title: "N50 Kartdata"
-updated: "2026-10-26"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -23,22 +23,16 @@ logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_lite
 **Geografisk område**:
 Norge fastland
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2026-10-24
-  - **Til**: 2026-10-24
-
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** <br>
-> **Endret dato:** 2026-10-24<br>
+> **Opprettet dato:** 02.09.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
-## Om produktet N50 Kartdata
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -154,11 +148,13 @@ Dataene egner seg blant annet for fremstilling av topografiske kart, temakart, t
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/N50Kartdata_AtomFeedSOSI.xml) | W3C:AtomFeed | SOSI | fylkesvis, kommunevis, landsfiler |
 | Topografisk Norgeskart WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.topo?service=wms&request=getcapabilities) | WMS-tjeneste | png |  |
 | Kartdata WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.kartdata?service=wms&request=getcapabilities) | WMS-tjeneste | OGC WMS |  |
-| Topografisk Norgeskart gråtone WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.topograatone?service=wms&request=getcapabilities) | WMS-tjeneste | png |  |
-| Bakgrunnskart for Matrikkelen WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.matrikkel_bakgrunn2/?service=wms&request=getcapabilities) | WMS-tjeneste | OGC WMS |  |
 | Topografisk norgeskart WMTS / cache | [Lenke](https://cache.kartverket.no/v1/wmts/1.0.0/WMTSCapabilities.xml) | WMTS-tjeneste | OGC WMTS |  |
+| Bakgrunnskart for Matrikkelen WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.matrikkel_bakgrunn2/?service=wms&request=getcapabilities) | WMS-tjeneste | OGC WMS |  |
+| Topografisk Norgeskart gråtone WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.topograatone?service=wms&request=getcapabilities) | WMS-tjeneste | png |  |
 | GeoPackage: dgif | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/dgif.gpkg) | Nedlasting | GPKG |  |
 | PostGIS-skript: dgif.postgis | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/dgif.postgis.sql) | Nedlasting | SQL |  |
+| GML/XSD-skjema: dgif | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/schema/xsd/INPUT/dgif.xsd) | Nedlasting | XSD |  |
+| JSON Schema: dgif | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/n10-beredskap/dgif/schema/jsonschema/INPUT/dgif/dgif.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
@@ -166,7 +162,7 @@ Dataene egner seg blant annet for fremstilling av topografiske kart, temakart, t
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-10-26
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -188,4 +184,5 @@ Dataene egner seg blant annet for fremstilling av topografiske kart, temakart, t
 
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledning.
 
+- **Hjelp:** [https://kartverket.no/data/](https://kartverket.no/data/)
 - **Produktark:** [https://register.geonorge.no/produktark/n50-kartdata](https://register.geonorge.no/produktark/n50-kartdata)

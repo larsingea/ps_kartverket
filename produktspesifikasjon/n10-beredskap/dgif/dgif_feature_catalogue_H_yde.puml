@@ -61,7 +61,7 @@ package "Høyde" {
 
   class Trigonometriskpunkt <<featureType>> {
     + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatyreType531 [1] : CharacterString
+    + dgif_FeatureType531 [1] : CharacterString
     + dgif_elevationSurfaceCategory [1] : CharacterString
     + dgif_SurveyPointType [1] : CharacterString
     + dgif_elevationMsl [1] : Integer

@@ -91,6 +91,18 @@ package "Arealdekke_øvrige" {
   }
   class Tregruppe <<featureType>> {
   }
+  class TaxwayAprons <<featureType>> {
+  }
+  class Runways <<featureType>> {
+  }
+  class Helipads <<featureType>> {
+  }
+  class Lufthavn <<featureType>> {
+  }
+  class RunwayAreas <<featureType>> {
+  }
+  class OffshoreHelipads <<featureType>> {
+  }
 }
 
 package "Byg_og_anlegg" {

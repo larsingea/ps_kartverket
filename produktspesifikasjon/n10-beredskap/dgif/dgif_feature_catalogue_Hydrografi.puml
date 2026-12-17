@@ -31,78 +31,78 @@ skinparam stereotypeCFontColor #2D201A
 package "Hydrografi" {
 
   class KonnekteringVann <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + senterlinje [1] : GM_Curve
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + senterlinje [0..1] : GM_Curve
   }
 
   class ElvBekk <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + senterlinje [1] : GM_Curve
-    + vannbredde [1] : VannBredde
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + senterlinje [0..1] : GM_Curve
+    + vannbredde [0..1] : VannBredde
   }
 
   class "Flomløpkant" as Floml_pkant <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + grense [1] : GM_Curve
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + grense [0..1] : GM_Curve
   }
 
   class "MidtlinjeElvInnsjø" as MidtlinjeElvInnsj_ <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + senterlinje [1] : GM_Curve
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + senterlinje [0..1] : GM_Curve
   }
 
   class "Skjær" as Skj_r <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + posisjon [1] : GM_Point
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + posisjon [0..1] : GM_Point
   }
 
   class Foss <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + posisjon [1] : GM_Point
-    + retning [1] : Retning
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + posisjon [0..1] : GM_Point
+    + retning [0..1] : Retning
   }
 
   class Kystkontur <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_currencyDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
-    + grense [1] : GM_Curve
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_currencyDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
+    + grense [0..1] : GM_Curve
   }
 
   class "KanalGrøft" as KanalGr_ft <<featureType>> {
-    + dgif_FeatureType [1] : CharacterString
-    + dgif_FeatureType531 [1] : CharacterString
-    + dgif_modificationDateTime [1] : Date
-    + dgif_sourceIdentifier [1] : CharacterString
+    + dgif_FeatureType [0..1] : CharacterString
+    + dgif_FeatureType531 [0..1] : CharacterString
+    + dgif_modificationDateTime [0..1] : Date
+    + dgif_sourceIdentifier [0..1] : CharacterString
     + senterlinje [0..1] : Kurve
-    + dgif_currencyDateTime [1] : Date
-    + vannBredde [1] : VannBredde
+    + dgif_currencyDateTime [0..1] : Date
+    + vannBredde [0..1] : VannBredde
   }
 
   class Retning <<dataType>> {
