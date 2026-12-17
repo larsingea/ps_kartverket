@@ -1,6 +1,6 @@
 ---
 title: "Tettsteder"
-updated: "2026-10-15"
+updated: "2026-12-17"
 organization: "Statistisk sentralbyrå"
 logo: "https://register.geonorge.no/data/organizations/971526920_SSB_liten.png"
 ---
@@ -24,22 +24,16 @@ Dataene er tilgjengelig for innsyn og nedlasting fra Geonorge
 - **Sør**: 57.0
 - **Nord**: 72.0
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2020-05-07
-  - **Til**: 2024-11-19
-
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2020-05-07<br>
-> **Endret dato:** 2024-11-19<br>
+> **Opprettet dato:** 15.10.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Statistisk sentralbyrå, [margrete.steinnes@ssb.no](mailto:margrete.steinnes@ssb.no)
 
-## Om produktet Tettsteder
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -162,7 +156,7 @@ www.ssb.no/beftett.
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-01-07
+**Metadatadato**: 07.01.2026
 
 **språk**: nor
 

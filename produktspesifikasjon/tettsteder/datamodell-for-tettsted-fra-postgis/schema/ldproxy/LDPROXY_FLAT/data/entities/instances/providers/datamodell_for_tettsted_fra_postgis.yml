@@ -22,6 +22,7 @@ types:
     sourcePath: /analyseområde
     type: OBJECT
     objectType: Analyseområde
+    description: Denne objekttype definerer ..
     properties:
       oid:
         sourcePath: objid
@@ -37,6 +38,7 @@ types:
       objid:
         sourcePath: objid
         type: INTEGER
+        description: Intern ID
       kommunenavn:
         sourcePath: kommunenavn
         type: STRING
@@ -99,6 +101,7 @@ types:
     sourcePath: /fylkesnummer
     type: OBJECT
     objectType: fylkesnummer
+    description: Dette er en kodeliste og ikke en objekttyype
     properties:
       oid:
         sourcePath: objid
@@ -110,6 +113,7 @@ types:
       description:
         sourcePath: description
         type: STRING
+        description: Burde også hatt en tittel/navn
   janei:
     sourcePath: /janei
     type: OBJECT
@@ -129,6 +133,7 @@ types:
     sourcePath: /kommunenummer
     type: OBJECT
     objectType: kommunenummer
+    description: Dette er en kodeliste og ikke en objekttyype
     properties:
       oid:
         sourcePath: objid

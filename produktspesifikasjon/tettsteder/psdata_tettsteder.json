@@ -83,12 +83,6 @@
         "eastBoundLongitude": "33.0",
         "southBoundLatitude": "57.0",
         "northBoundLatitude": "72.0"
-      },
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2020-05-07",
-          "endPosition": "2024-11-19"
-        }
       }
     },
     "date": {
@@ -311,8 +305,8 @@
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 10,
-    "om_produktet": 152,
+    "om_spesifikasjonen": 8,
+    "om_produktet": 150,
     "formaal": 0,
     "bruksomraade": 31,
     "omfang": 36,
@@ -326,5 +320,6 @@
     "metadata": 15,
     "tilleggsinformasjon": 4,
     "datamodell": 324
-  }
+  },
+  "specificationContact": "Statistisk sentralbyrå, [margrete.steinnes@ssb.no](mailto:margrete.steinnes@ssb.no)"
 }
