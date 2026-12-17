@@ -2,11 +2,13 @@ metadataId: 30caed2f-454e-44be-b5cc-26bb5c0110ca
 output_directory: produktspesifikasjon
 product_slug: stedsnavn
 updated: '2026-12-17'
+outputs: odcs,jsonschema,geopackage
 scopes:
 - name: Stedsnavn
   url: inputs/stedsnavn/stedsnavn.feature_types.json
   generator: custom
   description: Datamodell (Egen datamodell)
+  outputs: geopackage
 - name: Stedsnavn for vanlig bruk
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/StedsnavnForVanligBruk-20210101.xml
   generator: xmi
