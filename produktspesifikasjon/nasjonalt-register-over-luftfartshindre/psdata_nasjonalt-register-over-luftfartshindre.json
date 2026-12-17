@@ -4,7 +4,7 @@
   "format": "text/html",
   "date": {
     "creation": "2014-04-01",
-    "revision": "2026-10-16"
+    "revision": "2026-12-16"
   },
   "language": "nor",
   "contact": {
@@ -117,18 +117,12 @@
         "Norsk kontinentalsokkel",
         "Svalbard",
         "Jan Mayen"
-      ],
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2014-04-01",
-          "endPosition": "2026-10-16"
-        }
-      }
+      ]
     },
     "date": {
       "creation": "2014-04-01",
       "publication": "2014-04-01",
-      "revision": "2026-10-16"
+      "revision": "2026-12-16"
     },
     "language": "nor"
   },
@@ -142,8 +136,9 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Filleveranse",
-        "level": "dataset"
+        "scopeIdentification": "Fra datamodell UML",
+        "level": "dataset",
+        "levelDescription": "Fra modellregieteret"
       }
     }
   ],
@@ -297,9 +292,9 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GeoPackage: filleveranse",
+          "deliveryMediumName": "GeoPackage: fra-datamodell-uml",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/filleveranse.gpkg",
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/fra-datamodell-uml.gpkg",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -316,28 +311,9 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GeoPackage: ny-datakilde",
+          "deliveryMediumName": "PostGIS-skript: fra-datamodell-uml.postgis",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/ny-datakilde.gpkg",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "GPKG"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
-          "deliveryMediumName": "PostGIS-skript: filleveranse.postgis",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/filleveranse.postgis.sql",
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/fra-datamodell-uml.postgis.sql",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -354,9 +330,9 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GML/XSD-skjema: filleveranse",
+          "deliveryMediumName": "GML/XSD-skjema: fra-datamodell-uml",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/xsd/INPUT/filleveranse.xsd",
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/xsd/INPUT/fra-datamodell-uml.xsd",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -373,47 +349,9 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GML/XSD-skjema: ny-datakilde",
+          "deliveryMediumName": "JSON Schema: fra-datamodell-uml",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/schema/xsd/INPUT/ny-datakilde.xsd",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "XSD"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
-          "deliveryMediumName": "JSON Schema: filleveranse",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/jsonschema/INPUT/filleveranse/filleveranse.json",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "JSON Schema"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
-          "deliveryMediumName": "JSON Schema: ny-datakilde",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/schema/jsonschema/INPUT/nydatakilde/ny-datakilde.json",
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/jsonschema/INPUT/fradatamodelluml/fra-datamodell-uml.json",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -431,7 +369,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-10-18",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -449,6 +387,10 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://kartverket.no/data/"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/register/versjoner/produktark/kartverket/nasjonalt-register-over-luftfartshindre-nrl"
     },
@@ -458,20 +400,21 @@
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 10,
-    "om_produktet": 210,
+    "om_spesifikasjonen": 8,
+    "om_produktet": 208,
     "formaal": 22,
     "bruksomraade": 32,
-    "omfang": 24,
+    "omfang": 28,
     "datainnhold_og_struktur": 0,
     "referansesystem": 49,
     "datakvalitet": 26,
     "datafangst_og_produksjon": 147,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 84,
+    "leveranse": 64,
     "metadata": 15,
-    "tilleggsinformasjon": 26,
-    "datamodell": 8658
-  }
+    "tilleggsinformasjon": 28,
+    "datamodell": 1143
+  },
+  "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }

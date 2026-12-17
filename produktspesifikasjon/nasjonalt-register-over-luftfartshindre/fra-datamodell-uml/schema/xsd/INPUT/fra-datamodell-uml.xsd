@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?><schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:fradatamodelluml="https://skjema.geonorge.no/SOSI/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/1.0" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:sc="http://www.interactive-instruments.de/ShapeChange/AppInfo" elementFormDefault="qualified" targetNamespace="https://skjema.geonorge.no/SOSI/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/1.0" version="1.0">
+  <import namespace="http://www.interactive-instruments.de/ShapeChange/AppInfo" schemaLocation="https://shapechange.net/resources/schema/ShapeChangeAppinfo.xsd"/>
+  <import namespace="http://www.opengis.net/gml/3.2" schemaLocation="http://schemas.opengis.net/gml/3.2.1/gml.xsd"/>
+  <!--XML Schema document created by ShapeChange - http://shapechange.net/-->
+  <element abstract="true" name="Fellesegenskaper" substitutionGroup="gml:AbstractFeature" type="fradatamodelluml:FellesegenskaperType">
+    <annotation>
+      <documentation>Abstrakt objekttype (ikke instansierbar, dvs. ikke mulig å rapportere et objekt med objektnavn "Fellesegenskaper"), fungerer som et konteinerobjekt i UML-modellen. Denne objekttypen samler egenskaper som er felles for alle realiserbare objekttyper i NRL
+
+Egenskapene "status", "datafangstdato", "kvalitet" og "informasjon" er en hentet fra SOSI del 1 - Generelle typer 5.1 og SOSI_Fellesegenskaper og SOSI_Objekt.</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">FELLESEGENSKAPER</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType abstract="true" name="FellesegenskaperType">
+    <complexContent>
+      <extension base="gml:AbstractFeatureType">
+        <sequence>
+          <element name="status" type="gml:CodeType">
+            <annotation>
+              <documentation>Objektets tilstand</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">STATUS</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="verifisertRapporteringsnøyaktighet" type="gml:CodeType">
+            <annotation>
+              <documentation>Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">VERIFISERTRAPPORTERINGSNØYAKTIGHET</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="komponentident" type="string">
+            <annotation>
+              <documentation>Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal følge objektet i hele objektets "levetid".
+
+Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert og påført objektet. Ved endring av et objekt som allerede er rapportert til NRL må komponentident angis.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">KOMPONENTIDENT</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="referanse" type="fradatamodelluml:KomponentreferansePropertyType">
+            <annotation>
+              <documentation>Referanse til ID i eiers forvaltningssystem, evt. annet register.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">REFERANSE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="navn" type="string">
+            <annotation>
+              <documentation>Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet, Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">NAVN</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="vertikalAvstand" type="double">
+            <annotation>
+              <documentation>Maksimal avstand i vertikalplanet fra objektet til underliggende terreng eller vannoverflate.
+
+Må angis dersom vertikal avstand er større enn 15 meter.
+
+Enhet: meter</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">VERTIKALAVSTAND</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="luftfartshindermerking" type="gml:CodeType">
+            <annotation>
+              <documentation>Visuell merking benyttet ved merking av luftfartshinder</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">HINDERMERKING</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="luftfartshinderlyssetting" type="gml:CodeType">
+            <annotation>
+              <documentation>Hinderlys benyttet ved merking av luftfartshinder.</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">HINDERLYSSETTING</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="materiale" type="fradatamodelluml:MaterialeType">
+            <annotation>
+              <documentation>Dominerende overflatemateriale for luftfartshinder</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">MATERIALE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="datafangstdato" type="date">
+            <annotation>
+              <documentation>Dato sist gang objektet ble stedfestet.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">DATAFANGSTDATO</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="kvalitet" type="fradatamodelluml:PosisjonskvalitetPropertyType">
+            <annotation>
+              <documentation>Beskrivelse av kvaliteten på stedfestingen.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">KVALITET</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="høydereferanse" type="fradatamodelluml:HøydereferanseType">
+            <annotation>
+              <documentation>Angir hvilken del av objektet høydeverdien refererer til.
+
+Må angis dersom objektet har høydeverdi ("&lt;i&gt;høyde over havet&lt;/i&gt;")</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">HREF</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="informasjon" type="string">
+            <annotation>
+              <documentation>Utfyllende tekst</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">INFORMASJON</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="FellesegenskaperPropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:Fellesegenskaper"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <simpleType name="HøydereferanseType">
+    <annotation>
+      <documentation>Angir hvilken del av objektet høydeverdien refererer til.</documentation>
+    </annotation>
+    <union memberTypes="fradatamodelluml:HøydereferanseEnumerationType fradatamodelluml:HøydereferanseOtherType"/>
+  </simpleType>
+  <simpleType name="HøydereferanseEnumerationType">
+    <annotation>
+      <documentation>Angir hvilken del av objektet høydeverdien refererer til.</documentation>
+    </annotation>
+    <restriction base="string"/>
+  </simpleType>
+  <simpleType name="HøydereferanseOtherType">
+    <restriction base="string">
+      <pattern value="other: \w{2,}"/>
+    </restriction>
+  </simpleType>
+  <element name="Komponentreferanse" substitutionGroup="gml:AbstractObject" type="fradatamodelluml:KomponentreferanseType">
+    <annotation>
+      <documentation>Referanse til ID i eiers forvaltningssystem, evt. annet register.</documentation>
+    </annotation>
+  </element>
+  <complexType name="KomponentreferanseType">
+    <sequence>
+      <element minOccurs="0" name="kodesystemversjon" type="string">
+        <annotation>
+          <documentation>Angir versjon av system.</documentation>
+          <appinfo>
+            <sc:taggedValue tag="SOSI_navn">KODESYSTEMVERSJON</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+      <element minOccurs="0" name="komponentkodesystem" type="string">
+        <annotation>
+          <documentation>Angir hvilket system/register referansen er registrert i.</documentation>
+          <appinfo>
+            <sc:taggedValue tag="SOSI_navn">KOMPONENTKODESYSTEM</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+      <element name="komponentkodeverdi" type="string">
+        <annotation>
+          <documentation>Ekstern id av samme objekt i et annet register/system.</documentation>
+          <appinfo>
+            <sc:taggedValue tag="SOSI_navn">KOMPONENTKODEVERDI</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+    </sequence>
+  </complexType>
+  <complexType name="KomponentreferansePropertyType">
+    <sequence>
+      <element ref="fradatamodelluml:Komponentreferanse"/>
+    </sequence>
+  </complexType>
+  <simpleType name="MaterialeType">
+    <annotation>
+      <documentation>Dominerende overflatemateriale for luftfartshinder</documentation>
+    </annotation>
+    <union memberTypes="fradatamodelluml:MaterialeEnumerationType fradatamodelluml:MaterialeOtherType"/>
+  </simpleType>
+  <simpleType name="MaterialeEnumerationType">
+    <annotation>
+      <documentation>Dominerende overflatemateriale for luftfartshinder</documentation>
+    </annotation>
+    <restriction base="string"/>
+  </simpleType>
+  <simpleType name="MaterialeOtherType">
+    <restriction base="string">
+      <pattern value="other: \w{2,}"/>
+    </restriction>
+  </simpleType>
+  <element name="NrlFlate" substitutionGroup="fradatamodelluml:Fellesegenskaper" type="fradatamodelluml:NrlFlateType">
+    <annotation>
+      <documentation>Objekt som er representert som en flate i NRL</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">NRLFLATE</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType name="NrlFlateType">
+    <complexContent>
+      <extension base="fradatamodelluml:FellesegenskaperType">
+        <sequence>
+          <element name="flateType" type="gml:CodeType">
+            <annotation>
+              <documentation>Type, flate</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/flatetype</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">FLATETYPE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="område" type="gml:SurfacePropertyType">
+            <annotation>
+              <documentation>Geometri, flate</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">FLATE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="NrlFlatePropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:NrlFlate"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <element name="NrlLinje" substitutionGroup="fradatamodelluml:Fellesegenskaper" type="fradatamodelluml:NrlLinjeType">
+    <annotation>
+      <documentation>Objekt som er representert som ei linje i NRL.
+Luftspenn registreres ikke som NrlLinje, men som NrlLuftspenn.</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">NRLLINJE</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType name="NrlLinjeType">
+    <complexContent>
+      <extension base="fradatamodelluml:FellesegenskaperType">
+        <sequence>
+          <element name="linjeType" type="gml:CodeType">
+            <annotation>
+              <documentation>Type linje</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/linjetype</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">LINJETYPE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="beliggenhet" type="gml:CurvePropertyType">
+            <annotation>
+              <documentation>Geometri, linje/kurve</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">KURVE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="anleggsbredde" type="double">
+            <annotation>
+              <documentation>Luftfartshinderets maksimale bredde</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">ANLEGGSBREDDE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="NrlLinjePropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:NrlLinje"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <element name="NrlLuftspenn" substitutionGroup="fradatamodelluml:Fellesegenskaper" type="fradatamodelluml:NrlLuftspennType">
+    <annotation>
+      <documentation>Objekt som er representert som et luftspenn i NRL</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">NRLLUFTSPENN</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType name="NrlLuftspennType">
+    <complexContent>
+      <extension base="fradatamodelluml:FellesegenskaperType">
+        <sequence>
+          <element name="luftspennType" type="gml:CodeType">
+            <annotation>
+              <documentation>Type luftspenn</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftspenntype</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">LUFTSPENNTYPE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="beliggenhet" type="gml:CurvePropertyType">
+            <annotation>
+              <documentation>Geometri, linje/kurve</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">KURVE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="anleggsbredde" type="double">
+            <annotation>
+              <documentation>Luftfartshinderets maksimale bredde</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">ANLEGGSBREDDE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="friseilingshøyde" type="double">
+            <annotation>
+              <documentation>Minste seilingshøyde under luftspenn fra et gitt referansenivå
+
+Merknad:
+Fra 1. januar 2000 er høyeste astronomiske tidevann (HAT) referansenivå for friseilingshøyde</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">FRISEILINGSHØYDE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element maxOccurs="2" minOccurs="0" name="nrlMast" type="fradatamodelluml:NrlMastPropertyType"/>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="NrlLuftspennPropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:NrlLuftspenn"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <element name="NrlMast" substitutionGroup="fradatamodelluml:Fellesegenskaper" type="fradatamodelluml:NrlMastType">
+    <annotation>
+      <documentation>Objekt som er representert som ei mast i NRL</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">NRLMAST</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType name="NrlMastType">
+    <complexContent>
+      <extension base="fradatamodelluml:FellesegenskaperType">
+        <sequence>
+          <element name="mastType" type="gml:CodeType">
+            <annotation>
+              <documentation>Type mast</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/masttype</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">MASTTYPE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="posisjon" type="gml:PointPropertyType">
+            <annotation>
+              <documentation>Geometri, punkt</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">PUNKT</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="horisontalAvstand" type="double">
+            <annotation>
+              <documentation>Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">HORISONTALAVSTAND</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element maxOccurs="unbounded" minOccurs="0" name="nrlLuftspenn" type="fradatamodelluml:NrlLuftspennPropertyType"/>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="NrlMastPropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:NrlMast"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <element name="NrlPunkt" substitutionGroup="fradatamodelluml:Fellesegenskaper" type="fradatamodelluml:NrlPunktType">
+    <annotation>
+      <documentation>Objekt som er representert som et punkt i NRL.
+Mast registreres ikke som NrlPunkt, men som NrlMast.</documentation>
+      <appinfo>
+        <sc:taggedValue tag="SOSI_navn">NRLPUNKT</sc:taggedValue>
+      </appinfo>
+    </annotation>
+  </element>
+  <complexType name="NrlPunktType">
+    <complexContent>
+      <extension base="fradatamodelluml:FellesegenskaperType">
+        <sequence>
+          <element name="punktType" type="gml:CodeType">
+            <annotation>
+              <documentation>Type punkt</documentation>
+              <appinfo>
+                <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/punkttype</sc:targetCodeListURI>
+                <sc:taggedValue tag="SOSI_navn">PUNKTTYPE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element name="posisjon" type="gml:PointPropertyType">
+            <annotation>
+              <documentation>Geometri, punkt</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">PUNKT</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+          <element minOccurs="0" name="horisontalAvstand" type="double">
+            <annotation>
+              <documentation>Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">HORISONTALAVSTAND</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="NrlPunktPropertyType">
+    <sequence minOccurs="0">
+      <element ref="fradatamodelluml:NrlPunkt"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+  <element name="Posisjonskvalitet" substitutionGroup="gml:AbstractObject" type="fradatamodelluml:PosisjonskvalitetType">
+    <annotation>
+      <documentation>Beskrivelse av kvaliteten på stedfestingen.
+
+Merknad 1:
+Dersom datafangstmetodeHøyde og nøyaktighetHøyde ikke er oppgitt skal en bruker kunne gå ut fra at angitt verdi for datafangstmetode og nøyaktighet også gjelder høyde.
+
+Merknad 2:
+Posisjonskvalitet er ikke konform med kvalitetsmodellen i ISO slik den er definert i ISO19157:2013, men er en videreføring av tidligere brukte kvalitetsegenskaper i SOSI.</documentation>
+    </annotation>
+  </element>
+  <complexType name="PosisjonskvalitetType">
+    <sequence>
+      <element minOccurs="0" name="datafangstmetode" type="gml:CodeType">
+        <annotation>
+          <documentation>Metode for datafangst.
+
+Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.</documentation>
+          <appinfo>
+            <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode</sc:targetCodeListURI>
+            <sc:taggedValue tag="SOSI_navn">DATAFANGSTMETODE</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+      <element minOccurs="0" name="nøyaktighet" type="integer">
+        <annotation>
+          <documentation>Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+Merknad:
+Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</documentation>
+          <appinfo>
+            <sc:taggedValue tag="SOSI_navn">NØYAKTIGHET</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+      <element minOccurs="0" name="datafangstmetodeHøyde" type="gml:CodeType">
+        <annotation>
+          <documentation>Metoden brukt for høyderegistrering av posisjon.
+
+Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.</documentation>
+          <appinfo>
+            <sc:targetCodeListURI>https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode</sc:targetCodeListURI>
+            <sc:taggedValue tag="SOSI_navn">DATAFANGSTMETODEHØYDE</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+      <element minOccurs="0" name="nøyaktighetHøyde" type="integer">
+        <annotation>
+          <documentation>&lt;i&gt;Standardavviket til posisjoneringa av objektet oppgitt i cm.&lt;/i&gt;
+
+&lt;i&gt;I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm.&lt;/i&gt;
+&lt;i&gt;
+&lt;/i&gt;&lt;i&gt;I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes. &lt;/i&gt;
+
+&lt;i&gt;Merknad:&lt;/i&gt;
+&lt;i&gt;Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.&lt;/i&gt;</documentation>
+          <appinfo>
+            <sc:taggedValue tag="SOSI_navn">H-NØYAKTIGHET</sc:taggedValue>
+          </appinfo>
+        </annotation>
+      </element>
+    </sequence>
+  </complexType>
+  <complexType name="PosisjonskvalitetPropertyType">
+    <sequence>
+      <element ref="fradatamodelluml:Posisjonskvalitet"/>
+    </sequence>
+  </complexType>
+</schema>

@@ -1,0 +1,1296 @@
+# Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:odcs:nasjonalt-register-over-luftfartshindre-fra-datamodell-uml:1.0.0
+version: 1.0.0
+status: active
+name: Nasjonalt register over luftfartshindre - Fra datamodell UML
+tags:
+- Konstruksjoner
+- Luftfartshindre
+- NRL
+- Luftfartshinder
+- Nasjonalt register over luftfartshindre
+- Åpne data
+- beredskapsbase
+- Norge digitalt
+- modellbaserteVegprosjekter
+- fellesDatakatalog
+- Samferdsel
+- Hinder
+- Hindring
+- Lufthinder
+- SOSI_Fellesegenskaper
+- Fellesegenskaper
+- NrlLinje
+- NrlMast
+- NrlPunkt
+- NrlLuftspenn
+- NrlFlate
+- verifisertRapporteringsnøyaktighet
+- registreringsdato
+- historiskNrlId
+- vertikalAvstand
+- luftfartshindermerking
+- luftfartshinderlyssetting
+- materiale
+- høydereferanse
+- linjeType
+- beliggenhet
+- anleggsbredde
+- mastType
+- horisontalAvstand
+- punktType
+- luftspennType
+- flateType
+- luftfartshinderId
+- geometriId
+- datafangstmetode
+- datafangstmetodeHøyde
+- Norge digitalt begrenset
+- Ugradert
+description:
+  usage: Luftfartshinder under 15 meter med registreringsdato etter 3.7.2025 vises
+    ikke. NRL-data er ikke komplett og må ikke benyttes til planlegging av flyvning.
+  limitations: Norge digitalt begrenset. Lisens. Ugradert
+  purpose: Nasjonalt register over luftfartshindre (NRL) inneholder luftfartshindre
+    som er samlet inn som følge av "Forskrift om rapportering, registrering og merking
+    av luftfartshinder".
+authoritativeDefinitions:
+- url: https://data.geonorge.no/sosi/samferdsel/luftfartshindre
+  type: businessDefinition
+  description: Produktets identifikator
+- url: https://kartkatalog.geonorge.no/metadata/28c896d0-8a0d-4209-bf31-4931033b1082
+  type: businessDefinition
+  description: Metadata i Kartkatalogen
+- url: https://kartverket.no/data/
+  type: businessDefinition
+  description: Hjelp
+- url: https://register.geonorge.no/register/versjoner/produktark/kartverket/nasjonalt-register-over-luftfartshindre-nrl
+  type: businessDefinition
+  description: Produktark
+- url: https://kartverket.no/api-og-data/samferdselsdata
+  type: businessDefinition
+  description: Produktside
+- url: https://register.geonorge.no/tegneregler/nasjonalt-register-over-luftfartshindre-nrl
+  type: implementation
+  description: Tegneregler
+team:
+  members:
+  - username: kundesenter@kartverket.no
+    name: Geir Myhr Øien
+    description: Kartverket
+    role: owner, pointOfContact, publisher
+support:
+- channel: Kartverket
+  tool: email
+  url: mailto:kundesenter@kartverket.no
+  scope: issues
+  description: Kontaktpunkt hos Kartverket
+slaProperties:
+- property: frequency
+  value: Daglig
+  driver: operational
+  description: Kontinuerlig oppdatert
+customProperties:
+- property: license
+  value: Norge digitalt-lisens
+- property: licenseUrl
+  value: https://www.kartverket.no/geodataarbeid/norge-digitalt/partsinformasjon/avtaler-og-vilkar/norge-digitalt-lisens
+- property: accessConstraints
+  value: Norge digitalt begrenset
+- property: useConstraints
+  value: Lisens
+- property: useLimitations
+  value: Luftfartshinder under 15 meter med registreringsdato etter 3.7.2025 vises
+    ikke. NRL-data er ikke komplett og må ikke benyttes til planlegging av flyvning.
+- property: classification
+  value: Ugradert
+- property: equivalentScale
+  value: Ikke angitt
+- property: spatialRepresentationType
+  value: Vektor
+- property: language
+  value: nor
+- property: maintenanceAndUpdateStatement
+  value: Kontinuerlig oppdatert
+servers:
+- server: geonorge-nedlastning
+  type: api
+  location: https://nedlasting.geonorge.no/api/capabilities/28c896d0-8a0d-4209-bf31-4931033b1082
+  description: Geonorge nedlastning - FGDB, GML, PostGIS
+- server: atom-feed
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedFGDB.xml
+  description: Atom Feed - FGDB
+- server: atom-feed-gml
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedGML.xml
+  description: Atom Feed - GML
+- server: atom-feed-postgis
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedPostGIS.xml
+  description: Atom Feed - PostGIS
+schema:
+- name: NrlLinje
+  physicalName: nrllinje
+  logicalType: object
+  physicalType: table
+  description: 'Objekt som er representert som ei linje i NRL.
+
+    Luftspenn registreres ikke som NrlLinje, men som NrlLuftspenn.'
+  customProperties:
+  - property: sosiObjektType
+    value: NrlLinje
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  properties:
+  - name: status
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Status
+    - property: asDictionary
+      value: 'true'
+    description: Objektets tilstand
+    required: true
+  - name: verifisertRapporteringsnøyaktighet
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VerifisertRapporteringsnøyaktighet
+    - property: asDictionary
+      value: 'true'
+    description: Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene
+      til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.
+    required: true
+  - name: komponentident
+    logicalType: string
+    description: 'Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal
+      følge objektet i hele objektets "levetid".
+
+
+      Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert
+      og påført objektet. Ved endring av et objekt som allerede er rapportert til
+      NRL må komponentident angis.'
+  - name: referanse
+    logicalType: object
+    properties:
+    - name: kodesystemversjon
+      logicalType: string
+      description: Angir versjon av system.
+    - name: komponentkodesystem
+      logicalType: string
+      description: Angir hvilket system/register referansen er registrert i.
+    - name: komponentkodeverdi
+      logicalType: string
+      description: Ekstern id av samme objekt i et annet register/system.
+      required: true
+    description: Referanse til ID i eiers forvaltningssystem, evt. annet register.
+  - name: navn
+    logicalType: string
+    description: Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet,
+      Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.
+  - name: vertikalAvstand
+    logicalType: number
+    description: 'Maksimal avstand i vertikalplanet fra objektet til underliggende
+      terreng eller vannoverflate.
+
+
+      Må angis dersom vertikal avstand er større enn 15 meter.
+
+
+      Enhet: meter'
+  - name: luftfartshindermerking
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshindermerking
+    - property: asDictionary
+      value: 'true'
+    description: Visuell merking benyttet ved merking av luftfartshinder
+  - name: luftfartshinderlyssetting
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshinderlyssetting
+    - property: asDictionary
+      value: 'true'
+    description: Hinderlys benyttet ved merking av luftfartshinder.
+  - name: materiale
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Materiale
+    description: Dominerende overflatemateriale for luftfartshinder
+  - name: datafangstdato
+    logicalType: date
+    description: Dato sist gang objektet ble stedfestet.
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: datafangstmetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metode for datafangst.
+
+
+        Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller
+        for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi
+        for datafangstmetodeHøyde.'
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+
+        I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for
+        standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+
+        For objekter med punktgeometri benyttes verdi for punktstandardavvik. For
+        objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva.
+        For objekter med overflate- eller volumgeometri er forståelsen at standardavviket
+        beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+
+        Merknad:
+
+        Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann
+        verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.'
+    - name: datafangstmetodeHøyde
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metoden brukt for høyderegistrering av posisjon.
+
+
+        Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode
+        for høyde avviker fra datafangstmetode for grunnriss.'
+    - name: nøyaktighetHøyde
+      logicalType: integer
+      description: '<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>
+
+
+        <i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi
+        for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa
+        av objektet oppgitt i cm.</i>
+
+        <i>
+
+        </i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet
+        verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+        </i>
+
+
+        <i>Merknad:</i>
+
+        <i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med
+        sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.</i>'
+    description: Beskrivelse av kvaliteten på stedfestingen.
+  - name: høydereferanse
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Høydereferanse
+    description: 'Angir hvilken del av objektet høydeverdien refererer til.
+
+
+      Må angis dersom objektet har høydeverdi ("<i>høyde over havet</i>")'
+  - name: informasjon
+    logicalType: string
+    description: Utfyllende tekst
+  - name: linjeType
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/linjetype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: LinjeType
+    - property: asDictionary
+      value: 'true'
+    description: Type linje
+    required: true
+  - name: beliggenhet
+    logicalType: object
+    physicalType: geometry(LineString)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: LineString
+  - name: anleggsbredde
+    logicalType: number
+    description: Luftfartshinderets maksimale bredde
+- name: NrlLuftspenn
+  physicalName: nrlluftspenn
+  logicalType: object
+  physicalType: table
+  description: Objekt som er representert som et luftspenn i NRL
+  customProperties:
+  - property: sosiObjektType
+    value: NrlLuftspenn
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  - property: associations
+    value:
+    - role: nrlMast
+      target: NrlMast
+      cardinality: 0..2
+  properties:
+  - name: status
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Status
+    - property: asDictionary
+      value: 'true'
+    description: Objektets tilstand
+    required: true
+  - name: verifisertRapporteringsnøyaktighet
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VerifisertRapporteringsnøyaktighet
+    - property: asDictionary
+      value: 'true'
+    description: Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene
+      til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.
+    required: true
+  - name: komponentident
+    logicalType: string
+    description: 'Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal
+      følge objektet i hele objektets "levetid".
+
+
+      Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert
+      og påført objektet. Ved endring av et objekt som allerede er rapportert til
+      NRL må komponentident angis.'
+  - name: referanse
+    logicalType: object
+    properties:
+    - name: kodesystemversjon
+      logicalType: string
+      description: Angir versjon av system.
+    - name: komponentkodesystem
+      logicalType: string
+      description: Angir hvilket system/register referansen er registrert i.
+    - name: komponentkodeverdi
+      logicalType: string
+      description: Ekstern id av samme objekt i et annet register/system.
+      required: true
+    description: Referanse til ID i eiers forvaltningssystem, evt. annet register.
+  - name: navn
+    logicalType: string
+    description: Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet,
+      Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.
+  - name: vertikalAvstand
+    logicalType: number
+    description: 'Maksimal avstand i vertikalplanet fra objektet til underliggende
+      terreng eller vannoverflate.
+
+
+      Må angis dersom vertikal avstand er større enn 15 meter.
+
+
+      Enhet: meter'
+  - name: luftfartshindermerking
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshindermerking
+    - property: asDictionary
+      value: 'true'
+    description: Visuell merking benyttet ved merking av luftfartshinder
+  - name: luftfartshinderlyssetting
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshinderlyssetting
+    - property: asDictionary
+      value: 'true'
+    description: Hinderlys benyttet ved merking av luftfartshinder.
+  - name: materiale
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Materiale
+    description: Dominerende overflatemateriale for luftfartshinder
+  - name: datafangstdato
+    logicalType: date
+    description: Dato sist gang objektet ble stedfestet.
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: datafangstmetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metode for datafangst.
+
+
+        Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller
+        for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi
+        for datafangstmetodeHøyde.'
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+
+        I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for
+        standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+
+        For objekter med punktgeometri benyttes verdi for punktstandardavvik. For
+        objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva.
+        For objekter med overflate- eller volumgeometri er forståelsen at standardavviket
+        beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+
+        Merknad:
+
+        Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann
+        verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.'
+    - name: datafangstmetodeHøyde
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metoden brukt for høyderegistrering av posisjon.
+
+
+        Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode
+        for høyde avviker fra datafangstmetode for grunnriss.'
+    - name: nøyaktighetHøyde
+      logicalType: integer
+      description: '<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>
+
+
+        <i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi
+        for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa
+        av objektet oppgitt i cm.</i>
+
+        <i>
+
+        </i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet
+        verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+        </i>
+
+
+        <i>Merknad:</i>
+
+        <i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med
+        sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.</i>'
+    description: Beskrivelse av kvaliteten på stedfestingen.
+  - name: høydereferanse
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Høydereferanse
+    description: 'Angir hvilken del av objektet høydeverdien refererer til.
+
+
+      Må angis dersom objektet har høydeverdi ("<i>høyde over havet</i>")'
+  - name: informasjon
+    logicalType: string
+    description: Utfyllende tekst
+  - name: luftspennType
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftspenntype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: LuftspennType
+    - property: asDictionary
+      value: 'true'
+    description: Type luftspenn
+    required: true
+  - name: beliggenhet
+    logicalType: object
+    physicalType: geometry(LineString)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: LineString
+  - name: anleggsbredde
+    logicalType: number
+    description: Luftfartshinderets maksimale bredde
+  - name: friseilingshøyde
+    logicalType: number
+    description: 'Minste seilingshøyde under luftspenn fra et gitt referansenivå
+
+
+      Merknad:
+
+      Fra 1. januar 2000 er høyeste astronomiske tidevann (HAT) referansenivå for
+      friseilingshøyde'
+- name: NrlPunkt
+  physicalName: nrlpunkt
+  logicalType: object
+  physicalType: table
+  description: 'Objekt som er representert som et punkt i NRL.
+
+    Mast registreres ikke som NrlPunkt, men som NrlMast.'
+  customProperties:
+  - property: sosiObjektType
+    value: NrlPunkt
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  properties:
+  - name: status
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Status
+    - property: asDictionary
+      value: 'true'
+    description: Objektets tilstand
+    required: true
+  - name: verifisertRapporteringsnøyaktighet
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VerifisertRapporteringsnøyaktighet
+    - property: asDictionary
+      value: 'true'
+    description: Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene
+      til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.
+    required: true
+  - name: komponentident
+    logicalType: string
+    description: 'Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal
+      følge objektet i hele objektets "levetid".
+
+
+      Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert
+      og påført objektet. Ved endring av et objekt som allerede er rapportert til
+      NRL må komponentident angis.'
+  - name: referanse
+    logicalType: object
+    properties:
+    - name: kodesystemversjon
+      logicalType: string
+      description: Angir versjon av system.
+    - name: komponentkodesystem
+      logicalType: string
+      description: Angir hvilket system/register referansen er registrert i.
+    - name: komponentkodeverdi
+      logicalType: string
+      description: Ekstern id av samme objekt i et annet register/system.
+      required: true
+    description: Referanse til ID i eiers forvaltningssystem, evt. annet register.
+  - name: navn
+    logicalType: string
+    description: Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet,
+      Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.
+  - name: vertikalAvstand
+    logicalType: number
+    description: 'Maksimal avstand i vertikalplanet fra objektet til underliggende
+      terreng eller vannoverflate.
+
+
+      Må angis dersom vertikal avstand er større enn 15 meter.
+
+
+      Enhet: meter'
+  - name: luftfartshindermerking
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshindermerking
+    - property: asDictionary
+      value: 'true'
+    description: Visuell merking benyttet ved merking av luftfartshinder
+  - name: luftfartshinderlyssetting
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshinderlyssetting
+    - property: asDictionary
+      value: 'true'
+    description: Hinderlys benyttet ved merking av luftfartshinder.
+  - name: materiale
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Materiale
+    description: Dominerende overflatemateriale for luftfartshinder
+  - name: datafangstdato
+    logicalType: date
+    description: Dato sist gang objektet ble stedfestet.
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: datafangstmetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metode for datafangst.
+
+
+        Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller
+        for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi
+        for datafangstmetodeHøyde.'
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+
+        I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for
+        standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+
+        For objekter med punktgeometri benyttes verdi for punktstandardavvik. For
+        objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva.
+        For objekter med overflate- eller volumgeometri er forståelsen at standardavviket
+        beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+
+        Merknad:
+
+        Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann
+        verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.'
+    - name: datafangstmetodeHøyde
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metoden brukt for høyderegistrering av posisjon.
+
+
+        Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode
+        for høyde avviker fra datafangstmetode for grunnriss.'
+    - name: nøyaktighetHøyde
+      logicalType: integer
+      description: '<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>
+
+
+        <i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi
+        for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa
+        av objektet oppgitt i cm.</i>
+
+        <i>
+
+        </i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet
+        verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+        </i>
+
+
+        <i>Merknad:</i>
+
+        <i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med
+        sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.</i>'
+    description: Beskrivelse av kvaliteten på stedfestingen.
+  - name: høydereferanse
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Høydereferanse
+    description: 'Angir hvilken del av objektet høydeverdien refererer til.
+
+
+      Må angis dersom objektet har høydeverdi ("<i>høyde over havet</i>")'
+  - name: informasjon
+    logicalType: string
+    description: Utfyllende tekst
+  - name: punktType
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/punkttype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: PunktType
+    - property: asDictionary
+      value: 'true'
+    description: Type punkt
+    required: true
+  - name: posisjon
+    logicalType: object
+    physicalType: geometry(Point)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Point
+  - name: horisontalAvstand
+    logicalType: number
+    description: Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets
+      avgrensning
+- name: NrlFlate
+  physicalName: nrlflate
+  logicalType: object
+  physicalType: table
+  description: Objekt som er representert som en flate i NRL
+  customProperties:
+  - property: sosiObjektType
+    value: NrlFlate
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  properties:
+  - name: status
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Status
+    - property: asDictionary
+      value: 'true'
+    description: Objektets tilstand
+    required: true
+  - name: verifisertRapporteringsnøyaktighet
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VerifisertRapporteringsnøyaktighet
+    - property: asDictionary
+      value: 'true'
+    description: Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene
+      til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.
+    required: true
+  - name: komponentident
+    logicalType: string
+    description: 'Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal
+      følge objektet i hele objektets "levetid".
+
+
+      Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert
+      og påført objektet. Ved endring av et objekt som allerede er rapportert til
+      NRL må komponentident angis.'
+  - name: referanse
+    logicalType: object
+    properties:
+    - name: kodesystemversjon
+      logicalType: string
+      description: Angir versjon av system.
+    - name: komponentkodesystem
+      logicalType: string
+      description: Angir hvilket system/register referansen er registrert i.
+    - name: komponentkodeverdi
+      logicalType: string
+      description: Ekstern id av samme objekt i et annet register/system.
+      required: true
+    description: Referanse til ID i eiers forvaltningssystem, evt. annet register.
+  - name: navn
+    logicalType: string
+    description: Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet,
+      Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.
+  - name: vertikalAvstand
+    logicalType: number
+    description: 'Maksimal avstand i vertikalplanet fra objektet til underliggende
+      terreng eller vannoverflate.
+
+
+      Må angis dersom vertikal avstand er større enn 15 meter.
+
+
+      Enhet: meter'
+  - name: luftfartshindermerking
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshindermerking
+    - property: asDictionary
+      value: 'true'
+    description: Visuell merking benyttet ved merking av luftfartshinder
+  - name: luftfartshinderlyssetting
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshinderlyssetting
+    - property: asDictionary
+      value: 'true'
+    description: Hinderlys benyttet ved merking av luftfartshinder.
+  - name: materiale
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Materiale
+    description: Dominerende overflatemateriale for luftfartshinder
+  - name: datafangstdato
+    logicalType: date
+    description: Dato sist gang objektet ble stedfestet.
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: datafangstmetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metode for datafangst.
+
+
+        Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller
+        for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi
+        for datafangstmetodeHøyde.'
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+
+        I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for
+        standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+
+        For objekter med punktgeometri benyttes verdi for punktstandardavvik. For
+        objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva.
+        For objekter med overflate- eller volumgeometri er forståelsen at standardavviket
+        beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+
+        Merknad:
+
+        Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann
+        verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.'
+    - name: datafangstmetodeHøyde
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metoden brukt for høyderegistrering av posisjon.
+
+
+        Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode
+        for høyde avviker fra datafangstmetode for grunnriss.'
+    - name: nøyaktighetHøyde
+      logicalType: integer
+      description: '<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>
+
+
+        <i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi
+        for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa
+        av objektet oppgitt i cm.</i>
+
+        <i>
+
+        </i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet
+        verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+        </i>
+
+
+        <i>Merknad:</i>
+
+        <i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med
+        sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.</i>'
+    description: Beskrivelse av kvaliteten på stedfestingen.
+  - name: høydereferanse
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Høydereferanse
+    description: 'Angir hvilken del av objektet høydeverdien refererer til.
+
+
+      Må angis dersom objektet har høydeverdi ("<i>høyde over havet</i>")'
+  - name: informasjon
+    logicalType: string
+    description: Utfyllende tekst
+  - name: flateType
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/flatetype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: FlateType
+    - property: asDictionary
+      value: 'true'
+    description: Type, flate
+    required: true
+  - name: område
+    logicalType: object
+    physicalType: geometry(Surface)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Surface
+- name: NrlMast
+  physicalName: nrlmast
+  logicalType: object
+  physicalType: table
+  description: Objekt som er representert som ei mast i NRL
+  customProperties:
+  - property: sosiObjektType
+    value: NrlMast
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  - property: associations
+    value:
+    - role: nrlLuftspenn
+      target: NrlLuftspenn
+      cardinality: 0..*
+  properties:
+  - name: status
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Status
+    - property: asDictionary
+      value: 'true'
+    description: Objektets tilstand
+    required: true
+  - name: verifisertRapporteringsnøyaktighet
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VerifisertRapporteringsnøyaktighet
+    - property: asDictionary
+      value: 'true'
+    description: Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene
+      til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.
+    required: true
+  - name: komponentident
+    logicalType: string
+    description: 'Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal
+      følge objektet i hele objektets "levetid".
+
+
+      Dersom komponentident ikke angis ved rapportering vil den bli automatisk generert
+      og påført objektet. Ved endring av et objekt som allerede er rapportert til
+      NRL må komponentident angis.'
+  - name: referanse
+    logicalType: object
+    properties:
+    - name: kodesystemversjon
+      logicalType: string
+      description: Angir versjon av system.
+    - name: komponentkodesystem
+      logicalType: string
+      description: Angir hvilket system/register referansen er registrert i.
+    - name: komponentkodeverdi
+      logicalType: string
+      description: Ekstern id av samme objekt i et annet register/system.
+      required: true
+    description: Referanse til ID i eiers forvaltningssystem, evt. annet register.
+  - name: navn
+    logicalType: string
+    description: Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet,
+      Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.
+  - name: vertikalAvstand
+    logicalType: number
+    description: 'Maksimal avstand i vertikalplanet fra objektet til underliggende
+      terreng eller vannoverflate.
+
+
+      Må angis dersom vertikal avstand er større enn 15 meter.
+
+
+      Enhet: meter'
+  - name: luftfartshindermerking
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshindermerking
+    - property: asDictionary
+      value: 'true'
+    description: Visuell merking benyttet ved merking av luftfartshinder
+  - name: luftfartshinderlyssetting
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Luftfartshinderlyssetting
+    - property: asDictionary
+      value: 'true'
+    description: Hinderlys benyttet ved merking av luftfartshinder.
+  - name: materiale
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Materiale
+    description: Dominerende overflatemateriale for luftfartshinder
+  - name: datafangstdato
+    logicalType: date
+    description: Dato sist gang objektet ble stedfestet.
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: datafangstmetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metode for datafangst.
+
+
+        Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller
+        for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi
+        for datafangstmetodeHøyde.'
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'Standardavviket til posisjoneringa av objektet oppgitt i cm.
+
+
+        I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for
+        standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+
+
+        For objekter med punktgeometri benyttes verdi for punktstandardavvik. For
+        objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva.
+        For objekter med overflate- eller volumgeometri er forståelsen at standardavviket
+        beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.
+
+
+        Merknad:
+
+        Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann
+        verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.'
+    - name: datafangstmetodeHøyde
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Datafangstmetode
+      - property: asDictionary
+        value: 'true'
+      description: 'Metoden brukt for høyderegistrering av posisjon.
+
+
+        Det er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode
+        for høyde avviker fra datafangstmetode for grunnriss.'
+    - name: nøyaktighetHøyde
+      logicalType: integer
+      description: '<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>
+
+
+        <i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi
+        for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa
+        av objektet oppgitt i cm.</i>
+
+        <i>
+
+        </i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet
+        verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.
+        </i>
+
+
+        <i>Merknad:</i>
+
+        <i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med
+        sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket
+        og det innebærer at vi forutsetter at det systematiske avviket i liten grad
+        påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes
+        som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden
+        Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres,
+        beregnes og kontrolleres.</i>'
+    description: Beskrivelse av kvaliteten på stedfestingen.
+  - name: høydereferanse
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Høydereferanse
+    description: 'Angir hvilken del av objektet høydeverdien refererer til.
+
+
+      Må angis dersom objektet har høydeverdi ("<i>høyde over havet</i>")'
+  - name: informasjon
+    logicalType: string
+    description: Utfyllende tekst
+  - name: mastType
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/masttype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: MastType
+    - property: asDictionary
+      value: 'true'
+    description: Type mast
+    required: true
+  - name: posisjon
+    logicalType: object
+    physicalType: geometry(Point)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Point
+  - name: horisontalAvstand
+    logicalType: number
+    description: Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets
+      avgrensning

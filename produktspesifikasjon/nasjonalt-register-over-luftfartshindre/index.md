@@ -1,6 +1,6 @@
 ---
 title: "Nasjonalt register over luftfartshindre"
-updated: "2026-08-17"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -18,12 +18,6 @@ NB! Luftfartshinder under 15 meter med registreringsdato etter 3.7.2025 inngår 
 **Geografisk område**:
 Norge, Norsk kontinentalsokkel, Svalbard, Jan Mayen
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2014-04-01
-  - **Til**: 2026-10-16
-
 ## Om spesifikasjonen
 Denne produktspesifikasjonen beskriver datasettet og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
@@ -37,12 +31,12 @@ Første versjon.
 |---------|------|---------|
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2014-04-01<br>
-> **Endret dato:** 2026-10-16<br>
+> **Opprettet dato:** 17.08.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
-## Om produktet Nasjonalt register over luftfartshindre
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -87,24 +81,25 @@ Egnet til bruk i elektroniske kart- og varslingssystemer i fly og helikoptre. Si
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### Filleveranse
+### Fra datamodell UML
 
 **Nivå**: dataset
 
+**Nivåbeskrivelse**: Fra modellregieteret
 
 ## Datainnhold og struktur
 
 
 
-### Datamodell - Filleveranse
+### Datamodell - Fra datamodell UML
 
 
 
-<a href="filleveranse/filleveranse_feature_catalogue.png" title="Klikk for stor visning"><img src="filleveranse/filleveranse_feature_catalogue.png" alt="Datamodell Filleveranse" style="max-width: 100%; height: auto;" /></a>
+<a href="fra-datamodell-uml/fra-datamodell-uml_feature_catalogue.png" title="Klikk for stor visning"><img src="fra-datamodell-uml/fra-datamodell-uml_feature_catalogue.png" alt="Datamodell Fra datamodell UML" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Filleveranse" (diagram per pakke og objektkatalog)](filleveranse/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Fra datamodell UML" (diagram per pakke og objektkatalog)](fra-datamodell-uml/objektkatalog.html)
 
 ## Referansesystem
 
@@ -156,13 +151,10 @@ Kartverket registrerer luftfartshindre i Nasjonalt register over luftfartshindre
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedFGDB.xml) | W3C:AtomFeed | FGDB | fylkesvis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedGML.xml) | W3C:AtomFeed | GML | fylkesvis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Luftfartshindre_AtomFeedPostGIS.xml) | W3C:AtomFeed | PostGIS | fylkesvis, landsfiler |
-| GeoPackage: filleveranse | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/filleveranse.gpkg) | Nedlasting | GPKG |  |
-| GeoPackage: ny-datakilde | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/ny-datakilde.gpkg) | Nedlasting | GPKG |  |
-| PostGIS-skript: filleveranse.postgis | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/filleveranse.postgis.sql) | Nedlasting | SQL |  |
-| GML/XSD-skjema: filleveranse | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/xsd/INPUT/filleveranse.xsd) | Nedlasting | XSD |  |
-| GML/XSD-skjema: ny-datakilde | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/schema/xsd/INPUT/ny-datakilde.xsd) | Nedlasting | XSD |  |
-| JSON Schema: filleveranse | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/jsonschema/INPUT/filleveranse/filleveranse.json) | Nedlasting | JSON Schema |  |
-| JSON Schema: ny-datakilde | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/ny-datakilde/schema/jsonschema/INPUT/nydatakilde/ny-datakilde.json) | Nedlasting | JSON Schema |  |
+| GeoPackage: fra-datamodell-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/fra-datamodell-uml.gpkg) | Nedlasting | GPKG |  |
+| PostGIS-skript: fra-datamodell-uml.postgis | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/fra-datamodell-uml.postgis.sql) | Nedlasting | SQL |  |
+| GML/XSD-skjema: fra-datamodell-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/xsd/INPUT/fra-datamodell-uml.xsd) | Nedlasting | XSD |  |
+| JSON Schema: fra-datamodell-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/jsonschema/INPUT/fradatamodelluml/fra-datamodell-uml.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
@@ -170,7 +162,7 @@ Kartverket registrerer luftfartshindre i Nasjonalt register over luftfartshindre
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-10-18
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -193,5 +185,6 @@ Kartverket registrerer luftfartshindre i Nasjonalt register over luftfartshindre
 
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledning.
 
+- **Hjelp:** [https://kartverket.no/data/](https://kartverket.no/data/)
 - **Produktark:** [https://register.geonorge.no/register/versjoner/produktark/kartverket/nasjonalt-register-over-luftfartshindre-nrl](https://register.geonorge.no/register/versjoner/produktark/kartverket/nasjonalt-register-over-luftfartshindre-nrl)
 - **Produktside:** [https://kartverket.no/api-og-data/samferdselsdata](https://kartverket.no/api-og-data/samferdselsdata)
