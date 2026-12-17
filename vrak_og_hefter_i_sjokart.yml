@@ -1,8 +1,8 @@
 metadataId: a5821b74-096d-4923-aa3c-387cfa0e6218
 output_directory: produktspesifikasjon
 product_slug: vrak_og_hefter_i_sjokart
-updated: '2026-09-24'
-outputs: pygeoapi,ldproxy
+updated: '2026-12-17'
+outputs: pygeoapi,ldproxy,odcs,jsonschema,geopackage
 ldproxy_provider: postgis
 scopes:
 - name: Vrak_UML
