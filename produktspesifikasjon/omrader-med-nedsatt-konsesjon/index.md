@@ -1,11 +1,11 @@
 ---
-title: "Områder med nedsatt konsesjon"
-updated: "2026-11-20"
+title: "Områder med nedsatt konsesjon for erverv av fast eiendom"
+updated: "2026-12-17"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
 
-# Produktspesifikasjon: Områder med nedsatt konsesjon
+# Produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 *Områder med nedsatt konsesjonsgrense er fastsatt med forskrift (nullgrenseforskrift). Dette er lokale regler som medfører at det er boplikt på eiendom som det etter konsesjonsloven i utgangspunktet ikke er boplikt på. Boplikten oppfylles ved at eier eller andre er registrerer seg som bosatt på eiendommen i Folkeregisteret. Formålet med slike forskrifter er å hindre at eiendommer som bør brukes til helårsbolig blir brukt til fritidsformål. Kommuner med nullgrenseforskrift har bestemt at reglene om konsesjonsfrihet uten boplikt helt eller delvis ikke gjelder.
 
@@ -36,22 +36,16 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 - **Sør**: 57.0
 - **Nord**: 72.0
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2025-12-11
-  - **Til**: 2025-12-11
-
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2025-12-11<br>
-> **Endret dato:** 2025-12-11<br>
+> **Opprettet dato:** 20.11.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
-## Om produktet Områder med nedsatt konsesjon
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -89,7 +83,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### V1
+### Datamodell fra OGC
 
 **Nivå**: dataset
 
@@ -99,21 +93,21 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 
 
-### Datamodell - V1
+### Datamodell - Datamodell fra OGC
 
 
 
-<a href="v1/v1_feature_catalogue.png" title="Klikk for stor visning"><img src="v1/v1_feature_catalogue.png" alt="Datamodell V1" style="max-width: 100%; height: auto;" /></a>
+<a href="datamodell-fra-ogc/datamodell-fra-ogc_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-fra-ogc/datamodell-fra-ogc_feature_catalogue.png" alt="Datamodell Datamodell fra OGC" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "V1" (diagram per pakke og objektkatalog)](v1/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Datamodell fra OGC" (diagram per pakke og objektkatalog)](datamodell-fra-ogc/objektkatalog.html)
 
 ## Datakvalitet
 
 **Nivå**: dataset
 
-**Kvalitetsmål**: SOSI produktspesifikasjon: Bopliktsområder
+**Kvalitetsmål**: SOSI produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 - **Beskrivende resultat**: Dataene er ikke vurdert iht produktspesifikasjonen
 
@@ -125,7 +119,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 | Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
 | --- | --- | --- | --- | --- |
-| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features |  | landsfiler |
+| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features | GeoJSON | landsfiler |
 
 ## Metadata
 
@@ -133,7 +127,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-11-17
+**Metadatadato**: 11.12.2026
 
 **språk**: nor
 
@@ -159,4 +153,4 @@ I tillegg til selve områder med nedsatt konsesjon inneholder datasettet informa
 
 I enkelte kommuner er forskriften formulert slik at en automatisk bekreftelse av hvorvidt en eiendom er omfattet av nedsatt konsesjonsgrense ikke er mulig. Disse områdene er gitt egenskapen "usikker = 1". I disse områdene forutsettes det en manuell verifisering av bopliktens geografiske avgrensning.
 
-
+- **Hjelp:** [https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom](https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom)

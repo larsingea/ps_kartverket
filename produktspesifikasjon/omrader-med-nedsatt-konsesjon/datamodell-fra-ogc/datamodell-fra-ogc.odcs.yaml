@@ -1,0 +1,153 @@
+# Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:odcs:omr-der-med-nedsatt-konsesjon-for-erverv-av-fast-eiendom-datamodell-fra-ogc:1.0.0
+version: 1.0.0
+status: active
+name: Områder med nedsatt konsesjon for erverv av fast eiendom - Datamodell fra OGC
+tags:
+- Bopliktsområde
+- Bopliktsområdegrense
+- bopliktsomrade
+- forskriftsreferanse
+- ikrafttredelse
+- opphevelse
+- kommunenavn
+- kommunenummer
+- gjelderKunDelAvKommunen
+- harUsikkerAvgrensning
+- gjelderForBruktSomHelarsbolig
+- gjelderForBoligIkkeTattIBruk
+- gjelderForUbebygdBoligtomt
+- harUnntakFraSlektskapsunntak
+- andreLokaleAvgrensninger
+- Åpne data
+price:
+  priceAmount: 0
+  priceUnit: dataset
+description:
+  limitations: Åpne data. Lisens
+  purpose: "Områder med nedsatt konsesjon er hjemlet i konsesjonsloven (https://lovdata.no/dokument/NL/lov/2003-11-28-98)\
+    \ og er fastsatt ved kommunale forskrifter (https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom/kommuner-med-nedsatt-konsesjonsgrense-nullgrense).\
+    \ \n\nFormålet med datasettet er å ha en nasjonal oversikt og tilgang til områder\
+    \ med nedsatt konsesjonsgrense."
+authoritativeDefinitions:
+- url: https://data.geonorge.no/sosi/plan/bopliktomrader
+  type: businessDefinition
+  description: Produktets identifikator
+- url: https://kartkatalog.geonorge.no/metadata/49415185-d99f-4546-b976-18cfbf167827
+  type: businessDefinition
+  description: Metadata i Kartkatalogen
+- url: https://www.landbruksdirektoratet.no/nb/eiendom/konsesjon-paa-eiendom
+  type: businessDefinition
+  description: Hjelp
+team:
+  members:
+  - username: vibeke.godal@landbruksdirektoratet.no
+    name: Vibeke Godal
+    description: Landbruksdirektoratet
+    role: owner
+  - username: kundesenter@kartverket.no
+    name: Kartverket
+    role: pointOfContact, publisher
+support:
+- channel: Landbruksdirektoratet
+  tool: email
+  url: mailto:vibeke.godal@landbruksdirektoratet.no
+  scope: issues
+  description: Kontaktpunkt hos Landbruksdirektoratet
+slaProperties:
+- property: frequency
+  value: Etter behov
+  driver: operational
+customProperties:
+- property: license
+  value: No conditions apply to access and use
+- property: licenseUrl
+  value: http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply
+- property: accessConstraints
+  value: Åpne data
+- property: useConstraints
+  value: Lisens
+- property: equivalentScale
+  value: '5000'
+- property: spatialRepresentationType
+  value: Vektor
+- property: language
+  value: nor
+servers:
+- server: ogc-api-features
+  type: api
+  location: https://inndelinger.api.kartverket.no/v1
+  description: OGC API-Features - GeoJSON
+schema:
+- name: Bopliktområde
+  physicalName: bopliktomr_de
+  logicalType: object
+  physicalType: table
+  description: Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven
+    § 7, med tilhørende forskriftsreferanse og materielle vilkår.
+  customProperties:
+  - property: sosiObjektType
+    value: Bopliktområde
+  - property: defaultCrs
+    value: EPSG:25833
+  properties:
+  - name: geometri
+    logicalType: object
+    physicalType: geometry(Geometry,25833)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Geometry
+    - property: crs
+      value: EPSG:25833
+  - name: lokalId
+    logicalType: string
+    description: Unik identifikator (UUID) for bopliktområdet.
+    primaryKey: true
+  - name: kommunenavn
+    logicalType: string
+    description: Offisielt navn på kommunen bopliktområdet tilhører, med språk og
+      rekkefølge.
+  - name: kommunenummer
+    logicalType: string
+    description: Firesifret kommunenummer for kommunen bopliktområdet tilhører.
+  - name: forskriftsreferanse
+    logicalType: string
+    description: URL til forskrift (Lovdata).
+  - name: ikrafttredelse
+    logicalType: string
+    description: Tidspunkt for forskriftens ikrafttredelse.
+  - name: opphevelse
+    logicalType: string
+    description: Tidspunkt for forskriftens opphevelse, dersom fastsatt.
+  - name: oppdateringsdato
+    logicalType: string
+    description: Tidspunkt for siste endring på objektet.
+  - name: malemetode
+    logicalType: string
+    description: Metode som ligger til grunn for registrering av bopliktområdene.
+  - name: gjelderKunDelAvKommunen
+    logicalType: boolean
+    description: Angir om bopliktområdet kun gjelder deler av kommunen (true) eller
+      hele kommunen (false).
+  - name: gjelderForBruktSomHelarsbolig
+    logicalType: boolean
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd
+      eiendom som er eller har vært brukt som helårsbolig.
+  - name: gjelderForBoligIkkeTattIBruk
+    logicalType: boolean
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under
+      oppføring eller bolig som ikke er tatt i bruk som helårsbolig.
+  - name: gjelderForUbebygdBoligtomt
+    logicalType: boolean
+    description: Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd
+      tomt regulert til boligformål.
+  - name: harUnntakFraSlektskapsunntak
+    logicalType: boolean
+    description: Angir om kommunen har innført unntak fra slektskapsunntaket.
+  - name: andreLokaleAvgrensninger
+    logicalType: string
+    description: Andre lokale begrensninger eller vilkår som ikke dekkes av de andre
+      feltene.
