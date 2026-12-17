@@ -1,0 +1,515 @@
+[
+  {
+    "name": "NrlLinje",
+    "description": "Objekt som er representert som ei linje i NRL.\nLuftspenn registreres ikke som NrlLinje, men som NrlLuftspenn.",
+    "attributes": [
+      {
+        "name": "linjeType",
+        "type": "LinjeType",
+        "description": "Type linje",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Kodeliste for NRL linjetyper.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/linjetype"
+        },
+        "taggedValues": {
+          "SOSI_navn": "LINJETYPE"
+        }
+      },
+      {
+        "name": "beliggenhet",
+        "type": "GM_Curve",
+        "description": "Geometri, linje/kurve",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "KURVE"
+        }
+      },
+      {
+        "name": "anleggsbredde",
+        "type": "Real",
+        "description": "Luftfartshinderets maksimale bredde",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "ANLEGGSBREDDE"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": []
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "NRLLINJE"
+    }
+  },
+  {
+    "name": "NrlLuftspenn",
+    "description": "Objekt som er representert som et luftspenn i NRL",
+    "attributes": [
+      {
+        "name": "luftspennType",
+        "type": "LuftspennType",
+        "description": "Type luftspenn",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Kodeliste for NRL luftspenn.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftspenntype"
+        },
+        "taggedValues": {
+          "SOSI_navn": "LUFTSPENNTYPE"
+        }
+      },
+      {
+        "name": "beliggenhet",
+        "type": "GM_Curve",
+        "description": "Geometri, linje/kurve",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "KURVE"
+        }
+      },
+      {
+        "name": "anleggsbredde",
+        "type": "Real",
+        "description": "Luftfartshinderets maksimale bredde",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "ANLEGGSBREDDE"
+        }
+      },
+      {
+        "name": "friseilingshøyde",
+        "type": "Real",
+        "description": "Minste seilingshøyde under luftspenn fra et gitt referansenivå\n\nMerknad:\nFra 1. januar 2000 er høyeste astronomiske tidevann (HAT) referansenivå for friseilingshøyde",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "FRISEILINGSHØYDE"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": [
+        {
+          "target": "NrlMast",
+          "role": "nrlMast",
+          "cardinality": "0..2",
+          "sourceRole": "nrlLuftspenn",
+          "sourceCardinality": "0..*"
+        }
+      ]
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "NRLLUFTSPENN"
+    }
+  },
+  {
+    "name": "Fellesegenskaper",
+    "description": "Abstrakt objekttype (ikke instansierbar, dvs. ikke mulig å rapportere et objekt med objektnavn \"Fellesegenskaper\"), fungerer som et konteinerobjekt i UML-modellen. Denne objekttypen samler egenskaper som er felles for alle realiserbare objekttyper i NRL\n\nEgenskapene \"status\", \"datafangstdato\", \"kvalitet\" og \"informasjon\" er en hentet fra SOSI del 1 - Generelle typer 5.1 og SOSI_Fellesegenskaper og SOSI_Objekt.",
+    "attributes": [
+      {
+        "name": "status",
+        "type": "Status",
+        "description": "Objektets tilstand",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Objektets tilstand.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status"
+        },
+        "taggedValues": {
+          "SOSI_navn": "STATUS"
+        }
+      },
+      {
+        "name": "verifisertRapporteringsnøyaktighet",
+        "type": "VerifisertRapporteringsnøyaktighet",
+        "description": "Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene til rapporteringsnøyaktighet angitt i luftfartshinderforskriften. Kravene til rapporteringsnøyaktighet kan endre seg fra en versjon av forskriften til neste. Hvilken versjon av luftfartshinderforskriften, med tilhørende §§, som rapporteringen er iht. må angis.\nMerknad: Med rapporteringsnøyaktighet menes her innenfor hvilke nøyaktighetskrav i grunnriss og høyde (x, y, z), samt maksimal vertikal avstand (h) som gjelder ved rapportering til NRL.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet"
+        },
+        "taggedValues": {
+          "SOSI_navn": "VERIFISERTRAPPORTERINGSNØYAKTIGHET"
+        }
+      },
+      {
+        "name": "komponentident",
+        "type": "CharacterString",
+        "description": "Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal følge objektet i hele objektets \"levetid\".\n\nDersom komponentident ikke angis ved rapportering vil den bli automatisk generert og påført objektet. Ved endring av et objekt som allerede er rapportert til NRL må komponentident angis.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "KOMPONENTIDENT"
+        }
+      },
+      {
+        "name": "referanse",
+        "type": "Komponentreferanse",
+        "description": "Referanse til ID i eiers forvaltningssystem, evt. annet register.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "REFERANSE"
+        },
+        "attributes": [
+          {
+            "name": "kodesystemversjon",
+            "type": "CharacterString",
+            "description": "Angir versjon av system.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "KODESYSTEMVERSJON"
+            }
+          },
+          {
+            "name": "komponentkodesystem",
+            "type": "CharacterString",
+            "description": "Angir hvilket system/register referansen er registrert i.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "KOMPONENTKODESYSTEM"
+            }
+          },
+          {
+            "name": "komponentkodeverdi",
+            "type": "CharacterString",
+            "description": "Ekstern id av samme objekt i et annet register/system.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "KOMPONENTKODEVERDI"
+            }
+          }
+        ],
+        "typeDescription": "Referanse til ID i eiers forvaltningssystem, evt. annet register."
+      },
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "description": "Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet, Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "NAVN"
+        }
+      },
+      {
+        "name": "vertikalAvstand",
+        "type": "Real",
+        "description": "Maksimal avstand i vertikalplanet fra objektet til underliggende terreng eller vannoverflate.\n\nMå angis dersom vertikal avstand er større enn 15 meter.\n\nEnhet: meter",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "VERTIKALAVSTAND"
+        }
+      },
+      {
+        "name": "luftfartshindermerking",
+        "type": "Luftfartshindermerking",
+        "description": "Visuell merking benyttet ved merking av luftfartshinder",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Visuell merking benyttet ved merking av luftfartshinder. Gjelder ikke hinderlys. For informasjon om krav til merking, se forskrift om rapportering, registrering og merking av luftfartshinder.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking"
+        },
+        "taggedValues": {
+          "SOSI_navn": "HINDERMERKING"
+        }
+      },
+      {
+        "name": "luftfartshinderlyssetting",
+        "type": "Luftfartshinderlyssetting",
+        "description": "Hinderlys benyttet ved merking av luftfartshinder.",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Hinderlys benyttet ved merking av luftfartshinder. For informasjon om krav til merking, se forskrift om rapportering, registrering og merking av luftfartshinder.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting"
+        },
+        "taggedValues": {
+          "SOSI_navn": "HINDERLYSSETTING"
+        }
+      },
+      {
+        "name": "materiale",
+        "type": "Materiale",
+        "description": "Dominerende overflatemateriale for luftfartshinder",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Dominerende overflatemateriale for luftfartshinder",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale"
+        },
+        "taggedValues": {
+          "SOSI_navn": "MATERIALE"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Dato sist gang objektet ble stedfestet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "DATAFANGSTDATO"
+        }
+      },
+      {
+        "name": "kvalitet",
+        "type": "Posisjonskvalitet",
+        "description": "Beskrivelse av kvaliteten på stedfestingen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "KVALITET"
+        },
+        "attributes": [
+          {
+            "name": "datafangstmetode",
+            "type": "Datafangstmetode",
+            "description": "Metode for datafangst.\n\nEgenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+            "cardinality": "0..1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "metode som ligger til grunn for registrering av posisjon",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode"
+            },
+            "taggedValues": {
+              "SOSI_navn": "DATAFANGSTMETODE"
+            }
+          },
+          {
+            "name": "nøyaktighet",
+            "type": "Integer",
+            "description": "Standardavviket til posisjoneringa av objektet oppgitt i cm.\n\nI de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.\n\nFor objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.\n\nMerknad:\nVerdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "NØYAKTIGHET"
+            }
+          },
+          {
+            "name": "datafangstmetodeHøyde",
+            "type": "Datafangstmetode",
+            "description": "Metoden brukt for høyderegistrering av posisjon.\n\nDet er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.",
+            "cardinality": "0..1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "metode som ligger til grunn for registrering av posisjon",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode"
+            },
+            "taggedValues": {
+              "SOSI_navn": "DATAFANGSTMETODEHØYDE"
+            }
+          },
+          {
+            "name": "nøyaktighetHøyde",
+            "type": "Integer",
+            "description": "<i>Standardavviket til posisjoneringa av objektet oppgitt i cm.</i>\n\n<i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm.</i>\n<i>\n</i><i>I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes. </i>\n\n<i>Merknad:</i>\n<i>Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.</i>",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "H-NØYAKTIGHET"
+            }
+          }
+        ],
+        "typeDescription": "Beskrivelse av kvaliteten på stedfestingen.\n\nMerknad 1:\nDersom datafangstmetodeHøyde og nøyaktighetHøyde ikke er oppgitt skal en bruker kunne gå ut fra at angitt verdi for datafangstmetode og nøyaktighet også gjelder høyde.\n\nMerknad 2:\nPosisjonskvalitet er ikke konform med kvalitetsmodellen i ISO slik den er definert i ISO19157:2013, men er en videreføring av tidligere brukte kvalitetsegenskaper i SOSI."
+      },
+      {
+        "name": "høydereferanse",
+        "type": "Høydereferanse",
+        "description": "Angir hvilken del av objektet høydeverdien refererer til.\n\nMå angis dersom objektet har høydeverdi (\"<i>høyde over havet</i>\")",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Angir hvilken del av objektet høydeverdien refererer til.",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse"
+        },
+        "taggedValues": {
+          "SOSI_navn": "HREF"
+        }
+      },
+      {
+        "name": "informasjon",
+        "type": "CharacterString",
+        "description": "Utfyllende tekst",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "INFORMASJON"
+        }
+      }
+    ],
+    "abstract": true,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "FELLESEGENSKAPER"
+    }
+  },
+  {
+    "name": "NrlPunkt",
+    "description": "Objekt som er representert som et punkt i NRL.\nMast registreres ikke som NrlPunkt, men som NrlMast.",
+    "attributes": [
+      {
+        "name": "punktType",
+        "type": "PunktType",
+        "description": "Type punkt",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Kodeliste for NRL punkttyper.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/punkttype"
+        },
+        "taggedValues": {
+          "SOSI_navn": "PUNKTTYPE"
+        }
+      },
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "description": "Geometri, punkt",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "PUNKT"
+        }
+      },
+      {
+        "name": "horisontalAvstand",
+        "type": "Real",
+        "description": "Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "HORISONTALAVSTAND"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": []
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "NRLPUNKT"
+    }
+  },
+  {
+    "name": "NrlFlate",
+    "description": "Objekt som er representert som en flate i NRL",
+    "attributes": [
+      {
+        "name": "flateType",
+        "type": "FlateType",
+        "description": "Type, flate",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Kodeliste for NRL flatetyper.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/flatetype"
+        },
+        "taggedValues": {
+          "SOSI_navn": "FLATETYPE"
+        }
+      },
+      {
+        "name": "område",
+        "type": "GM_Surface",
+        "description": "Geometri, flate",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "FLATE"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": []
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "NRLFLATE"
+    }
+  },
+  {
+    "name": "NrlMast",
+    "description": "Objekt som er representert som ei mast i NRL",
+    "attributes": [
+      {
+        "name": "mastType",
+        "type": "MastType",
+        "description": "Type mast",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Kodeliste for NRL mast.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/masttype"
+        },
+        "taggedValues": {
+          "SOSI_navn": "MASTTYPE"
+        }
+      },
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "description": "Geometri, punkt",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "PUNKT"
+        }
+      },
+      {
+        "name": "horisontalAvstand",
+        "type": "Real",
+        "description": "Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "HORISONTALAVSTAND"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": [
+        {
+          "target": "NrlLuftspenn",
+          "role": "nrlLuftspenn",
+          "cardinality": "0..*",
+          "sourceRole": "nrlMast",
+          "sourceCardinality": "0..2"
+        }
+      ]
+    },
+    "package": "Objekttyper - abstrakte og instansierbare",
+    "taggedValues": {
+      "SOSI_navn": "NRLMAST"
+    }
+  }
+]

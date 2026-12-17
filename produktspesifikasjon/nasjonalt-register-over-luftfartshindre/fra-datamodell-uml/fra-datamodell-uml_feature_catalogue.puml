@@ -1,0 +1,101 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Nasjonalt register over luftfartshindre - Fra datamodell UML - Objekttyper
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Objekttyper" {
+
+  class NrlLinje <<featureType>> {
+    + linjeType [1] : LinjeType
+    + beliggenhet [1] : GM_Curve
+    + anleggsbredde [0..1] : Real
+  }
+
+  class NrlLuftspenn <<featureType>> {
+    + luftspennType [1] : LuftspennType
+    + beliggenhet [1] : GM_Curve
+    + anleggsbredde [0..1] : Real
+    + friseilingshøyde [0..1] : Real
+  }
+
+  abstract class Fellesegenskaper <<featureType>> {
+    + status [1] : Status
+    + verifisertRapporteringsnøyaktighet [1] : VerifisertRapporteringsnøyaktighet
+    + komponentident [0..1] : CharacterString
+    + referanse [0..1] : Komponentreferanse
+    + navn [0..1] : CharacterString
+    + vertikalAvstand [0..1] : Real
+    + luftfartshindermerking [0..1] : Luftfartshindermerking
+    + luftfartshinderlyssetting [0..1] : Luftfartshinderlyssetting
+    + materiale [0..1] : Materiale
+    + datafangstdato [0..1] : Date
+    + kvalitet [0..1] : Posisjonskvalitet
+    + høydereferanse [0..1] : Høydereferanse
+    + informasjon [0..1] : CharacterString
+  }
+
+  class NrlPunkt <<featureType>> {
+    + punktType [1] : PunktType
+    + posisjon [1] : GM_Point
+    + horisontalAvstand [0..1] : Real
+  }
+
+  class NrlFlate <<featureType>> {
+    + flateType [1] : FlateType
+    + område [1] : GM_Surface
+  }
+
+  class NrlMast <<featureType>> {
+    + mastType [1] : MastType
+    + posisjon [1] : GM_Point
+    + horisontalAvstand [0..1] : Real
+  }
+
+  class Komponentreferanse <<dataType>> {
+    + kodesystemversjon [0..1] : CharacterString
+    + komponentkodesystem [0..1] : CharacterString
+    + komponentkodeverdi [1] : CharacterString
+  }
+
+  class Posisjonskvalitet <<dataType>> {
+    + datafangstmetode [0..1] : Datafangstmetode
+    + nøyaktighet [0..1] : Integer
+    + datafangstmetodeHøyde [0..1] : Datafangstmetode
+    + nøyaktighetHøyde [0..1] : Integer
+  }
+}
+
+  Fellesegenskaper <|-- NrlLinje
+  Fellesegenskaper <|-- NrlLuftspenn
+  NrlLuftspenn --> NrlMast : nrlMast [0..2]
+  Fellesegenskaper <|-- NrlPunkt
+  Fellesegenskaper <|-- NrlFlate
+  Fellesegenskaper <|-- NrlMast
+  NrlMast --> NrlLuftspenn : nrlLuftspenn [0..*]
+
+@enduml

@@ -1,0 +1,344 @@
+{
+  "$comment": "JSON Schema document created by ShapeChange - https://shapechange.net/",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/fradatamodelluml/fra-datamodell-uml.json",
+  "definitions": {
+    "Datafangstmetode": {
+      "description": "metode som ligger til grunn for registrering av posisjon",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
+      "type": "string",
+      "format": "uri"
+    },
+    "Fellesegenskaper": {
+      "description": "Abstrakt objekttype (ikke instansierbar, dvs. ikke mulig å rapportere et objekt med objektnavn \"Fellesegenskaper\"), fungerer som et konteinerobjekt i UML-modellen. Denne objekttypen samler egenskaper som er felles for alle realiserbare objekttyper i NRL\n\nEgenskapene \"status\", \"datafangstdato\", \"kvalitet\" og \"informasjon\" er en hentet fra SOSI del 1 - Generelle typer 5.1 og SOSI_Fellesegenskaper og SOSI_Objekt.",
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "status": {
+          "description": "Objektets tilstand",
+          "$ref": "#/definitions/Status"
+        },
+        "verifisertRapporteringsnøyaktighet": {
+          "description": "Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene til rapporteringsnøyaktighet angitt i luftfartshinderforskriften.",
+          "$ref": "#/definitions/VerifisertRapporteringsnøyaktighet"
+        },
+        "komponentident": {
+          "description": "Universell Unik Identifikasjon (UUID/GUID) for fysisk objekt, skal følge objektet i hele objektets \"levetid\".\n\nDersom komponentident ikke angis ved rapportering vil den bli automatisk generert og påført objektet. Ved endring av et objekt som allerede er rapportert til NRL må komponentident angis.",
+          "type": "string"
+        },
+        "referanse": {
+          "description": "Referanse til ID i eiers forvaltningssystem, evt. annet register.",
+          "$ref": "#/definitions/Komponentreferanse"
+        },
+        "navn": {
+          "description": "Navn på objekt i de tilfeller hvor dette har relevans, f.eks. Tryvannstårnet, Gullfaks C, Stolheis Hafjell 360, Hardangerbrua, osv.",
+          "type": "string"
+        },
+        "vertikalAvstand": {
+          "description": "Maksimal avstand i vertikalplanet fra objektet til underliggende terreng eller vannoverflate.\n\nMå angis dersom vertikal avstand er større enn 15 meter.\n\nEnhet: meter",
+          "type": "number"
+        },
+        "luftfartshindermerking": {
+          "description": "Visuell merking benyttet ved merking av luftfartshinder",
+          "$ref": "#/definitions/Luftfartshindermerking"
+        },
+        "luftfartshinderlyssetting": {
+          "description": "Hinderlys benyttet ved merking av luftfartshinder.",
+          "$ref": "#/definitions/Luftfartshinderlyssetting"
+        },
+        "materiale": {
+          "description": "Dominerende overflatemateriale for luftfartshinder",
+          "$ref": "#/definitions/Materiale"
+        },
+        "datafangstdato": {
+          "description": "Dato sist gang objektet ble stedfestet.",
+          "type": "string",
+          "format": "date"
+        },
+        "kvalitet": {
+          "description": "Beskrivelse av kvaliteten på stedfestingen.",
+          "$ref": "#/definitions/Posisjonskvalitet"
+        },
+        "høydereferanse": {
+          "description": "Angir hvilken del av objektet høydeverdien refererer til.\n\nMå angis dersom objektet har høydeverdi (\"\u003ci\u003ehøyde over havet\u003c/i\u003e\")",
+          "$ref": "#/definitions/Høydereferanse"
+        },
+        "informasjon": {
+          "description": "Utfyllende tekst",
+          "type": "string"
+        }
+      },
+      "required": [
+        "@type",
+        "status",
+        "verifisertRapporteringsnøyaktighet"
+      ]
+    },
+    "FlateType": {
+      "description": "Kodeliste for NRL flatetyper.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/flatetype",
+      "type": "string",
+      "format": "uri"
+    },
+    "Høydereferanse": {
+      "description": "Angir hvilken del av objektet høydeverdien refererer til.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/h%C3%B8ydereferanse",
+      "type": "string",
+      "format": "uri"
+    },
+    "Komponentreferanse": {
+      "description": "Referanse til ID i eiers forvaltningssystem, evt. annet register.",
+      "type": "object",
+      "properties": {
+        "kodesystemversjon": {
+          "description": "Angir versjon av system.",
+          "type": "string"
+        },
+        "komponentkodesystem": {
+          "description": "Angir hvilket system/register referansen er registrert i.",
+          "type": "string"
+        },
+        "komponentkodeverdi": {
+          "description": "Ekstern id av samme objekt i et annet register/system.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "komponentkodeverdi"
+      ]
+    },
+    "LinjeType": {
+      "description": "Kodeliste for NRL linjetyper.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/linjetype",
+      "type": "string",
+      "format": "uri"
+    },
+    "Luftfartshinderlyssetting": {
+      "description": "Hinderlys benyttet ved merking av luftfartshinder. For informasjon om krav til merking, se forskrift om rapportering, registrering og merking av luftfartshinder.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshinderlyssetting",
+      "type": "string",
+      "format": "uri"
+    },
+    "Luftfartshindermerking": {
+      "description": "Visuell merking benyttet ved merking av luftfartshinder. Gjelder ikke hinderlys. For informasjon om krav til merking, se forskrift om rapportering, registrering og merking av luftfartshinder.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftfartshindermerking",
+      "type": "string",
+      "format": "uri"
+    },
+    "LuftspennType": {
+      "description": "Kodeliste for NRL luftspenn.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/luftspenntype",
+      "type": "string",
+      "format": "uri"
+    },
+    "MastType": {
+      "description": "Kodeliste for NRL mast.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/masttype",
+      "type": "string",
+      "format": "uri"
+    },
+    "Materiale": {
+      "description": "Dominerende overflatemateriale for luftfartshinder",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/materiale",
+      "type": "string",
+      "format": "uri"
+    },
+    "NrlFlate": {
+      "description": "Objekt som er representert som en flate i NRL",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Fellesegenskaper"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/Polygon.json"
+            },
+            "flateType": {
+              "description": "Type, flate",
+              "$ref": "#/definitions/FlateType"
+            }
+          },
+          "required": [
+            "flateType"
+          ]
+        }
+      ]
+    },
+    "NrlLinje": {
+      "description": "Objekt som er representert som ei linje i NRL.\nLuftspenn registreres ikke som NrlLinje, men som NrlLuftspenn.",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Fellesegenskaper"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/LineString.json"
+            },
+            "linjeType": {
+              "description": "Type linje",
+              "$ref": "#/definitions/LinjeType"
+            },
+            "anleggsbredde": {
+              "description": "Luftfartshinderets maksimale bredde",
+              "type": "number"
+            }
+          },
+          "required": [
+            "linjeType"
+          ]
+        }
+      ]
+    },
+    "NrlLuftspenn": {
+      "description": "Objekt som er representert som et luftspenn i NRL",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Fellesegenskaper"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/LineString.json"
+            },
+            "luftspennType": {
+              "description": "Type luftspenn",
+              "$ref": "#/definitions/LuftspennType"
+            },
+            "anleggsbredde": {
+              "description": "Luftfartshinderets maksimale bredde",
+              "type": "number"
+            },
+            "friseilingshøyde": {
+              "description": "Minste seilingshøyde under luftspenn fra et gitt referansenivå\n\nMerknad:\nFra 1. januar 2000 er høyeste astronomiske tidevann (HAT) referansenivå for friseilingshøyde",
+              "type": "number"
+            },
+            "nrlMast": {
+              "type": "array",
+              "maxItems": 2,
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "luftspennType"
+          ]
+        }
+      ]
+    },
+    "NrlMast": {
+      "description": "Objekt som er representert som ei mast i NRL",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Fellesegenskaper"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/Point.json"
+            },
+            "mastType": {
+              "description": "Type mast",
+              "$ref": "#/definitions/MastType"
+            },
+            "horisontalAvstand": {
+              "description": "Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning",
+              "type": "number"
+            },
+            "nrlLuftspenn": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "mastType"
+          ]
+        }
+      ]
+    },
+    "NrlPunkt": {
+      "description": "Objekt som er representert som et punkt i NRL.\nMast registreres ikke som NrlPunkt, men som NrlMast.",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Fellesegenskaper"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/Point.json"
+            },
+            "punktType": {
+              "description": "Type punkt",
+              "$ref": "#/definitions/PunktType"
+            },
+            "horisontalAvstand": {
+              "description": "Maksimal avstand i horisontalplanet fra punkt til luftfartshinderets avgrensning",
+              "type": "number"
+            }
+          },
+          "required": [
+            "punktType"
+          ]
+        }
+      ]
+    },
+    "Posisjonskvalitet": {
+      "description": "Beskrivelse av kvaliteten på stedfestingen.\n\nMerknad 1:\nDersom datafangstmetodeHøyde og nøyaktighetHøyde ikke er oppgitt skal en bruker kunne gå ut fra at angitt verdi for datafangstmetode og nøyaktighet også gjelder høyde.\n\nMerknad 2:\nPosisjonskvalitet er ikke konform med kvalitetsmodellen i ISO slik den er definert i ISO19157:2013, men er en videreføring av tidligere brukte kvalitetsegenskaper i SOSI.",
+      "type": "object",
+      "properties": {
+        "datafangstmetode": {
+          "description": "Metode for datafangst.\n\nEgenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+          "$ref": "#/definitions/Datafangstmetode"
+        },
+        "nøyaktighet": {
+          "description": "Standardavviket til posisjoneringa av objektet oppgitt i cm.\n\nI de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes.\n\nFor objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata.\n\nMerknad:\nVerdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.",
+          "type": "integer"
+        },
+        "datafangstmetodeHøyde": {
+          "description": "Metoden brukt for høyderegistrering av posisjon.\n\nDet er bare nødvending å angi en verdi for egenskapen dersom datafangstmetode for høyde avviker fra datafangstmetode for grunnriss.",
+          "$ref": "#/definitions/Datafangstmetode"
+        },
+        "nøyaktighetHøyde": {
+          "description": "\u003ci\u003eStandardavviket til posisjoneringa av objektet oppgitt i cm.\u003c/i\u003e\n\n\u003ci\u003eI de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm.\u003c/i\u003e\n\u003ci\u003e\n\u003c/i\u003e\u003ci\u003eI de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes. \u003c/i\u003e\n\n\u003ci\u003eMerknad:\u003c/i\u003e\n\u003ci\u003eVerdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres.\u003c/i\u003e",
+          "type": "integer"
+        }
+      }
+    },
+    "PunktType": {
+      "description": "Kodeliste for NRL punkttyper.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/punkttype",
+      "type": "string",
+      "format": "uri"
+    },
+    "Status": {
+      "description": "Objektets tilstand.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/status",
+      "type": "string",
+      "format": "uri"
+    },
+    "VerifisertRapporteringsnøyaktighet": {
+      "description": "Verifikasjon av at objektet som er meldt inn til NRL oppfyller kravene til rapporteringsnøyaktighet angitt i luftfartshinderforskriften. Kravene til rapporteringsnøyaktighet kan endre seg fra en versjon av forskriften til neste. Hvilken versjon av luftfartshinderforskriften, med tilhørende §§, som rapporteringen er iht. må angis.\nMerknad: Med rapporteringsnøyaktighet menes her innenfor hvilke nøyaktighetskrav i grunnriss og høyde (x, y, z), samt maksimal vertikal avstand (h) som gjelder ved rapportering til NRL.",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/luftfartshinder/nrl-rapportering/1.0/verifisertrapporteringsn%C3%B8yaktighet",
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

@@ -2,23 +2,21 @@
 <ShapeChangeConfiguration xmlns="http://www.interactive-instruments.de/ShapeChange/Configuration/1.1" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.interactive-instruments.de/ShapeChange/Configuration/1.1 https://shapechange.net/resources/schema/ShapeChangeConfiguration.xsd">
  <input id="INPUT">
   <parameter name="inputModelType" value="SCXML" />
-  <parameter name="inputFile" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/model.scxml" />
-  <parameter name="appSchemaNameRegex" value="^filleveranse$" />
+  <parameter name="inputFile" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/model.scxml" />
+  <parameter name="appSchemaNameRegex" value="^fra-datamodell-uml$" />
   <parameter name="publicOnly" value="true" />
   <parameter name="checkingConstraints" value="disabled" />
-  <parameter name="sortedSchemaOutput" value="true" />
   <parameter name="addTaggedValues" value="*" />
   <parameter name="representTaggedValues" value="SOSI_navn,SOSI_verdi,NVDB_ID" />
   <xi:include href="https://shapechange.net/resources/config/StandardAliases.xml" />
  </input>
  <log>
   <parameter name="reportLevel" value="INFO" />
-  <parameter name="logFile" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/log.xml" />
+  <parameter name="logFile" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/log.xml" />
  </log>
  <targets>
   <TargetXmlSchema class="de.interactive_instruments.shapechange.core.target.xmlschema.XmlSchema" mode="enabled" inputs="INPUT">
-   <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/xsd" />
-   <targetParameter name="sortedOutput" value="true" />
+   <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/xsd" />
    <targetParameter name="defaultEncodingRule" value="sosi" />
    <targetParameter name="documentationTemplate" value="[[documentation]]" />
    <targetParameter name="documentationNoValue" value="" />
@@ -47,10 +45,9 @@
      </annotations>
     </JsonSchemaAnnotations>
    </advancedProcessConfigurations>
-   <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse/schema/jsonschema" />
-   <targetParameter name="sortedOutput" value="true" />
+   <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml/schema/jsonschema" />
    <targetParameter name="jsonSchemaVersion" value="draft-07" />
-   <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/filleveranse" />
+   <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/nasjonalt-register-over-luftfartshindre/fra-datamodell-uml" />
    <targetParameter name="entityTypeName" value="@type" />
    <targetParameter name="defaultEncodingRule" value="sosiJson" />
    <rules>
