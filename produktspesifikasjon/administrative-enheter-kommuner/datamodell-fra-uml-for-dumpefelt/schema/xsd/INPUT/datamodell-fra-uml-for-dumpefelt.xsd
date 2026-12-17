@@ -157,7 +157,15 @@ course follwing the transition between different real world phenomena</documenta
     <attributeGroup ref="gml:AssociationAttributeGroup"/>
     <attributeGroup ref="gml:OwnershipAttributeGroup"/>
   </complexType>
-  <element name="Identifikasjon" substitutionGroup="gml:AbstractObject" type="datamodellfraumlfordumpefelt:IdentifikasjonType"/>
+  <element name="Identifikasjon" substitutionGroup="gml:AbstractObject" type="datamodellfraumlfordumpefelt:IdentifikasjonType">
+    <annotation>
+      <documentation>Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.
+
+NOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.
+
+NOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid.</documentation>
+    </annotation>
+  </element>
   <complexType name="IdentifikasjonType">
     <sequence>
       <element name="lokalId" type="string">
@@ -189,7 +197,11 @@ Eksempel: NO for Norge.</documentation>
       <element ref="datamodellfraumlfordumpefelt:Identifikasjon"/>
     </sequence>
   </complexType>
-  <element name="Posisjonskvalitet" substitutionGroup="gml:AbstractObject" type="datamodellfraumlfordumpefelt:PosisjonskvalitetType"/>
+  <element name="Posisjonskvalitet" substitutionGroup="gml:AbstractObject" type="datamodellfraumlfordumpefelt:PosisjonskvalitetType">
+    <annotation>
+      <documentation>beskrivelse av kvaliteten på stedfestingen</documentation>
+    </annotation>
+  </element>
   <complexType name="PosisjonskvalitetType">
     <sequence>
       <element name="målemetode" type="gml:CodeType">

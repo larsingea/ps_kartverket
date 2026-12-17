@@ -1,6 +1,6 @@
 ---
 title: "Administrative enheter kommuner"
-updated: "2026-08-18"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -34,19 +34,18 @@ Norge fastland
 **Tidsmessig utstrekning**:
 
 - **Tidsperiode**:
-  - **Fra**: 2006-07-01
-  - **Til**: 2026-07-30
+  - **Fra**: 01.01.2026
 
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2006-07-01<br>
-> **Endret dato:** 2026-07-30<br>
+> **Opprettet dato:** 18.08.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [post@kartverket.no](mailto:post@kartverket.no)
 
-## Om produktet Administrative enheter kommuner
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -174,11 +173,8 @@ Forvaltningsmessig saksbehandling. Analyse og presentasjon i et GIS-system. Pres
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/AdministrativeEnheterKommuner_AtomFeedPostGIS.xml) | W3C:AtomFeed | PostGIS | fylkesvis, kommunevis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/AdministrativeEnheterKommuner_AtomFeedSOSI.xml) | W3C:AtomFeed | SOSI | fylkesvis, kommunevis, landsfiler |
 | Administrative enheter WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.adm_enheter2?service=wms&request=GetCapabilities) | WMS-tjeneste | png |  |
-| GeoPackage: datamodell-fra-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/datamodell-fra-uml.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: datamodell-fra-uml-for-dumpefelt | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/datamodell-fra-uml-for-dumpefelt.gpkg) | Nedlasting | GPKG |  |
-| GML/XSD-skjema: datamodell-fra-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/schema/xsd/INPUT/datamodell-fra-uml.xsd) | Nedlasting | XSD |  |
 | GML/XSD-skjema: datamodell-fra-uml-for-dumpefelt | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/schema/xsd/INPUT/datamodell-fra-uml-for-dumpefelt.xsd) | Nedlasting | XSD |  |
-| JSON Schema: datamodell-fra-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/schema/jsonschema/INPUT/datamodellfrauml/datamodell-fra-uml.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: datamodell-fra-uml-for-dumpefelt | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/schema/jsonschema/INPUT/datamodellfraumlfordumpefelt/datamodell-fra-uml-for-dumpefelt.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
@@ -187,7 +183,7 @@ Forvaltningsmessig saksbehandling. Analyse og presentasjon i et GIS-system. Pres
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-10-23
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -210,4 +206,5 @@ Forvaltningsmessig saksbehandling. Analyse og presentasjon i et GIS-system. Pres
 
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledning.
 
+- **Hjelp:** [https://www.kartverket.no/data/](https://www.kartverket.no/data/)
 - **Produktark:** [https://register.geonorge.no/produktark/administrative-enheter-norge](https://register.geonorge.no/produktark/administrative-enheter-norge)

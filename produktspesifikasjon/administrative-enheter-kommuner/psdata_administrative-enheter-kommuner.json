@@ -98,8 +98,7 @@
       ],
       "temporalElement": {
         "timePeriod": {
-          "beginPosition": "2006-07-01",
-          "endPosition": "2026-07-30"
+          "beginPosition": "2026-01-01"
         }
       }
     },
@@ -351,25 +350,6 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GeoPackage: datamodell-fra-uml",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/datamodell-fra-uml.gpkg",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "GPKG"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
           "deliveryMediumName": "GeoPackage: datamodell-fra-uml-for-dumpefelt",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/datamodell-fra-uml-for-dumpefelt.gpkg",
@@ -389,25 +369,6 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GML/XSD-skjema: datamodell-fra-uml",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/schema/xsd/INPUT/datamodell-fra-uml.xsd",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "XSD"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
           "deliveryMediumName": "GML/XSD-skjema: datamodell-fra-uml-for-dumpefelt",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/schema/xsd/INPUT/datamodell-fra-uml-for-dumpefelt.xsd",
@@ -420,25 +381,6 @@
         "deliveryFormat": [
           {
             "formatName": "XSD"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
-          "deliveryMediumName": "JSON Schema: datamodell-fra-uml",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml/schema/jsonschema/INPUT/datamodellfrauml/datamodell-fra-uml.json",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "JSON Schema"
           }
         ]
       }
@@ -466,7 +408,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-10-23",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -484,13 +426,17 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://www.kartverket.no/data/"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/produktark/administrative-enheter-norge"
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 10,
-    "om_produktet": 224,
+    "om_spesifikasjonen": 8,
+    "om_produktet": 223,
     "formaal": 4,
     "bruksomraade": 29,
     "omfang": 35,
@@ -500,9 +446,10 @@
     "datafangst_og_produksjon": 0,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 114,
+    "leveranse": 94,
     "metadata": 15,
-    "tilleggsinformasjon": 24,
-    "datamodell": 68176
-  }
+    "tilleggsinformasjon": 26,
+    "datamodell": 579
+  },
+  "specificationContact": "Kartverket, [post@kartverket.no](mailto:post@kartverket.no)"
 }
