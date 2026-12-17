@@ -1,7 +1,7 @@
 metadataId: 28c896d0-8a0d-4209-bf31-4931033b1082
 output_directory: produktspesifikasjon
 product_slug: nasjonalt_register_over_luftfartshindre
-updated: '2026-08-17'
+updated: '2026-12-17'
 outputs: geopackage,xsd,jsonschema,odcs,postgis
 scopes:
 - name: Filleveranse
