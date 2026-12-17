@@ -4,7 +4,9 @@ product_slug: nasjonalt_register_over_luftfartshindre
 updated: '2026-12-17'
 outputs: geopackage,xsd,jsonschema,odcs,postgis
 scopes:
-- name: Filleveranse
-  url: inputs/nasjonalt-register-over-luftfartshindre/filleveranse.feature_types.json
-  generator: custom
-  description: ''
+- name: Fra datamodell UML
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/NRL-rapportering-1.0.1.xml
+  generator: xmi
+  description: Fra modellregieteret
+  package: EAPK_D1C12089_8963_4f39_BD75_7CBF7C9956EB
+  package_name: NRL-rapportering-1.0.1
