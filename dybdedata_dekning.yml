@@ -2,11 +2,8 @@ metadataId: 7fd4a1f7-be17-4dcb-8a16-df891dd0be9c
 output_directory: produktspesifikasjon
 product_slug: dybdedata_dekning
 updated: '2026-12-17'
+outputs: geopackage,postgis,xsd,jsonschema,odcs
 scopes:
-- name: datamodell fra API
-  url: inputs/dybdedata-dekning/datamodell-fra-api.feature_types.json
-  generator: custom
-  description: OGC API-Features fra Kartverket
 - name: UML
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/DybdedataDekning-20240501.xml
   generator: xmi
