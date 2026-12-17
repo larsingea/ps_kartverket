@@ -1,6 +1,6 @@
 ---
 title: "Dybdedata - dekning"
-updated: "2026-10-20"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -21,22 +21,16 @@ Datasettet har to verdier som beskriver oppløsning: resolution og target_resolu
 **Geografisk område**:
 Nordsjøen, Barentshavet, Havområde, Hav, Sjømåling, MAREANO, Norge, Svalbard, Dybdedata, Batymetri, Marine grunnkart
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2021-11-26
-  - **Til**: 2026-07-02
-
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2021-11-26<br>
-> **Endret dato:** 2026-07-02<br>
+> **Opprettet dato:** 20.10.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** eng<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
-## Om produktet Dybdedata - dekning
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -80,12 +74,6 @@ Datasettet kan også benyttes til kart, presentasjoner, ulike analyser eller som
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### datamodell fra API
-
-**Nivå**: dataset
-
-**Nivåbeskrivelse**: OGC API-Features fra Kartverket
-
 ### UML
 
 **Nivå**: dataset
@@ -95,16 +83,6 @@ Datasettet kan også benyttes til kart, presentasjoner, ulike analyser eller som
 ## Datainnhold og struktur
 
 
-
-### Datamodell - datamodell fra API
-
-
-
-<a href="datamodell-fra-api/datamodell-fra-api_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-fra-api/datamodell-fra-api_feature_catalogue.png" alt="Datamodell datamodell fra API" style="max-width: 100%; height: auto;" /></a>
-
-
-
-➡️ [Se full datamodell for omfang "datamodell fra API" (diagram per pakke og objektkatalog)](datamodell-fra-api/objektkatalog.html)
 
 ### Datamodell - UML
 
@@ -153,7 +131,7 @@ Datasettet tar utgangspunkt i Kartverkets oversikt over dekning sjømålte områ
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-07-02
+**Metadatadato**: 02.07.2026
 
 **språk**: nor
 

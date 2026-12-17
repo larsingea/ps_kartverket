@@ -92,13 +92,7 @@
         "Dybdedata",
         "Batymetri",
         "Marine grunnkart"
-      ],
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2021-11-26",
-          "endPosition": "2026-07-02"
-        }
-      }
+      ]
     },
     "date": {
       "creation": "2021-11-26",
@@ -113,13 +107,6 @@
         "scopeIdentification": "Hele datasettet",
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
-      }
-    },
-    {
-      "specificationScope": {
-        "scopeIdentification": "datamodell fra API",
-        "level": "dataset",
-        "levelDescription": "OGC API-Features fra Kartverket"
       }
     },
     {
@@ -263,11 +250,11 @@
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 10,
-    "om_produktet": 276,
+    "om_spesifikasjonen": 8,
+    "om_produktet": 274,
     "formaal": 13,
     "bruksomraade": 85,
-    "omfang": 36,
+    "omfang": 28,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 42,
@@ -276,8 +263,7 @@
     "presentasjon": 0,
     "leveranse": 35,
     "metadata": 15,
-    "tilleggsinformasjon": 4,
-    "datamodell": 92
+    "tilleggsinformasjon": 4
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
