@@ -1,7 +1,7 @@
 metadataId: 7fd4a1f7-be17-4dcb-8a16-df891dd0be9c
 output_directory: produktspesifikasjon
 product_slug: dybdedata_dekning
-updated: '2026-10-20'
+updated: '2026-12-17'
 scopes:
 - name: datamodell fra API
   url: inputs/dybdedata-dekning/datamodell-fra-api.feature_types.json
