@@ -27,6 +27,42 @@
   </Transformer>
  </transformers>
  <targets>
+  <Target class="de.interactive_instruments.shapechange.core.target.json.JsonSchemaTarget" mode="enabled" inputs="INPUT">
+   <advancedProcessConfigurations>
+    <JsonSchemaAnnotations>
+     <annotations>
+      <SimpleAnnotation annotation="description" descriptorOrTaggedValue="documentation" noValueBehavior="ignore" />
+      <SimpleAnnotation annotation="title" descriptorOrTaggedValue="alias" noValueBehavior="ignore" />
+      <SimpleAnnotation annotation="codelist" descriptorOrTaggedValue="TV:codeList" noValueBehavior="ignore" />
+     </annotations>
+    </JsonSchemaAnnotations>
+   </advancedProcessConfigurations>
+   <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml/schema/jsonschema" />
+   <targetParameter name="jsonSchemaVersion" value="draft-07" />
+   <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml" />
+   <targetParameter name="entityTypeName" value="@type" />
+   <targetParameter name="defaultEncodingRule" value="sosiJson" />
+   <rules>
+    <EncodingRule name="sosiJson">
+     <rule name="rule-json-cls-basictype" />
+     <rule name="rule-json-cls-codelist-uri-format" />
+     <rule name="rule-json-cls-name-as-entityType" />
+     <rule name="rule-json-cls-primaryGeometry" />
+     <rule name="rule-json-cls-identifierForTypeWithIdentity" />
+     <rule name="rule-json-cls-union-propertyCount" />
+     <rule name="rule-json-cls-valueTypeOptions" />
+     <rule name="rule-json-all-documentation" />
+     <rule name="rule-json-cls-documentation-enumDescription" />
+    </EncodingRule>
+   </rules>
+   <mapEntries>
+    <MapEntry type="Punkt" rule="*" targetType="https://geojson.org/schema/Point.json" param="geometry" />
+    <MapEntry type="Kurve" rule="*" targetType="https://geojson.org/schema/LineString.json" param="geometry" />
+    <MapEntry type="Flate" rule="*" targetType="https://geojson.org/schema/Polygon.json" param="geometry" />
+    <MapEntry type="Sverm" rule="*" targetType="https://geojson.org/schema/MultiPoint.json" param="geometry" />
+   </mapEntries>
+   <xi:include href="https://shapechange.net/resources/config/StandardMapEntries_JSON.xml" />
+  </Target>
   <Target class="de.interactive_instruments.shapechange.core.target.ldproxy2.Ldproxy2Target" mode="enabled" inputs="LDPROXY_FLAT">
    <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml/schema/ldproxy" />
    <targetParameter name="srid" value="25833" />

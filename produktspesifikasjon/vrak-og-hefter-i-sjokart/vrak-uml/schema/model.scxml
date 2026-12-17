@@ -46,6 +46,17 @@
      <sc:stereotypes>
       <sc:Stereotype>datatype</sc:Stereotype>
      </sc:stereotypes>
+     <sc:descriptors>
+      <sc:documentation>
+       <sc:descriptorValues>
+        <sc:DescriptorValue>Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.
+
+NOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.
+
+NOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid.</sc:DescriptorValue>
+       </sc:descriptorValues>
+      </sc:documentation>
+     </sc:descriptors>
      <sc:properties>
       <sc:Property>
        <sc:name>lokalId</sc:name>
@@ -105,6 +116,13 @@ Eksempel: NO for Norge.</sc:DescriptorValue>
      <sc:stereotypes>
       <sc:Stereotype>datatype</sc:Stereotype>
      </sc:stereotypes>
+     <sc:descriptors>
+      <sc:documentation>
+       <sc:descriptorValues>
+        <sc:DescriptorValue>beskrivelse av kvaliteten på stedfestingen</sc:DescriptorValue>
+       </sc:descriptorValues>
+      </sc:documentation>
+     </sc:descriptors>
      <sc:properties>
       <sc:Property>
        <sc:name>målemetode</sc:name>
