@@ -1,7 +1,7 @@
 [
   {
     "name": "Bopliktområde",
-    "description": "Bopliktområder",
+    "description": "Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven § 7, med tilhørende forskriftsreferanse og materielle vilkår.",
     "geometry": {
       "itemType": "feature",
       "type": "geometry-any",
@@ -18,86 +18,86 @@
         "name": "lokalId",
         "type": "string",
         "cardinality": "0..1",
-        "description": "lokalId",
+        "description": "Unik identifikator (UUID) for bopliktområdet.",
         "ogcRole": "id"
       },
       {
         "name": "kommunenavn",
         "type": "object",
         "cardinality": "0..1",
-        "description": "kommunenavn"
+        "description": "Offisielt navn på kommunen bopliktområdet tilhører, med språk og rekkefølge."
       },
       {
         "name": "kommunenummer",
         "type": "string",
         "cardinality": "0..1",
-        "description": "kommunenummer"
+        "description": "Firesifret kommunenummer for kommunen bopliktområdet tilhører."
       },
       {
         "name": "forskriftsreferanse",
         "type": "string",
         "cardinality": "0..1",
-        "description": "forskriftsreferanse"
+        "description": "URL til forskrift (Lovdata)."
       },
       {
         "name": "ikrafttredelse",
         "type": "date-time (string)",
         "cardinality": "0..1",
-        "description": "ikrafttredelse"
+        "description": "Tidspunkt for forskriftens ikrafttredelse."
       },
       {
         "name": "opphevelse",
         "type": "date-time (string)",
         "cardinality": "0..1",
-        "description": "opphevelse"
+        "description": "Tidspunkt for forskriftens opphevelse, dersom fastsatt."
       },
       {
         "name": "oppdateringsdato",
         "type": "date-time (string)",
         "cardinality": "0..1",
-        "description": "oppdateringsdato"
+        "description": "Tidspunkt for siste endring på objektet."
       },
       {
         "name": "malemetode",
         "type": "string",
         "cardinality": "0..1",
-        "description": "malemetode"
+        "description": "Metode som ligger til grunn for registrering av bopliktområdene."
       },
       {
         "name": "gjelderKunDelAvKommunen",
         "type": "boolean",
         "cardinality": "0..1",
-        "description": "gjelderKunDelAvKommunen"
+        "description": "Angir om bopliktområdet kun gjelder deler av kommunen (true) eller hele kommunen (false)."
       },
       {
         "name": "gjelderForBruktSomHelarsbolig",
         "type": "boolean",
         "cardinality": "0..1",
-        "description": "gjelderForBruktSomHelarsbolig"
+        "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig."
       },
       {
         "name": "gjelderForBoligIkkeTattIBruk",
         "type": "boolean",
         "cardinality": "0..1",
-        "description": "gjelderForBoligIkkeTattIBruk"
+        "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bolig under oppføring eller bolig som ikke er tatt i bruk som helårsbolig."
       },
       {
         "name": "gjelderForUbebygdBoligtomt",
         "type": "boolean",
         "cardinality": "0..1",
-        "description": "gjelderForUbebygdBoligtomt"
+        "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for ubebygd tomt regulert til boligformål."
       },
       {
         "name": "harUnntakFraSlektskapsunntak",
         "type": "boolean",
         "cardinality": "0..1",
-        "description": "harUnntakFraSlektskapsunntak"
+        "description": "Angir om kommunen har innført unntak fra slektskapsunntaket."
       },
       {
         "name": "andreLokaleAvgrensninger",
         "type": "string",
         "cardinality": "0..1",
-        "description": "andreLokaleAvgrensninger"
+        "description": "Andre lokale begrensninger eller vilkår som ikke dekkes av de andre feltene."
       }
     ]
   }
