@@ -31,12 +31,12 @@ skinparam stereotypeCFontColor #2D201A
 package "Objekttyper" {
 
   class Sted <<featureType>> {
-    + stedsnummer [1] : Integer
     + posisjon [1] : GM_Point
+    + oppdateringsdato [1] : Date
+    + stedsnummer [1] : Integer
+    + stedsnavn [1..*] : Stedsnavn
     + navneobjekttype [1] : Navneobjekttype
     + kommunenummer [1..*] : Kommunenummer
-    + oppdateringsdato [1] : Date
-    + stedsnavn [1..*] : Stedsnavn
   }
 
   class Stedsnavn <<dataType>> {

@@ -4,7 +4,7 @@
   "format": "text/html",
   "date": {
     "creation": "2004-01-01",
-    "revision": "2026-11-28"
+    "revision": "2026-12-11"
   },
   "language": "nor",
   "contact": {
@@ -115,18 +115,12 @@
         "Norge",
         "fastland",
         "Norske havområder"
-      ],
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2004-01-01",
-          "endPosition": "2026-11-28"
-        }
-      }
+      ]
     },
     "date": {
       "creation": "2004-01-01",
       "publication": "2004-01-01",
-      "revision": "2026-11-28"
+      "revision": "2026-12-11"
     },
     "language": "nor"
   },
@@ -327,12 +321,69 @@
         ],
         "deliveryScope": "Tjeneste"
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: stedsnavn",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn/stedsnavn.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: stedsnavn-for-vanlig-bruk",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn-for-vanlig-bruk/stedsnavn-for-vanlig-bruk.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: stedsnavn-for-vanlig-bruk",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn-for-vanlig-bruk/schema/jsonschema/INPUT/stedsnavnforvanligbruk/stedsnavn-for-vanlig-bruk.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-01",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -350,13 +401,17 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://www.kartverket.no/api-og-data/stedsnavndata"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/register/versjoner/produktark/kartverket/navn-fra-sentralt-stedsnavnregister"
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
-    "om_produktet": 153,
+    "om_spesifikasjonen": 7,
+    "om_produktet": 151,
     "formaal": 38,
     "bruksomraade": 27,
     "omfang": 56,
@@ -366,10 +421,10 @@
     "datafangst_og_produksjon": 0,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 52,
+    "leveranse": 72,
     "metadata": 14,
-    "tilleggsinformasjon": 24,
-    "datamodell": 1915
+    "tilleggsinformasjon": 26,
+    "datamodell": 2062
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
