@@ -1,0 +1,573 @@
+# Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:odcs:stedsnavn-stedsnavn-for-vanlig-bruk:1.0.0
+version: 1.0.0
+status: active
+name: Stedsnavn - Stedsnavn for vanlig bruk
+tags:
+- Basisdata
+- Stedsnavn
+- ssr
+- sentralt stedsnavnsregister
+- navn
+- Kulturminne
+- kulturminner
+- beredskapsbase
+- Inspire
+- Det offentlige kartgrunnlaget
+- geodataloven
+- Norge digitalt
+- modellbaserteVegprosjekter
+- fellesDatakatalog
+- Basis geodata
+- stadnamn
+- namn
+- named place
+- placename
+- Sted
+- Skrivemåte
+- navnesakstatus
+- navnestatus
+- språk
+- stedsnavnnummer
+- navneobjekthovedgruppe
+- navneobjektgruppe
+- navneobjekttype
+- stedstatus
+- stedsnummer
+- skrivemåtenummer
+- skrivemåtestatus
+- prioritertSkrivemåte
+- Norge
+- Åpne data
+- Ugradert
+price:
+  priceAmount: 0
+  priceUnit: dataset
+description:
+  usage: Ingen begrensninger på bruk er oppgitt.
+  limitations: Åpne data. Lisens. Ugradert
+  purpose: 'Dataene skal være grunnlag for forvaltning av stedsnavn etter «Lov om
+    stadnanm» og samtidig
+
+    være et primærdatasett for stedsnavn i bruk i Kartverkets produkter.
+
+    Datasettet er også en forenkling av stedsnavnsdataene for å være med håndterbare
+    som offlinedata.'
+authoritativeDefinitions:
+- url: https://data.geonorge.no/sosi/stedsnavn/stedsnavn_forenklet
+  type: businessDefinition
+  description: Produktets identifikator
+- url: https://kartkatalog.geonorge.no/metadata/30caed2f-454e-44be-b5cc-26bb5c0110ca
+  type: businessDefinition
+  description: Metadata i Kartkatalogen
+- url: https://www.kartverket.no/api-og-data/stedsnavndata
+  type: businessDefinition
+  description: Hjelp
+- url: https://register.geonorge.no/register/versjoner/produktark/kartverket/navn-fra-sentralt-stedsnavnregister
+  type: businessDefinition
+  description: Produktark
+- url: https://register.geonorge.no/register/versjoner/tegneregler/kartverket/stedsnavn
+  type: implementation
+  description: Tegneregler
+team:
+  members:
+  - username: kundesenter@kartverket.no
+    name: Ben Worsley
+    description: Kartverket
+    role: owner, pointOfContact, publisher
+support:
+- channel: Kartverket
+  tool: email
+  url: mailto:kundesenter@kartverket.no
+  scope: issues
+  description: Kontaktpunkt hos Kartverket
+slaProperties:
+- property: frequency
+  value: Kontinuerlig
+  driver: operational
+  description: Kontinuerlig oppdatert
+customProperties:
+- property: license
+  value: Creative Commons BY 4.0 (CC BY 4.0)
+- property: licenseUrl
+  value: https://creativecommons.org/licenses/by/4.0/
+- property: accessConstraints
+  value: Åpne data
+- property: useConstraints
+  value: Lisens
+- property: useLimitations
+  value: Ingen begrensninger på bruk er oppgitt.
+- property: classification
+  value: Ugradert
+- property: equivalentScale
+  value: '50000'
+- property: spatialRepresentationType
+  value: Vektor
+- property: language
+  value: nor
+- property: maintenanceAndUpdateStatement
+  value: Kontinuerlig oppdatert
+servers:
+- server: geonorge-nedlastning
+  type: api
+  location: https://nedlasting.geonorge.no/api/capabilities/30caed2f-454e-44be-b5cc-26bb5c0110ca
+  description: Geonorge nedlastning - FGDB, GML, PostGIS, SOSI
+- server: atom-feed
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Stedsnavn_AtomFeedFGDB.xml
+  description: Atom Feed - FGDB
+- server: atom-feed-gml
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Stedsnavn_AtomFeedGML.xml
+  description: Atom Feed - GML
+- server: atom-feed-sosi
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Stedsnavn_AtomFeedSOSI.xml
+  description: Atom Feed - SOSI
+- server: stedsnavn-wms
+  type: api
+  location: https://wms.geonorge.no/skwms1/wms.stedsnavnenkel?version=1.3.0&service=wms&request=getcapabilities
+  description: Stedsnavn WMS - png
+schema:
+- name: Sted
+  physicalName: sted
+  logicalType: object
+  physicalType: table
+  description: Sted inneholder opplysninger som beskriver lokaliteten/objektet, blant
+    annet navneobjekttype, beliggenhet og referanser.
+  customProperties:
+  - property: sosiObjektType
+    value: Sted
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  properties:
+  - name: datauttaksdato
+    logicalType: timestamp
+    description: 'dato for uttak fra en database
+
+
+      Merknad:
+
+      Skiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase
+      eller en kopidatabase.'
+    required: true
+  - name: identifikasjon
+    logicalType: object
+    properties:
+    - name: lokalId
+      logicalType: string
+      description: 'lokal identifikator av et objekt
+
+
+        Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren
+        er unik innenfor navnerommet.'
+      required: true
+    - name: navnerom
+      logicalType: string
+      description: 'navnerom som unikt identifiserer datakilden til et objekt, anbefales
+        å være en http-URI
+
+
+        Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0
+
+
+        Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar
+        for de unike identifikatorene og må være registrert i data.geonorge.no eller
+        data.norge.no'
+      required: true
+    - name: versjonId
+      logicalType: string
+      description: identifikasjon av en spesiell versjon av et geografisk objekt (instans)
+      required: true
+    description: unik identifikasjon av et objekt
+    required: true
+  - name: oppdateringsdato
+    logicalType: timestamp
+    description: 'dato for siste endring på objektetdataene
+
+
+      Merknad:
+
+      Oppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert
+      kan bufres en kortere eller lengre periode før disse legges inn i datasystemet
+      (databasen).'
+    required: true
+  - name: kommune
+    logicalType: array
+    items:
+      logicalType: object
+      properties:
+      - name: fylkesnavn
+        logicalType: string
+        description: Navnet på fylket, navnet vises på flere språk med riktig rekkefølge
+          på språkene dersom fylket er flerspråklig.
+        required: true
+      - name: fylkesnummer
+        logicalType: string
+        authoritativeDefinitions:
+        - url: https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer
+          type: businessDefinition
+        customProperties:
+        - property: sosiCodeList
+          value: Fylkesnummer
+        - property: asDictionary
+          value: 'true'
+        description: Fylkesnummer er definerte identifikasjonskoder for norske fylker
+          og to territorier (Svalbard og Jan Mayen).
+        required: true
+      - name: kommunenavn
+        logicalType: string
+        description: Navnet på kommunen, navnet vises på flere språk i riktig rekkefølge
+          dersom kommunen er flerspråklig.
+        required: true
+      - name: kommunenummer
+        logicalType: string
+        authoritativeDefinitions:
+        - url: https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer
+          type: businessDefinition
+        customProperties:
+        - property: sosiCodeList
+          value: Kommunenummer
+        - property: asDictionary
+          value: 'true'
+        description: 'Kommunenummer er et firesifret nummer for å identifisere kommuner
+          (eks.: 0101) som er unikt for hver kommune i Norge.'
+        required: true
+    description: Stedets kommunetilknytning avhenger av stedets geografiske beligenhet
+      og viser hvilke kommuner stedet ligger i.
+  - name: land
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/landkode
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: LandKode
+    - property: asDictionary
+      value: 'true'
+    description: Landet som stedet er i.
+    required: true
+  - name: matrikkelenhetreferanse
+    logicalType: object
+    properties:
+    - name: bruksnummer
+      logicalType: integer
+      description: Bruksnummer fra matrikkelen.
+      required: true
+    - name: festenummer
+      logicalType: integer
+      description: Festenummer fra matrikkelen.
+    - name: gaardsnummer
+      logicalType: integer
+      description: Gårdsnummer fra matrikkelen.
+      required: true
+    - name: kommunenummer
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Kommunenummer
+      - property: asDictionary
+        value: 'true'
+      description: Kommunenummer fra matrikkelen.
+      required: true
+    - name: matrikkelId
+      logicalType: integer
+      description: Unik matrikkelenhetId for matrikkelenhetreferanser.
+      required: true
+    - name: oppdateringsdato
+      logicalType: timestamp
+      description: Dato for siste oppdatering av matrikkelreferanse.
+      required: true
+    - name: registreringsdato
+      logicalType: timestamp
+      description: Dato for registrering av matrikkelreferanse.
+      required: true
+    - name: seksjonsnummer
+      logicalType: integer
+      description: Seksjonsnummer fra matrikkelen.
+    description: Referanse til matrikkelenhet i matrikkelen (eiendomsregisteret).
+  - name: multikurve
+    logicalType: object
+    physicalType: geometry(MultiLineString)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: MultiLineString
+  - name: multipunkt
+    logicalType: object
+    physicalType: geometry(MultiPoint)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: MultiPoint
+  - name: navneobjektgruppe
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/navneobjektgruppe
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Navneobjektgruppe
+    - property: asDictionary
+      value: 'true'
+    description: Mellomnivå i navneobjekttype-hierarkiet.
+    required: true
+  - name: navneobjekthovedgruppe
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/navneobjekthovedgruppe
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Navneobjekthovedgruppe
+    - property: asDictionary
+      value: 'true'
+    description: Generelle navneobjekttypegrupper, øverste nivå i navneobjekttypehierarkiet.
+    required: true
+  - name: navneobjekttype
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/navneobjekttype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Navneobjekttype
+    - property: asDictionary
+      value: 'true'
+    description: Stedets navneobjekttype. Det mest spesifikke nivået i navneobjekttypehierarkiet.
+    required: true
+  - name: område
+    logicalType: object
+    physicalType: geometry(Surface)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Surface
+  - name: posisjon
+    logicalType: object
+    physicalType: geometry(Point)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Point
+  - name: senterlinje
+    logicalType: object
+    physicalType: geometry(LineString)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: LineString
+  - name: sortering
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/sortering1kode
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Sortering1Kode
+    - property: asDictionary
+      value: 'true'
+    description: Sorteringskoden brukes til utvalg og presentasjon i SSR-klienten
+      (internt saksbehandlingssystem). Skalaen går fra A til N, der steder med viktighetA
+      er kun relevante innenfor et lite område og viktighetN er brukt på nasjonsnavn.
+    required: true
+  - name: språkprioritering
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/språkprioriteringkode
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: SpråkprioriteringKode
+    - property: asDictionary
+      value: 'true'
+    description: Rekkefølge for presentasjon av et steds stedsnavn når stedet har
+      navn på flere språk.
+  - name: stedsnavn
+    logicalType: array
+    items:
+      logicalType: object
+      properties:
+      - name: annenSkrivemåte
+        logicalType: array
+        items:
+          logicalType: object
+          properties:
+          - name: komplettskrivemåte
+            logicalType: string
+            description: 'Fullstendig skrivemåte.
+
+              Skrivemåter av samiske og kvenske navn kan ha registrert flere kasusformer
+              i SSR, og i de tilfellene vil det være kasusene Genitiv eller Genitiv/Akkusativ
+              som presenteres i dette datasettet.'
+            required: true
+          - name: skrivemåtenummer
+            logicalType: integer
+            description: 'Skrivemåtenummeret er unikt innenfor stedsnavnet skrivemåten
+              er registrert på.
+
+              SSR-oppslagsnummeret består av Stedsnummer, Stedsnavnnummer og Skrivemåtenummer
+              (eksempel: 1234/1/1).'
+            required: true
+          - name: skrivemåtestatus
+            logicalType: string
+            authoritativeDefinitions:
+            - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/skrivemåtestatuskode
+              type: businessDefinition
+            customProperties:
+            - property: sosiCodeList
+              value: SkrivemåtestatusKode
+            - property: asDictionary
+              value: 'true'
+            description: Gjeldende status for skrivemåten.
+            required: true
+          - name: statusdato
+            logicalType: date
+            description: Datoen den gjeldende skrivemåtestatusen gjelder fra.
+            required: true
+        description: Skrivemåte(r) som er registrert på det aktuelle navnet, men som
+          ikke er anbefalt å bruke i det offentlige.
+      - name: navnesaksstatusdato
+        logicalType: date
+        description: Datoen som gjeldende navnesaksstatus gjelder fra.
+        required: true
+      - name: navnesakstatus
+        logicalType: string
+        authoritativeDefinitions:
+        - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/navnesakstatuskode
+          type: businessDefinition
+        customProperties:
+        - property: sosiCodeList
+          value: NavnesakstatusKode
+        - property: asDictionary
+          value: 'true'
+        description: Gjeldende saksbehandlingsstatus for stedsnavnet og de tilhørende
+          skrivemåtene.
+        required: true
+      - name: navnestatus
+        logicalType: string
+        authoritativeDefinitions:
+        - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/navnestatuskode
+          type: businessDefinition
+        customProperties:
+        - property: sosiCodeList
+          value: Navnestatuskode
+        - property: asDictionary
+          value: 'true'
+        description: Gjeldende navnestatus for stedsnavnet.
+        required: true
+      - name: offentligBruk
+        logicalType: boolean
+        description: 'True = Stedsnavnet kan brukes i offentlig kommunikasjon.
+
+          False = Stedsnavnet skal ikke brukes i offentlig kommunikasjon.'
+        required: true
+      - name: skrivemåte
+        logicalType: array
+        items:
+          logicalType: object
+          properties:
+          - name: komplettskrivemåte
+            logicalType: string
+            description: 'Fullstendig skrivemåte.
+
+              Skrivemåter av samiske og kvenske navn kan ha registrert flere kasusformer
+              i SSR, og i de tilfellene vil det være kasusene Genitiv eller Genitiv/Akkusativ
+              som presenteres i dette datasettet.'
+            required: true
+          - name: skrivemåtenummer
+            logicalType: integer
+            description: 'Skrivemåtenummeret er unikt innenfor stedsnavnet skrivemåten
+              er registrert på.
+
+              SSR-oppslagsnummeret består av Stedsnummer, Stedsnavnnummer og Skrivemåtenummer
+              (eksempel: 1234/1/1).'
+            required: true
+          - name: skrivemåtestatus
+            logicalType: string
+            authoritativeDefinitions:
+            - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/skrivemåtestatuskode
+              type: businessDefinition
+            customProperties:
+            - property: sosiCodeList
+              value: SkrivemåtestatusKode
+            - property: asDictionary
+              value: 'true'
+            description: Gjeldende status for skrivemåten.
+            required: true
+          - name: statusdato
+            logicalType: date
+            description: Datoen den gjeldende skrivemåtestatusen gjelder fra.
+            required: true
+        description: Skrivemåten(e) som er anbefalt til offentlig bruk. Som regel
+          er det bare én anbefalt skrivemåte, men det kan forekomme stedsnavn med
+          to eller flere vedtatte skrivemåter.
+        required: true
+      - name: språk
+        logicalType: string
+        authoritativeDefinitions:
+        - url: https://register.geonorge.no/sosi-kodelister/stedsnavn/SpråkKode
+          type: businessDefinition
+        customProperties:
+        - property: sosiCodeList
+          value: SpråkKode
+        - property: asDictionary
+          value: 'true'
+        description: Språk for det aktuelle stedsnavnet.
+        required: true
+      - name: stedsnavnnummer
+        logicalType: integer
+        description: 'Stedsnavnsnummeret er unikt innenfor stedet skrivemåten er registrert
+          på.
+
+          SSR-oppslagsnummeret består av Stedsnummer, Stedsnavnnummer og Skrivemåtenummer
+          (eksempel: 1234/1/1).'
+        required: true
+    description: Stedets navn. Et sted kan ha ett eller flere navn på ett eller flere
+      språk.
+    required: true
+  - name: stedsnummer
+    logicalType: integer
+    description: 'Stedsnummeret er unikt i SSR.
+
+      SSR-oppslagsnummeret består av Stedsnummer, Stedsnavnnummer og Skrivemåtenummer
+      (eks: 1234/1/1).'
+    required: true
+  - name: vegreferanse
+    logicalType: object
+    properties:
+    - name: adressekode
+      logicalType: integer
+      description: Unik kode for vegen i matrikkelen i gjeldende kommune.
+      required: true
+    - name: kommunenummer
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Kommunenummer
+      - property: asDictionary
+        value: 'true'
+      description: 4 sifret kommunenummer.
+      required: true
+    - name: matrikkelId
+      logicalType: integer
+      description: Unik vegId for vegreferanser og unik matrikkelenhetId for matrikkelenhetreferanser.
+      required: true
+    - name: oppdateringsdato
+      logicalType: timestamp
+      description: Dato for siste oppdatering av matrikkelreferanse.
+      required: true
+    - name: registreringsdato
+      logicalType: timestamp
+      description: Dato for registrering av matrikkelreferanse.
+      required: true
+    description: Referanse til Veg i matrikkelen. Det er kun steder med navneobjekttypen
+      Adressenavn som har denne typen referanse.

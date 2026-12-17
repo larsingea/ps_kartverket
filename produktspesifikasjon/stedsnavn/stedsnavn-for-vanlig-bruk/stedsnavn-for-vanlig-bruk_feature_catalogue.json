@@ -60,7 +60,8 @@
               "SOSI_navn": "KOMMUNENUMMER"
             }
           }
-        ]
+        ],
+        "typeDescription": "Selvstendig datatype spesifikt til bruk i SSR. Brukes for å representere stedets administrative tilhørighet.\nRefererer til kodelister som inneholder både gjeldende og utgåtte fylker og kommuner."
       },
       {
         "name": "land",
@@ -164,7 +165,8 @@
               "SOSI_navn": "SEKSJONSNUMMER"
             }
           }
-        ]
+        ],
+        "typeDescription": "Referanse til matrikkelenhet i matrikkelen. Kun aktuell for et utvalg navneobjekttyper innenfor kategorien «Bebyggelse»."
       },
       {
         "name": "multikurve",
@@ -334,7 +336,8 @@
                   "SOSI_navn": "STATUSDATO"
                 }
               }
-            ]
+            ],
+            "typeDescription": "Hvordan stedsnavnet skrives. Et navn kan ha flere registrerte skrivemåter."
           },
           {
             "name": "navnesaksstatusdato",
@@ -435,7 +438,8 @@
                   "SOSI_navn": "STATUSDATO"
                 }
               }
-            ]
+            ],
+            "typeDescription": "Hvordan stedsnavnet skrives. Et navn kan ha flere registrerte skrivemåter."
           },
           {
             "name": "språk",
@@ -461,7 +465,8 @@
               "SOSI_navn": "STEDSNAVNNUMMER"
             }
           }
-        ]
+        ],
+        "typeDescription": "Navn på stedet. Datatypen inneholder opplysninger om språk, skrivemåter og gjeldende statuser."
       },
       {
         "name": "stedsnummer",
@@ -532,7 +537,8 @@
               "SOSI_navn": "REGISTRERINGSDATO"
             }
           }
-        ]
+        ],
+        "typeDescription": "Referanse til Veg i matrikkelen. Denne typen referanse er kun aktuelle for steder som har navneobjekttypen Adressenavn."
       }
     ],
     "abstract": false,
@@ -593,7 +599,8 @@
               "SOSI_navn": "VERSJONID"
             }
           }
-        ]
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
       },
       {
         "name": "oppdateringsdato",

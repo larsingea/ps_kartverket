@@ -5,88 +5,22 @@
     "abstract": false,
     "attributes": [
       {
-        "name": "stedsnummer",
-        "type": "Integer",
-        "cardinality": "1",
-        "description": "Unik og varig identifikator for stedet i Sentralt stedsnavnregister (SSR). Nummeret endres ikke selv om navn eller posisjon endres."
-      },
-      {
         "name": "posisjon",
         "type": "GM_Point",
         "cardinality": "1",
         "description": "Representativt punkt som angir hvor stedet ligger, og hvor stedsnavnet plasseres. For utstrakte steder (f.eks. fjellområder, innsjøer eller elver) er punktet et representativt punkt, ikke en eksakt avgrensning."
       },
       {
-        "name": "navneobjekttype",
-        "type": "Navneobjekttype",
-        "cardinality": "1",
-        "description": "Angir hva slags sted navnet knytter seg til, for eksempel by, gård, fjell, innsjø eller elv. Bestemmer også hvordan navnet kan presenteres i kart.",
-        "valueDomain": {
-          "kind": "codelist",
-          "listedValues": [
-            {
-              "value": "by",
-              "label": "By",
-              "description": "Tettbebyggelse med bystatus."
-            },
-            {
-              "value": "tettsted",
-              "label": "Tettsted",
-              "description": "Hussamling med minst 200 bosatte der avstanden mellom husene normalt ikke overstiger 50 meter."
-            },
-            {
-              "value": "gard",
-              "label": "Gård",
-              "description": "Gårdsenhet med eget gårdsnavn, vanligvis knyttet til et gårdsnummer i matrikkelen."
-            },
-            {
-              "value": "fjell",
-              "label": "Fjell",
-              "description": "Markert høyde i terrenget, fjelltopp eller fjellparti."
-            },
-            {
-              "value": "innsjø",
-              "label": "Innsjø",
-              "description": "Stillestående ferskvann, for eksempel vann, tjern eller sjø."
-            },
-            {
-              "value": "elv",
-              "label": "Elv",
-              "description": "Rennende vann av en viss størrelse, inkludert bekker og åer."
-            },
-            {
-              "value": "øy",
-              "label": "Øy",
-              "description": "Landområde omgitt av vann, i sjø eller ferskvann."
-            },
-            {
-              "value": "vik",
-              "label": "Vik",
-              "description": "Innbuktning i kystlinjen eller strandlinjen, mindre enn en fjord."
-            }
-          ],
-          "asDictionary": "false"
-        }
-      },
-      {
-        "name": "kommunenummer",
-        "type": "Kommunenummer",
-        "cardinality": "1..*",
-        "description": "nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.",
-        "valueDomain": {
-          "kind": "codelist",
-          "definition": "Nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Inneholder fremtidige, gyldige og utgåtte kommunenummer. Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
-          "asDictionary": "true",
-          "codeList": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer",
-          "listedValues": []
-        },
-        "standardType": "kommunenummer"
-      },
-      {
         "name": "oppdateringsdato",
         "type": "DateTime",
         "cardinality": "1",
         "description": "Tidspunkt for siste endring av stedet eller noen av stedsnavnene i SSR."
+      },
+      {
+        "name": "stedsnummer",
+        "type": "Integer",
+        "cardinality": "1",
+        "description": "Unik og varig identifikator for stedet i Sentralt stedsnavnregister (SSR). Nummeret endres ikke selv om navn eller posisjon endres."
       },
       {
         "name": "stedsnavn",
@@ -139,7 +73,8 @@
                   "description": "Stedsnavn på kvensk."
                 }
               ],
-              "asDictionary": "false"
+              "asDictionary": "false",
+              "definition": ""
             }
           },
           {
@@ -171,7 +106,8 @@
                   "description": "Navn som tidligere har vært brukt om stedet, men som ikke lenger er i offisiell bruk."
                 }
               ],
-              "asDictionary": "false"
+              "asDictionary": "false",
+              "definition": ""
             }
           },
           {
@@ -208,10 +144,79 @@
                   "description": "Skrivemåten er vurdert og avslått, og skal ikke brukes offentlig."
                 }
               ],
-              "asDictionary": "false"
+              "asDictionary": "false",
+              "definition": ""
             }
           }
-        ]
+        ],
+        "typeDescription": ""
+      },
+      {
+        "name": "navneobjekttype",
+        "type": "Navneobjekttype",
+        "cardinality": "1",
+        "description": "Angir hva slags sted navnet knytter seg til, for eksempel by, gård, fjell, innsjø eller elv. Bestemmer også hvordan navnet kan presenteres i kart.",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "by",
+              "label": "By",
+              "description": "Tettbebyggelse med bystatus."
+            },
+            {
+              "value": "tettsted",
+              "label": "Tettsted",
+              "description": "Hussamling med minst 200 bosatte der avstanden mellom husene normalt ikke overstiger 50 meter."
+            },
+            {
+              "value": "gard",
+              "label": "Gård",
+              "description": "Gårdsenhet med eget gårdsnavn, vanligvis knyttet til et gårdsnummer i matrikkelen."
+            },
+            {
+              "value": "fjell",
+              "label": "Fjell",
+              "description": "Markert høyde i terrenget, fjelltopp eller fjellparti."
+            },
+            {
+              "value": "innsjø",
+              "label": "Innsjø",
+              "description": "Stillestående ferskvann, for eksempel vann, tjern eller sjø."
+            },
+            {
+              "value": "elv",
+              "label": "Elv",
+              "description": "Rennende vann av en viss størrelse, inkludert bekker og åer."
+            },
+            {
+              "value": "øy",
+              "label": "Øy",
+              "description": "Landområde omgitt av vann, i sjø eller ferskvann."
+            },
+            {
+              "value": "vik",
+              "label": "Vik",
+              "description": "Innbuktning i kystlinjen eller strandlinjen, mindre enn en fjord."
+            }
+          ],
+          "asDictionary": "false",
+          "definition": ""
+        }
+      },
+      {
+        "name": "kommunenummer",
+        "type": "Kommunenummer",
+        "cardinality": "1..*",
+        "description": "nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Inneholder fremtidige, gyldige og utgåtte kommunenummer. Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer",
+          "listedValues": []
+        },
+        "standardType": "Kommunenummer"
       }
     ]
   }

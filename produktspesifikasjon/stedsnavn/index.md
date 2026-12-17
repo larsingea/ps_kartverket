@@ -1,6 +1,6 @@
 ---
 title: "Stedsnavn"
-updated: "2026-12-01"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -23,12 +23,6 @@ logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_lite
 **Geografisk område**:
 Norge, fastland, Norske havområder
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2004-01-01
-  - **Til**: 2026-11-28
-
 ## Om spesifikasjonen
 Denne produktspesifikasjonen beskriver datasettet **Stedsnavn** fra Sentralt stedsnavnregister (SSR), som forvaltes av Kartverket. Spesifikasjonen følger strukturen i ISO 19131 *Data Product Specification* og SOSI-reglene for UML-modellering.
 
@@ -39,8 +33,8 @@ Spesifikasjonen er et supplement til den offisielle produktspesifikasjonen [Sted
 **Målgruppe:** systemutviklere, GIS-analytikere, kartprodusenter og saksbehandlere som skal ta i bruk stedsnavn i egne løsninger.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2004-01-01<br>
-> **Endret dato:** 2026-11-28<br>
+> **Opprettet dato:** 01.12.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
@@ -63,7 +57,7 @@ Følgende begreper og forkortelser brukes i denne spesifikasjonen:
 | **SOSI** | Samordnet Opplegg for Stedfestet Informasjon – norsk standard for geografisk informasjon. |
 | **GML** | Geography Markup Language – XML-basert format for utveksling av geografiske data. |
 
-## Om produktet Stedsnavn
+## Om produktet
 Stedsnavn er et av Norges basis geodatasett. Datasettet er et utdrag av **Sentralt stedsnavnregister (SSR)**, som er Norges offisielle register over stedsnavn i offentlig bruk. Registeret er hjemlet i stedsnavnloven, og Kartverket har ansvaret for drift og forvaltning.
 
 Datasettet inneholder navn på alt fra byer, tettsteder og gårder til fjell, innsjøer, elver, øyer og stedsnavn i sjø. Hvert sted har en representativ punktposisjon og ett eller flere navn. For hvert navn oppgis blant annet:
@@ -364,6 +358,9 @@ Datasettet kan lastes ned fra Geonorge i formatene **FGDB**, **GML**, **PostGIS*
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Stedsnavn_AtomFeedGML.xml) | W3C:AtomFeed | GML | fylkesvis, kommunevis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Stedsnavn_AtomFeedSOSI.xml) | W3C:AtomFeed | SOSI | fylkesvis, kommunevis, landsfiler |
 | Stedsnavn WMS | [Lenke](https://wms.geonorge.no/skwms1/wms.stedsnavnenkel?version=1.3.0&service=wms&request=getcapabilities) | WMS-tjeneste | png |  |
+| GeoPackage: stedsnavn | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn/stedsnavn.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: stedsnavn-for-vanlig-bruk | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn-for-vanlig-bruk/stedsnavn-for-vanlig-bruk.gpkg) | Nedlasting | GPKG |  |
+| JSON Schema: stedsnavn-for-vanlig-bruk | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/stedsnavn/stedsnavn-for-vanlig-bruk/schema/jsonschema/INPUT/stedsnavnforvanligbruk/stedsnavn-for-vanlig-bruk.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 Metadata for datasettet forvaltes i Geonorges kartkatalog etter ISO 19115 og den norske metadataprofilen. Metadataposten har UUID `30caed2f-454e-44be-b5cc-26bb5c0110ca`.
@@ -375,7 +372,7 @@ Tabellen under er generert automatisk fra Geonorge og viser gjeldende metadata p
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-12-01
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -416,4 +413,5 @@ Tabellen under er generert automatisk fra Geonorge og viser gjeldende metadata p
 | 2026-12-01 | 0.1 | Første utkast til forenklet produktspesifikasjon med enkel datamodell. |
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledning.
 
+- **Hjelp:** [https://www.kartverket.no/api-og-data/stedsnavndata](https://www.kartverket.no/api-og-data/stedsnavndata)
 - **Produktark:** [https://register.geonorge.no/register/versjoner/produktark/kartverket/navn-fra-sentralt-stedsnavnregister](https://register.geonorge.no/register/versjoner/produktark/kartverket/navn-fra-sentralt-stedsnavnregister)

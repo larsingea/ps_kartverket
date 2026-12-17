@@ -15,33 +15,21 @@ Egenskaper
   </thead>
   <tbody>
     <tr>
-      <td>stedsnummer</td>
-      <td>Unik og varig identifikator for stedet i Sentralt stedsnavnregister (SSR). Nummeret endres ikke selv om navn eller posisjon endres.</td>
-      <td>Integer</td>
-      <td>1</td>
-    </tr>
-    <tr>
       <td>posisjon</td>
       <td>Representativt punkt som angir hvor stedet ligger, og hvor stedsnavnet plasseres. For utstrakte steder (f.eks. fjellområder, innsjøer eller elver) er punktet et representativt punkt, ikke en eksakt avgrensning.</td>
       <td>GM_<wbr />Point</td>
       <td>1</td>
     </tr>
     <tr>
-      <td>navneobjekttype</td>
-      <td>Angir hva slags sted navnet knytter seg til, for eksempel by, gård, fjell, innsjø eller elv. Bestemmer også hvordan navnet kan presenteres i kart.</td>
-      <td><a href="#kodeliste-navneobjekttype">Navneobjekttype</a><br />(kodeliste)</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>kommunenummer</td>
-      <td>nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.</td>
-      <td><a href="#kodeliste-kommunenummer">Kommunenummer</a><br />(kodeliste)</td>
-      <td>1..*</td>
-    </tr>
-    <tr>
       <td>oppdateringsdato</td>
       <td>Tidspunkt for siste endring av stedet eller noen av stedsnavnene i SSR.</td>
       <td>Date<wbr />Time</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>stedsnummer</td>
+      <td>Unik og varig identifikator for stedet i Sentralt stedsnavnregister (SSR). Nummeret endres ikke selv om navn eller posisjon endres.</td>
+      <td>Integer</td>
       <td>1</td>
     </tr>
     <tr>
@@ -74,104 +62,22 @@ Egenskaper
       <td><a href="#kodeliste-skrivemåtestatus">Skrivemåtestatus</a><br />(kodeliste)</td>
       <td>1</td>
     </tr>
+    <tr>
+      <td>navneobjekttype</td>
+      <td>Angir hva slags sted navnet knytter seg til, for eksempel by, gård, fjell, innsjø eller elv. Bestemmer også hvordan navnet kan presenteres i kart.</td>
+      <td><a href="#kodeliste-navneobjekttype">Navneobjekttype</a><br />(kodeliste)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>kommunenummer</td>
+      <td>nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.</td>
+      <td><a href="#kodeliste-kommunenummer">Kommunenummer</a><br />(kodeliste)</td>
+      <td>1..*</td>
+    </tr>
   </tbody>
 </table>
 
 ### Kodelister
-
-#### <a id="kodeliste-navneobjekttype"></a>«CodeList» Navneobjekttype
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>false</td>
-    </tr>
-  </tbody>
-</table>
-
-Koder
-
-<table class="code-list-table">
-  <thead>
-    <tr>
-      <th>Kodenavn:</th>
-      <th>Definisjon:</th>
-      <th>Kodeverdi:</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>by</td>
-      <td>By</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>tettsted</td>
-      <td>Tettsted</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>gard</td>
-      <td>Gård</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>fjell</td>
-      <td>Fjell</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>innsjø</td>
-      <td>Innsjø</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>elv</td>
-      <td>Elv</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>øy</td>
-      <td>Øy</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>vik</td>
-      <td>Vik</td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-
-#### <a id="kodeliste-kommunenummer"></a>«CodeList» Kommunenummer
-
-**Definisjon:** Nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Inneholder fremtidige, gyldige og utgåtte kommunenummer. Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.
-
-Profilparametre i tagged values
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">asDictionary</th>
-      <td>true</td>
-    </tr>
-    <tr>
-      <th scope="row">codeList</th>
-      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer</a></td>
-    </tr>
-  </tbody>
-</table>
 
 #### <a id="kodeliste-språk"></a>«CodeList» Språk
 
@@ -337,6 +243,100 @@ Koder
       <td>avslått</td>
       <td>Avslått</td>
       <td></td>
+    </tr>
+  </tbody>
+</table>
+
+#### <a id="kodeliste-navneobjekttype"></a>«CodeList» Navneobjekttype
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>false</td>
+    </tr>
+  </tbody>
+</table>
+
+Koder
+
+<table class="code-list-table">
+  <thead>
+    <tr>
+      <th>Kodenavn:</th>
+      <th>Definisjon:</th>
+      <th>Kodeverdi:</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>by</td>
+      <td>By</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>tettsted</td>
+      <td>Tettsted</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>gard</td>
+      <td>Gård</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>fjell</td>
+      <td>Fjell</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>innsjø</td>
+      <td>Innsjø</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>elv</td>
+      <td>Elv</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>øy</td>
+      <td>Øy</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>vik</td>
+      <td>Vik</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+#### <a id="kodeliste-kommunenummer"></a>«CodeList» Kommunenummer
+
+**Definisjon:** Nummerering av kommuner i henhold til SSB sin offisielle liste Merknad: Inneholder fremtidige, gyldige og utgåtte kommunenummer. Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>true</td>
+    </tr>
+    <tr>
+      <th scope="row">codeList</th>
+      <td><a href="https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer">https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer</a></td>
     </tr>
   </tbody>
 </table>
