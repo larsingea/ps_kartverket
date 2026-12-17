@@ -6,7 +6,6 @@
   <parameter name="appSchemaNameRegex" value="^datamodell-fra-uml-for-dumpefelt$" />
   <parameter name="publicOnly" value="true" />
   <parameter name="checkingConstraints" value="disabled" />
-  <parameter name="sortedSchemaOutput" value="true" />
   <parameter name="addTaggedValues" value="*" />
   <parameter name="representTaggedValues" value="SOSI_navn,SOSI_verdi,NVDB_ID" />
   <xi:include href="https://shapechange.net/resources/config/StandardAliases.xml" />
@@ -18,7 +17,6 @@
  <targets>
   <TargetXmlSchema class="de.interactive_instruments.shapechange.core.target.xmlschema.XmlSchema" mode="enabled" inputs="INPUT">
    <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/schema/xsd" />
-   <targetParameter name="sortedOutput" value="true" />
    <targetParameter name="defaultEncodingRule" value="sosi" />
    <targetParameter name="documentationTemplate" value="[[documentation]]" />
    <targetParameter name="documentationNoValue" value="" />
@@ -48,7 +46,6 @@
     </JsonSchemaAnnotations>
    </advancedProcessConfigurations>
    <targetParameter name="outputDirectory" value="/home/runner/work/ps_kartverket/ps_kartverket/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt/schema/jsonschema" />
-   <targetParameter name="sortedOutput" value="true" />
    <targetParameter name="jsonSchemaVersion" value="draft-07" />
    <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/administrative-enheter-kommuner/datamodell-fra-uml-for-dumpefelt" />
    <targetParameter name="entityTypeName" value="@type" />

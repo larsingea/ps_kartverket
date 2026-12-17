@@ -97,6 +97,7 @@
       "format": "uri"
     },
     "Identifikasjon": {
+      "description": "Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.\n\nNOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nNOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid.",
       "type": "object",
       "properties": {
         "lokalId": {
@@ -120,6 +121,7 @@
       "format": "uri"
     },
     "Posisjonskvalitet": {
+      "description": "beskrivelse av kvaliteten på stedfestingen",
       "type": "object",
       "properties": {
         "målemetode": {
