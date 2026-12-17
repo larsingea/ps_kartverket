@@ -40,6 +40,8 @@
       "Norge digitalt",
       "Nautisk informasjon",
       "fellesDatakatalog",
+      "Det offentlige kartgrunnlaget",
+      "geodataloven",
       "Kyst og fiskeri",
       "Samferdsel",
       "Samfunnssikkerhet",
@@ -93,12 +95,6 @@
         "eastBoundLongitude": "31.0",
         "southBoundLatitude": "57.0",
         "northBoundLatitude": "71.0"
-      },
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2026-01-19",
-          "endPosition": "2026-05-06"
-        }
       }
     },
     "date": {
@@ -168,7 +164,7 @@
       {
         "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
         "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
-        "result": "93"
+        "result": "95"
       }
     ]
   },
@@ -315,7 +311,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-10-08",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -333,13 +329,17 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://kartverket.no/api-og-data"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/produktark/dumpefelt-i-sjø-forurenset-sjøbunn"
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
-    "om_produktet": 187,
+    "om_spesifikasjonen": 7,
+    "om_produktet": 189,
     "formaal": 15,
     "bruksomraade": 81,
     "omfang": 30,
@@ -351,7 +351,8 @@
     "presentasjon": 2,
     "leveranse": 64,
     "metadata": 13,
-    "tilleggsinformasjon": 24,
-    "datamodell": 526
-  }
+    "tilleggsinformasjon": 26,
+    "datamodell": 579
+  },
+  "specificationContact": "Kartverket, [reisir@kartverket.no](mailto:reisir@kartverket.no)"
 }

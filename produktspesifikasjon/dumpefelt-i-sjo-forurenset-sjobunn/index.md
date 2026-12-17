@@ -1,6 +1,6 @@
 ---
 title: "Dumpefelt i sjø (forurenset sjøbunn)"
-updated: "2026-10-08"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -16,7 +16,7 @@ Alle dumpefelt i norske sjøkart er merket med status 'disused', altså 'ikke i 
 All dumping i sjø er forbudt, jamfør Forskrift om begrensning av forurensning (forurensningsforskriften). 
 Datasettet forvaltes kontinuerlig og publiseres av Kartverket.*
 
-**Nøkkelord:** Dumpefelt i sjø, Forurenset sjøbunn, Dumpefelt med forurenset sjøbunn, Uren bunn, Kystsoneforvaltning, Planarbeid, Norge digitalt, Nautisk informasjon, fellesDatakatalog, Kyst og fiskeri, Samferdsel, Samfunnssikkerhet, Plan, Forurensning, Dumpefeltgrense, Dumpefelt, dumpefelttype, sjøstatus, informasjonNorsk, informasjonEngelsk
+**Nøkkelord:** Dumpefelt i sjø, Forurenset sjøbunn, Dumpefelt med forurenset sjøbunn, Uren bunn, Kystsoneforvaltning, Planarbeid, Norge digitalt, Nautisk informasjon, fellesDatakatalog, Det offentlige kartgrunnlaget, geodataloven, Kyst og fiskeri, Samferdsel, Samfunnssikkerhet, Plan, Forurensning, Dumpefeltgrense, Dumpefelt, dumpefelttype, sjøstatus, informasjonNorsk, informasjonEngelsk
 
 **Emnekategorier:** 
 
@@ -27,22 +27,16 @@ Datasettet forvaltes kontinuerlig og publiseres av Kartverket.*
 - **Sør**: 57.0
 - **Nord**: 71.0
 
-**Tidsmessig utstrekning**:
-
-- **Tidsperiode**:
-  - **Fra**: 2026-01-19
-  - **Til**: 2026-05-06
-
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2026-01-19<br>
-> **Endret dato:** 2026-05-06<br>
+> **Opprettet dato:** 08.10.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [reisir@kartverket.no](mailto:reisir@kartverket.no)
 
-## Om produktet Dumpefelt i sjø (forurenset sjøbunn)
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -133,7 +127,7 @@ Tjenesten inneholder informasjon om dumpefelt i sjø som ikke foreligger andre s
 **Kvalitetsmål**: Prosentvis oppfyllelse av FAIR-prinsipper
 
 - **Målebeskrivelse**: Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)
-- **Resultat**: 93
+- **Resultat**: 95
 
 ## Datafangst og produksjon
 
@@ -171,7 +165,7 @@ Oversikten over dumpefelt i sjø er ikke utfyllende siden informasjonen om hvor 
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-10-08
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -194,4 +188,5 @@ Oversikten over dumpefelt i sjø er ikke utfyllende siden informasjonen om hvor 
 
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledninger.
 
+- **Hjelp:** [https://kartverket.no/api-og-data](https://kartverket.no/api-og-data)
 - **Produktark:** [https://register.geonorge.no/produktark/dumpefelt-i-sjø-forurenset-sjøbunn](https://register.geonorge.no/produktark/dumpefelt-i-sjø-forurenset-sjøbunn)
