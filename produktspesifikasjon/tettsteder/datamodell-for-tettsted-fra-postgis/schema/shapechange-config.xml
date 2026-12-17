@@ -6,7 +6,6 @@
   <parameter name="appSchemaNameRegex" value="^datamodell-for-tettsted-fra-postgis$" />
   <parameter name="publicOnly" value="true" />
   <parameter name="checkingConstraints" value="disabled" />
-  <parameter name="sortedSchemaOutput" value="true" />
   <parameter name="addTaggedValues" value="*" />
   <parameter name="representTaggedValues" value="SOSI_navn,SOSI_verdi,NVDB_ID" />
   <xi:include href="https://shapechange.net/resources/config/StandardAliases.xml" />
@@ -34,11 +33,12 @@
    <targetParameter name="primaryKeyColumn" value="objid" />
    <targetParameter name="nativeTimeZone" value="Europe/Oslo" />
    <targetParameter name="defaultEncodingRule" value="ldproxy2" />
-   <targetParameter name="documentationTemplate" value="[[documentation]]" />
-   <targetParameter name="documentationNoValue" value="" />
+   <targetParameter name="descriptionTemplate" value="[[documentation]]" />
+   <targetParameter name="descriptorNoValue" value="" />
    <rules>
     <EncodingRule name="ldproxy2" extends="*">
      <rule name="rule-ldp2-all-associativeTablesWithSeparatePkField" />
+     <rule name="rule-ldp2-all-documentation" />
     </EncodingRule>
    </rules>
    <xi:include href="https://shapechange.net/resources/config/StandardMapEntries_Ldproxy2.xml" />

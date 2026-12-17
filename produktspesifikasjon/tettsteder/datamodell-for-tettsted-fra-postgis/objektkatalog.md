@@ -15,47 +15,26 @@ Dette er en kodeliste og ikke en objekttyype
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
+      <td>description</td>
       <td>Burde også hatt en tittel/navn</td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>string</td>
+      <td>0..1</td>
     </tr>
   </tbody>
 </table>
@@ -67,43 +46,26 @@ Dette er en kodeliste og ikke en objekttyype
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
@@ -117,450 +79,140 @@ Geometri:<br />Elementtype: feature<br />Type: geometry<br />Lagrings-CRS:<br />
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>geometry</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
-      <td>Elementtype: feature</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>geometry</td>
+      <td>Elementtype: feature<br />OGC-rolle: primary-geometry</td>
+      <td>geometry</td>
+      <td></td>
     </tr>
     <tr>
-      <th scope="row">OGC-rolle:</th>
-      <td>primary-geometry</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>objid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
+      <td>objid</td>
       <td>Intern ID</td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>oppdateringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>publiseringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>oppdateringsdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>publiseringsdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>datauttaksdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>datauttaksdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradenummer</td>
+      <td></td>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>oppdragsgiver</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>oppdragsgiver</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>utforende</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>utforende</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>uavhengigkvalitetssikring</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>uavhengigkvalitetssikring</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>prosjekttype</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>prosjekttype</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>vurdertskredsannsynlighet</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>vurdertskredsannsynlighet</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportnavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportnavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapporturl</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapporturl</td>
+      <td></td>
       <td>string</td>
+      <td>0..1</td>
     </tr>
   </tbody>
 </table>
@@ -572,362 +224,116 @@ Geometri:<br />Elementtype: feature<br />Type: geometry<br />Lagrings-CRS:<br />
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>geometry</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
-      <td>Elementtype: feature</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>geometry</td>
+      <td>Elementtype: feature<br />OGC-rolle: primary-geometry</td>
+      <td>geometry</td>
+      <td></td>
     </tr>
     <tr>
-      <th scope="row">OGC-rolle:</th>
-      <td>primary-geometry</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>objid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
+      <td>objid</td>
+      <td></td>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>oppdateringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>publiseringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>oppdateringsdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>publiseringsdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>datauttaksdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>utforende</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>datauttaksdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>utforende</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapporturl</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapporturl</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>pavirkningsomradeid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>pavirkningsomradeid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>pavirkningsomradeid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>pavirkningsomradeid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
+      <td>0..1</td>
     </tr>
   </tbody>
 </table>
@@ -939,362 +345,116 @@ Geometri:<br />Elementtype: feature<br />Type: geometry<br />Lagrings-CRS:<br />
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>geometry</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
-      <td>Elementtype: feature</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>geometry</td>
+      <td>Elementtype: feature<br />OGC-rolle: primary-geometry</td>
+      <td>geometry</td>
+      <td></td>
     </tr>
     <tr>
-      <th scope="row">OGC-rolle:</th>
-      <td>primary-geometry</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>objid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
+      <td>objid</td>
+      <td></td>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>oppdateringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>publiseringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>oppdateringsdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>publiseringsdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>datauttaksdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skreddimensjonerendeid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>datauttaksdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skreddimensjonerendeid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skreddimensjonerendeid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skreddimensjonerendeid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skredtype</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skredtype</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>hensyntilskog</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>hensyntilskog</td>
+      <td></td>
       <td>string</td>
+      <td>0..1</td>
     </tr>
   </tbody>
 </table>
@@ -1306,446 +466,140 @@ Geometri:<br />Elementtype: feature<br />Type: geometry<br />Lagrings-CRS:<br />
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>geometry</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Definisjon:</th>
-      <td>Elementtype: feature</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
       <td>geometry</td>
+      <td>Elementtype: feature<br />OGC-rolle: primary-geometry</td>
+      <td>geometry</td>
+      <td></td>
     </tr>
     <tr>
-      <th scope="row">OGC-rolle:</th>
-      <td>primary-geometry</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>objid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
+      <td>objid</td>
+      <td></td>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>kommunenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>kommunenummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnavn</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnavn</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>fylkesnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>fylkesnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>oppdateringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>publiseringsdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>oppdateringsdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>publiseringsdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportdato</td>
+      <td></td>
       <td>date</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>rapportnummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>rapportnummer</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradeid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradeid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>datauttaksdato</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
-      <td>dateTime</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skredtype</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>datauttaksdato</td>
+      <td></td>
+      <td>date<wbr />Time</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skredtype</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skredsannsynlighet</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skredsannsynlighet</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skredfaresoneid_lokalid</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skredfaresoneid_<wbr />lokalid</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>skredfaresoneid_navnerom</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>skredfaresoneid_<wbr />navnerom</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>analyseomradenummer</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>analyseomradenummer</td>
+      <td></td>
       <td>integer</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>hensyntilskog</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>hensyntilskog</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>malemetode</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>malemetode</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>noyaktighet</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>noyaktighet</td>
+      <td></td>
       <td>integer</td>
+      <td>0..1</td>
     </tr>
   </tbody>
 </table>
@@ -1755,43 +609,26 @@ Egenskaper
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
@@ -1801,43 +638,26 @@ Egenskaper
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
@@ -1847,43 +667,26 @@ Egenskaper
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
@@ -1893,43 +696,26 @@ Egenskaper
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
@@ -1939,43 +725,26 @@ Egenskaper
 Egenskaper
 
 <table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>identifier</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
+      <td>identifier</td>
+      <td></td>
+      <td>string</td>
       <td>0..1</td>
     </tr>
     <tr>
-      <th scope="row">Type:</th>
+      <td>description</td>
+      <td></td>
       <td>string</td>
-    </tr>
-  </tbody>
-</table>
-
-<table class="feature-attribute-table">
-  <colgroup>
-    <col style="width: 35%;" />
-    <col style="width: 65%;" />
-  </colgroup>
-  <tbody>
-    <tr>
-      <th scope="row">Navn:</th>
-      <td><strong>description</strong></td>
-    </tr>
-    <tr>
-      <th scope="row">Multiplisitet:</th>
       <td>0..1</td>
-    </tr>
-    <tr>
-      <th scope="row">Type:</th>
-      <td>string</td>
     </tr>
   </tbody>
 </table>
