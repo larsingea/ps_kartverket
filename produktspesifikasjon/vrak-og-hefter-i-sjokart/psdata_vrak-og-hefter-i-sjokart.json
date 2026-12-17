@@ -84,14 +84,6 @@
       }
     ],
     "maintenance": "Daglig",
-    "extent": {
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2026-01-14",
-          "endPosition": "2026-11-18"
-        }
-      }
-    },
     "date": {
       "creation": "2026-01-14",
       "publication": "2026-01-14",
@@ -301,12 +293,31 @@
           }
         ]
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: vrak-uml",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml/schema/jsonschema/INPUT/vrakuml/vrak-uml.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-11-22",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -324,13 +335,17 @@
   },
   "additionalReferences": [
     {
+      "title": "Hjelp",
+      "href": "https://kartverket.no/api-og-data"
+    },
+    {
       "title": "Produktark",
       "href": "https://register.geonorge.no/produktark/vrak-og-hefter-i-sjøkart"
     }
   ],
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
-    "om_produktet": 211,
+    "om_spesifikasjonen": 7,
+    "om_produktet": 209,
     "formaal": 34,
     "bruksomraade": 95,
     "omfang": 24,
@@ -340,10 +355,10 @@
     "datafangst_og_produksjon": 81,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 65,
+    "leveranse": 73,
     "metadata": 13,
-    "tilleggsinformasjon": 24,
-    "datamodell": 896
+    "tilleggsinformasjon": 26,
+    "datamodell": 949
   },
   "specificationContact": "Kartverket, [reisir@kartverket.no](mailto:reisir@kartverket.no)"
 }

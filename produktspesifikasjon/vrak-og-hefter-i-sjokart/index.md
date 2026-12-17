@@ -1,6 +1,6 @@
 ---
 title: "Vrak og hefter i sjøkart"
-updated: "2026-09-24"
+updated: "2026-12-17"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -21,22 +21,18 @@ Datasettet forvaltes kontinuerlig og publiseres av Kartverket.*
 
 **Emnekategorier:** 
 
-**Tidsmessig utstrekning**:
 
-- **Tidsperiode**:
-  - **Fra**: 2026-01-14
-  - **Til**: 2026-11-18
 
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2026-01-14<br>
-> **Endret dato:** 2026-11-18<br>
+> **Opprettet dato:** 24.09.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [reisir@kartverket.no](mailto:reisir@kartverket.no)
 
-## Om produktet Vrak og hefter i sjøkart
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -157,6 +153,7 @@ Vrak og hefter i sjøkart er ikke systematisk innsamlet og det kan være feil og
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/VrakogHefterSjokart_AtomFeedGPKG.xml) | W3C:AtomFeed | GPKG | fylkesvis, kommunevis, landsfiler |
 | Vrak og hefter i sjøkart (WMS) | [Lenke](https://wms.geonorge.no/skwms1/wms.vrak_hefter?version=1.3.0&service=wms&request=getcapabilities) | WMS-tjeneste | WMS |  |
 | GeoPackage: vrak-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml/vrak-uml.gpkg) | Nedlasting | GPKG |  |
+| JSON Schema: vrak-uml | [Lenke](https://raw.githubusercontent.com/larsingea/ps_kartverket/main/produktspesifikasjon/vrak-og-hefter-i-sjokart/vrak-uml/schema/jsonschema/INPUT/vrakuml/vrak-uml.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
@@ -164,7 +161,7 @@ Vrak og hefter i sjøkart er ikke systematisk innsamlet og det kan være feil og
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-11-22
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
@@ -187,4 +184,5 @@ Vrak og hefter i sjøkart er ikke systematisk innsamlet og det kan være feil og
 
 Trenger du hjelp til å laste ned og ta i bruk Kartverkets data og tjenester? På kartverket.no finner du tips og veiledninger.
 
+- **Hjelp:** [https://kartverket.no/api-og-data](https://kartverket.no/api-og-data)
 - **Produktark:** [https://register.geonorge.no/produktark/vrak-og-hefter-i-sjøkart](https://register.geonorge.no/produktark/vrak-og-hefter-i-sjøkart)

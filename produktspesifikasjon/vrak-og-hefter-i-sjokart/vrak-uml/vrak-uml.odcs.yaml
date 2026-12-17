@@ -1,0 +1,479 @@
+# Open Data Contract Standard (ODCS) v3.1.0 — generert fra datamodellen.
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:odcs:vrak-og-hefter-i-sj-kart-vrak-uml:1.0.0
+version: 1.0.0
+status: active
+name: Vrak og hefter i sjøkart - Vrak_UML
+tags:
+- Vrak
+- Hefte
+- Forurenset sjøbunn
+- Uren sjøbunn
+- HefteUrenBunn
+- Arealbruk
+- Nautisk informasjon
+- Det offentlige kartgrunnlaget
+- geodataloven
+- Kyst og fiskeri
+- Plan
+- Samfunnssikkerhet
+- Forurensning
+- Vrakgrense
+- vraktype
+- vertikalDatum
+- hefteUrenBunntype
+- Åpne data
+- Ugradert
+price:
+  priceAmount: 0
+  priceUnit: dataset
+description:
+  usage: Ingen bruksbegrensinger.
+  limitations: Åpne data. Lisens. Ugradert
+  purpose: Vrak og hefter i sjøkart er opprettet og holdes kontinuerlig oppdatert
+    for å understøtte produksjonen av navigasjonsprodukt for å unngå skade på vraket,
+    på fiskeutstyr, eller være til hinder for ankring og andre bunnnaktiviteter.
+authoritativeDefinitions:
+- url: https://data.geonorge.no/sosi/forurensning/vrak_og_hefter_sjokart
+  type: businessDefinition
+  description: Produktets identifikator
+- url: https://kartkatalog.geonorge.no/metadata/a5821b74-096d-4923-aa3c-387cfa0e6218
+  type: businessDefinition
+  description: Metadata i Kartkatalogen
+- url: https://kartverket.no/api-og-data
+  type: businessDefinition
+  description: Hjelp
+- url: https://register.geonorge.no/produktark/vrak-og-hefter-i-sjøkart
+  type: businessDefinition
+  description: Produktark
+- url: https://register.geonorge.no/tegneregler/vrak-og-hefter-i-sjøkart
+  type: implementation
+  description: Tegneregler
+team:
+  members:
+  - username: reisir@kartverket.no
+    name: Siri Reimers
+    description: Kartverket
+    role: owner
+  - username: kundesenter@kartverket.no
+    name: Kundesenter
+    description: Kartverket
+    role: pointOfContact, publisher
+support:
+- channel: Kartverket
+  tool: email
+  url: mailto:reisir@kartverket.no
+  scope: issues
+  description: Kontaktpunkt hos Kartverket
+slaProperties:
+- property: frequency
+  value: Daglig
+  driver: operational
+  description: Kontinuerlig oppdatert
+customProperties:
+- property: license
+  value: Creative Commons BY 4.0 (CC BY 4.0)
+- property: licenseUrl
+  value: https://creativecommons.org/licenses/by/4.0/
+- property: accessConstraints
+  value: Åpne data
+- property: useConstraints
+  value: Lisens
+- property: useLimitations
+  value: Ingen bruksbegrensinger.
+- property: classification
+  value: Ugradert
+- property: equivalentScale
+  value: 1:1 000 - 1:800 000
+- property: spatialRepresentationType
+  value: Vektor
+- property: language
+  value: nor
+- property: maintenanceAndUpdateStatement
+  value: Kontinuerlig oppdatert
+servers:
+- server: geonorge-nedlastning
+  type: api
+  location: https://nedlasting.geonorge.no/api/capabilities/a5821b74-096d-4923-aa3c-387cfa0e6218
+  description: Geonorge nedlastning - FGDB, GML, GPKG
+- server: atom-feed
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/VrakogHefterSjokart_AtomFeedFGDB.xml
+  description: Atom Feed - FGDB
+- server: atom-feed-gml
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/VrakogHefterSjokart_AtomFeedGML.xml
+  description: Atom Feed - GML
+- server: atom-feed-gpkg
+  type: api
+  location: http://nedlasting.geonorge.no/geonorge/ATOM-feeds/VrakogHefterSjokart_AtomFeedGPKG.xml
+  description: Atom Feed - GPKG
+- server: vrak-og-hefter-i-sj-kart-wms
+  type: api
+  location: https://wms.geonorge.no/skwms1/wms.vrak_hefter?version=1.3.0&service=wms&request=getcapabilities
+  description: Vrak og hefter i sjøkart (WMS) - WMS
+schema:
+- name: Vrakgrense
+  physicalName: vrakgrense
+  logicalType: object
+  physicalType: table
+  description: 'avgrensning av rest av fartøy som har strandet eller sunket og er
+    etterlatt i ubrukbar tilstand
+
+    Delimitation of remains of vessel which has run aground or sunk and has been abandoned
+    in useless condition'
+  customProperties:
+  - property: sosiObjektType
+    value: Vrakgrense
+  properties:
+  - name: grense
+    logicalType: object
+    physicalType: geometry(LineString)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: LineString
+- name: Vrak
+  physicalName: vrak
+  logicalType: object
+  physicalType: table
+  description: 'de ødelagte restene av et strandet eller senket fartøy som har blitt
+    gjort ubrukelig.
+
+    The ruined remains of a stranded or sunken vessel which has been rendered useless.'
+  customProperties:
+  - property: sosiObjektType
+    value: Vrak
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  - property: associations
+    value:
+    - role: avgrensesAvVrakgrense
+      target: Vrakgrense
+      cardinality: 0..*
+  properties:
+  - name: identifikasjon
+    logicalType: object
+    properties:
+    - name: lokalId
+      logicalType: string
+      description: 'lokal identifikator, tildelt av dataleverendør/dataforvalter.
+        Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter
+        har samme identifikator.
+
+
+        NOTE: Det er data leverendørens ansvar å sørge for at denne lokale identifikatoren
+        er unik innenfor navnerommet.'
+      required: true
+    - name: navnerom
+      logicalType: string
+      description: 'navnerom som unikt identifiserer datakilden til objektet, starter
+        med to bokstavs kode jfr ISO 3166. Benytter understreking  ("_") dersom data
+        produsenten ikke er assosiert med bare et land.
+
+
+        NOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar
+        for de unike identifikatorene og vil registreres i "INSPIRE external  Object
+        Identifier Namespaces Register"
+
+
+        Eksempel: NO for Norge.'
+      required: true
+    description: unik identifikasjon av et objekt
+    required: true
+  - name: førsteDatafangstdato
+    logicalType: timestamp
+    description: 'dato når data ble registrert/observert/målt første gang, som utgangspunkt
+      for første digitalisering
+
+
+      Merknad:
+
+      førsteDatafangstdato brukes hvis det er av interesse å forvalte informasjon
+      om når en ble klar over objektet. Dette kan for eksempel gjelde datoen for første
+      flybilde som var utgangspunkt for registrering i en database.'
+  - name: oppdateringsdato
+    logicalType: timestamp
+    description: 'dato for siste endring på objektetdataene
+
+
+      Merknad:
+
+      Oppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert
+      kan bufres en kortere eller lengre periode før disse legges inn i datasystemet
+      (databasen).
+
+
+      -Definition-
+
+      Date and time at which this version of the spatial object was inserted or changed
+      in the spatial data set.'
+    required: true
+  - name: datauttaksdato
+    logicalType: timestamp
+    description: 'dato for uttak fra en database
+
+
+      Merknad:
+
+      Skiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase
+      eller en kopidatabase.'
+    required: true
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: målemetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/generelle-konsepter/4.5/m%C3%A5lemetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Målemetode
+      - property: asDictionary
+        value: 'true'
+      description: metode for måling i grunnriss (x,y), og høyde (z) når metoden er
+        den samme som ved måling i grunnriss
+      required: true
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'punktstandardavviket i grunnriss for punkter samt tverravvik for
+        linjer
+
+
+        Merknad:
+
+        Oppgitt i cm'
+    description: 'beskrivelse av kvaliteten på stedfestingen
+
+
+      Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.'
+  - name: område
+    logicalType: object
+    physicalType: geometry(Surface)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Surface
+  - name: posisjon
+    logicalType: object
+    physicalType: geometry(Point)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Point
+  - name: vraktype
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/temadata/maritim-infrastruktur/vraktype
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: Vraktype
+    - property: asDictionary
+      value: 'true'
+    description: 'kategori vrak.
+
+      The category of the wreck.  Note:  S-57 CATWRK'
+  - name: dybde
+    logicalType: number
+    description: 'loddrett avstand fra et gitt referansenivå ned til bunnen eller
+      annet objekt.
+
+      Vertical distance from a given reference level down to the bottom or another
+      object.'
+  - name: vertikalDatum
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/temadata/maritim-infrastruktur/vertikal-datum
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VertikalDatum
+    - property: asDictionary
+      value: 'true'
+    description: 'vertikal referanse brukes til å spesifisere referansenivået for
+      både høyder og dybder .
+
+      Vertical datum is used to specify the datum to which both heights (vertical
+      datum) and soundings (sounding datum) are referred.'
+  - name: objektnavnEngelsk
+    logicalType: string
+    description: 'vrakets navn på engelsk
+
+      The name of the wreck in English'
+  - name: objektnavnNorsk
+    logicalType: string
+    description: 'vrakets navn på norsk
+
+      The name of the wreck in Norwegian'
+- name: HefteUrenBunn
+  physicalName: hefteurenbunn
+  logicalType: object
+  physicalType: table
+  description: 'i marin navigasjon, alt som hindrer eller forhindrer bevegelse, spesielt
+    alt som truer eller hindrer passasje av et fartøy. Begrepet brukes vanligvis for
+    å referere til en isolert fare for navigering
+
+
+    In marine navigation, anything that hinders or impedes movement, particularly
+    anything that endangers or prevents the safe passage of a vessel. The term is
+    usually used to refer to an isolated danger to navigation'
+  customProperties:
+  - property: sosiObjektType
+    value: HefteUrenBunn
+  - property: inheritsFrom
+    value: Fellesegenskaper
+  properties:
+  - name: identifikasjon
+    logicalType: object
+    properties:
+    - name: lokalId
+      logicalType: string
+      description: 'lokal identifikator, tildelt av dataleverendør/dataforvalter.
+        Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter
+        har samme identifikator.
+
+
+        NOTE: Det er data leverendørens ansvar å sørge for at denne lokale identifikatoren
+        er unik innenfor navnerommet.'
+      required: true
+    - name: navnerom
+      logicalType: string
+      description: 'navnerom som unikt identifiserer datakilden til objektet, starter
+        med to bokstavs kode jfr ISO 3166. Benytter understreking  ("_") dersom data
+        produsenten ikke er assosiert med bare et land.
+
+
+        NOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar
+        for de unike identifikatorene og vil registreres i "INSPIRE external  Object
+        Identifier Namespaces Register"
+
+
+        Eksempel: NO for Norge.'
+      required: true
+    description: unik identifikasjon av et objekt
+    required: true
+  - name: førsteDatafangstdato
+    logicalType: timestamp
+    description: 'dato når data ble registrert/observert/målt første gang, som utgangspunkt
+      for første digitalisering
+
+
+      Merknad:
+
+      førsteDatafangstdato brukes hvis det er av interesse å forvalte informasjon
+      om når en ble klar over objektet. Dette kan for eksempel gjelde datoen for første
+      flybilde som var utgangspunkt for registrering i en database.'
+  - name: oppdateringsdato
+    logicalType: timestamp
+    description: 'dato for siste endring på objektetdataene
+
+
+      Merknad:
+
+      Oppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert
+      kan bufres en kortere eller lengre periode før disse legges inn i datasystemet
+      (databasen).
+
+
+      -Definition-
+
+      Date and time at which this version of the spatial object was inserted or changed
+      in the spatial data set.'
+    required: true
+  - name: datauttaksdato
+    logicalType: timestamp
+    description: 'dato for uttak fra en database
+
+
+      Merknad:
+
+      Skiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase
+      eller en kopidatabase.'
+    required: true
+  - name: kvalitet
+    logicalType: object
+    properties:
+    - name: målemetode
+      logicalType: string
+      authoritativeDefinitions:
+      - url: https://register.geonorge.no/sosi-kodelister/generelle-konsepter/4.5/m%C3%A5lemetode
+        type: businessDefinition
+      customProperties:
+      - property: sosiCodeList
+        value: Målemetode
+      - property: asDictionary
+        value: 'true'
+      description: metode for måling i grunnriss (x,y), og høyde (z) når metoden er
+        den samme som ved måling i grunnriss
+      required: true
+    - name: nøyaktighet
+      logicalType: integer
+      description: 'punktstandardavviket i grunnriss for punkter samt tverravvik for
+        linjer
+
+
+        Merknad:
+
+        Oppgitt i cm'
+    description: 'beskrivelse av kvaliteten på stedfestingen
+
+
+      Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.'
+  - name: posisjon
+    logicalType: object
+    physicalType: geometry(Point)
+    required: true
+    customProperties:
+    - property: geometryType
+      value: Point
+  - name: hefteUrenBunntype
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/temadata/maritim-infrastruktur/hefte-uren-bunn-type
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: HefteUrenBunntype
+    - property: asDictionary
+      value: 'true'
+    description: 'klassifisering av uren bunn.
+
+      Category of obstruction.'
+  - name: dybde
+    logicalType: number
+    description: 'loddrett avstand fra et gitt referansenivå ned til bunnen eller
+      annet objekt
+
+
+      -- Definition --
+
+      vertical distance from a given reference level down to the bottom or another
+      object??'
+  - name: vertikalDatum
+    logicalType: string
+    authoritativeDefinitions:
+    - url: https://register.geonorge.no/sosi-kodelister/temadata/maritim-infrastruktur/vertikal-datum
+      type: businessDefinition
+    customProperties:
+    - property: sosiCodeList
+      value: VertikalDatum
+    - property: asDictionary
+      value: 'true'
+    description: 'vertikal referanse brukes til å spesifisere referansenivået for
+      både høyder og dybder .
+
+      Vertical datum is used to specify the datum to which both heights (vertical
+      datum) and soundings (sounding datum) are referred.'
+  - name: objektnavnEngelsk
+    logicalType: string
+    description: 'heftets navn på engelsk
+
+      The name of the obstruction in English'
+  - name: objektnavnNorsk
+    logicalType: string
+    description: 'heftets navn på norsk
+
+      The name of the obstruction in Norwegian'
