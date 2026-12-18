@@ -1,0 +1,459 @@
+{
+  "$comment": "JSON Schema document created by ShapeChange - https://shapechange.net/",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/matrikkelen-adresse/adresser-fra-datamodell/adresserfradatamodell/adresser-fra-datamodell.json",
+  "definitions": {
+    "Adresse": {
+      "description": "Matrikkelforskriften § 2d definerer den offisielle adressen som den fullstendige adressen for en\nbygning, bygningsendring, bruksenhet, eiendom eller annet objekt som er registrert med adresse i matrikkelen.\nI den offisielle adressen vil bruksenhetsnummer (for bolig eller annen bruksenhet) inngå når dette er nødvendig for å oppnå unik adresse.\n\nMerknad: Adresse realiseres enten som Vegadresse eller Matrikkeladresse",
+      "allOf": [
+        {
+          "$ref": "#/definitions/SOSI_Objekt-Adresse"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/Point.json"
+            },
+            "adresseTekst": {
+              "description": "\u003cfont color\u003d\"#0f0f0f\"\u003eDel av offisiell adresse, men uten bruksenhetsnummer for adresser som ligger til bruksenheter/boliger\u003c/font\u003e\n\nVegadresse:\n\u003cev adressetilleggsnavn\u003e, \u003cadressenavn\u003e \u003cnummer\u003e\u003cev bokstav\u003e\nev\u003d hvis fins. Hvis ikke skal formateringstegn utgå foran/bak.\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#0f0f0f\"\u003eMatrikkeladresse:\u003c/font\u003e\n\u003cev adressetilleggsnavn\u003e, \u003cgardsnummer\u003e/\u003cbruksnummer\u003e/\u003cev festenummer\u003e-\u003cev undernummer\u003e\nev\u003d hvis fins. Hvis ikke skal formateringstegn utgå foran/bak.\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#0f0f0f\"\u003eEksempel:  \u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\"Storgata 2B\" eller \"123/4-2\"\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003eDer det i tillegg er adressetilleggsnavn:\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\"Haugen, Storgata 2B\" eller \"Midtgard, 123/4-2\"\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003eMerknad:\nAdressene er unike innenfor en kommune.",
+              "type": "string"
+            },
+            "adresseTekstUtenAdressetilleggsnavn": {
+              "description": "\u003cfont color\u003d\"#0f0f0f\"\u003eDel av offisiell adresse, men uten bruksenhetsnummer for adresser som ligger til bruksenheter/boliger, - og uten eventuelle adressetilleggsnavn\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003eVegadresse:\n\u003cadressenavn\u003e \u003cnummer\u003e\u003cev bokstav\u003e\nev\u003d hvis fins. Hvis ikke skal formateringstegn utgå foran/bak.\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#0f0f0f\"\u003eMatrikkeladresse:\u003c/font\u003e\n\u003cgardsnummer\u003e/\u003cbruksnummer\u003e/\u003cev festenummer\u003e-\u003cev undernummer\u003e\nev\u003d hvis fins. Hvis ikke skal formateringstegn utgå foran/bak.\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#0f0f0f\"\u003eEksempel: \u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\"Fjellvegen 2B\" eller \"12/4\"\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\"Storgata 3\" eller \"12/5/3-2\"\u003c/font\u003e",
+              "type": "string"
+            },
+            "adressetilleggsnavn": {
+              "description": "\u003cfont color\u003d\"#0f0f0f\"\u003eNedarvet bruksnavn, navn på en institusjon eller bygning eller grend brukt som del av den offisielle adressen\u003c/font\u003e\n\u003cfont color\u003d\"#0f0f0f\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#0f0f0f\"\u003eMerknad:\u003c/font\u003e\nEier kan kreve og kommunen kan tildele adressetilleggsnavn til en offisiell adresse etter vilkår i matrikkelforskriften § 54  og § 55. Hvilken regel den er tildelt etter skal registreres i matrikkelen (adressetilleggsnavnkilde)",
+              "type": "string"
+            },
+            "adressetilleggsnavnKilde": {
+              "description": "opprinnelsen til adressetilleggsnavnet (§§ 54 og 55 i matrikkelforskriften)",
+              "$ref": "#/definitions/AdressetilleggsnavnKildeKode"
+            },
+            "atkomstId": {
+              "description": "Kobling til atkomst i Matrikkelen (Atkomstens lokalId i matrikkelsystemet)",
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "bruksenhetsnummerTekst": {
+              "description": "Del av offisiell adresse (bruksenhetsnummer) til en bruksenhet, f.eks en leilighet i flerboligbygg.\n\nMerknad:\nBokstaven og de to første tallene angir hvilken etasje leiligheten ligger i, og de to siste angir leilighetens nummer i etasjen, regnet fra venstre mot høyre.\n\u003cetasjeplan\u003e\u003cetasjenummer\u003e\u003clopenummer\u003e\nEksempel: \"H0102\", \"K0101\"",
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "grunnkrets": {
+              "description": "adressens knytning til grunnkrets. Grunnkrets er den minste geografiske enhet det blir beregnet statistikk på\n\nMerknad:\nEn kommune er delt inn i flere grunnkretser.",
+              "$ref": "#/definitions/GrunnkretsId"
+            },
+            "kommunenavn": {
+              "description": "navn (norsk) på en kommune",
+              "type": "string"
+            },
+            "kommunenummer": {
+              "description": "nummerering av kommunen i henhold til Statistisk sentralbyrå sin offisielle liste\n\nMerknad: Det presiseres at kommunenummer alltid skal ha 4 siffer, dvs. eventuelt med ledende null.",
+              "$ref": "#/definitions/Kommunenummer"
+            },
+            "matrikkelnummerAdresse": {
+              "description": "entydig identifisering av matrikkelenhet innen kommune, definert i matrikkelforskrift § 7e\n\nMerknad (teknisk): Hentes fra adresse (link til matrikkelenhet fra adresse i matrikkelen)",
+              "$ref": "#/definitions/Matrikkelnummer"
+            },
+            "postnummerområde": {
+              "description": "adressens knytning til postnummerområde, geografisk område med felles postnummer, og en underinndeling av postområde",
+              "$ref": "#/definitions/PostnummerområdeId"
+            },
+            "sokn": {
+              "description": "adressens kobling til sokn, den minste geistlige enheten og bestyres av en sokneprest\n\nMerknad:\nFolket som er medlem i Den norske kirke og bosatt innenfor et sokn betegnes som menighet.",
+              "$ref": "#/definitions/SokneId"
+            },
+            "tettsted": {
+              "description": "adressens tilknytning til tettsted, område hvor det bor minst 200 personer, og avstanden mellom husene normalt ikke overstiger 50 meter (SSB)\n\nMerknad:\nHussamlinger som naturlig  hører med til tettstedet, tas med inntil en avstand på 400 meter fra tettstedskjernen.",
+              "$ref": "#/definitions/TettstedId"
+            },
+            "uuidAdresse": {
+              "description": "Objektidentifikator realisert som UUID forvaltet av matrikkelsystemet",
+              "type": "string"
+            },
+            "valgkrets": {
+              "description": "adressens knytning til valgkrets, valgkretsene har som formål å være en hensiktsmessig inndeling av kommuner ved valg, bl.a. for at velgerne ikke skal få for stor avstand til valglokalet\n\nMerknad: Inndelingen skal ivareta administrative formål, men har også i en viss grad blitt nyttet til å samle inn statistikk for planleggingsformål.",
+              "$ref": "#/definitions/ValgkretsId"
+            },
+            "uuidAtkomst": {
+              "description": "Kobling til atkomst i Matrikkelen (Atkomstens id realisert som UUID i matrikkelsystemet)\n\nMerknad:\nUUID på Atkomst er ikke innført i Matrikkelen, men vil komme",
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "atkomstpunkt": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "adresseTekst",
+            "adresseTekstUtenAdressetilleggsnavn",
+            "grunnkrets",
+            "kommunenavn",
+            "kommunenummer",
+            "matrikkelnummerAdresse",
+            "postnummerområde",
+            "sokn",
+            "uuidAdresse",
+            "valgkrets"
+          ]
+        }
+      ]
+    },
+    "AdressetilleggsnavnKildeKode": {
+      "description": "Kodeliste over opphav til adressetilleggsnavn, som også er årsaken til at de er registrert i matrikkelen.",
+      "type": "string",
+      "format": "uri"
+    },
+    "Atkomst": {
+      "description": "punkt som angir atkomst fra vegnett til en adresse.\nKommunen skal tillegge atkomstpunkt (koordinater) til adressen når det er nødvendig for å få klarere og mer entydige adresser.\nDet er 3 lovlige alternativer for registrering av atkomst(er) på adresse:\n1. Ingen atkomst registrert\n2. Atkomst\n3. AtkomstSommer og AtkomstVinter (hvis AtkomstSommer er registrert må også AtkomstVinter registreres og omvendt)\n\nMerknad: Atkomstpunktene kan ligge i en annen kommune enn adressepunktet",
+      "allOf": [
+        {
+          "$ref": "#/definitions/SOSI_Objekt-AdresseAtkomst"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "geometry": {
+              "$ref": "https://geojson.org/schema/Point.json"
+            },
+            "typeAtkomst": {
+              "description": "om atkomstpunktet er en generell atkomst uavhengig av årstid eller om det er en sommeratkomst eller vinteratkomst",
+              "$ref": "#/definitions/TypeAtkomst"
+            },
+            "adresseId": {
+              "description": "Kobling til adresse i Matrikkelen (Adressens lokalId i matrikkelsystemet)",
+              "type": "string"
+            },
+            "uuidAtkomst": {
+              "description": "Objektidentifikator realisert som UUID, forvaltet av matrikkelsystemet\n\nMerknad:\nUUID på Atkomst er ikke innført i Matrikkelen, men vil komme",
+              "type": "string"
+            },
+            "uuidAdresse": {
+              "description": "Kobling til adresse i Matrikkelen (Adressens id i matrikkelsystemet realisert som UUID)",
+              "type": "string"
+            }
+          },
+          "required": [
+            "adresseId",
+            "typeAtkomst",
+            "uuidAdresse"
+          ]
+        }
+      ]
+    },
+    "GrunnkretsId": {
+      "description": "unik identifikasjon av en grunnkrets i form av en 8-sifret kode eller et navn",
+      "type": "object",
+      "properties": {
+        "grunnkretsnummer": {
+          "description": "består av 8 siffer, hvor de fire første er kommunenummer, de to neste er delområdenummer og de to siste angir grunnkrets\n\nMerknad:\nDet skal benyttes ledende nuller.\n\nGrunnkretskatalogen utgis og ajourføres av SSB, og er den offisielle listen over grunnkretser.",
+          "type": "string"
+        },
+        "grunnkretsnavn": {
+          "description": "offisielt navn fra grunnkretskatalogen til SSB",
+          "type": "string"
+        }
+      },
+      "required": [
+        "grunnkretsnummer"
+      ]
+    },
+    "IdentifikasjonAdresse": {
+      "description": "Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.\n\nNOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nNOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid.",
+      "type": "object",
+      "properties": {
+        "adresseId": {
+          "description": "lokal identifikator, tildelt av dataleverendør/dataforvalter. Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter har samme identifikator.\n\nNOTE: Det er data-leverendørens ansvar å sørge for at denne lokale identifikatoren er unik innenfor navnerommet.",
+          "type": "string"
+        },
+        "navnerom": {
+          "description": "navnerom som unikt identifiserer datakilden til objektet, starter med to bokstavs kode jfr ISO 3166. Benytter understreking  (\"_\") dersom data produsenten ikke er assosiert med bare et land.\n\nNOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og vil registreres i \"INSPIRE external  Object Identifier Namespaces Register\"\n\nEksempel: NO for Norge.",
+          "type": "string"
+        },
+        "versjonId": {
+          "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans), maksimum lengde på 25 karakterers. Dersom spesifikasjonen av et geografisk objekt med en identifikasjon inkludererer livsløpssyklusinformasjon, benyttes denne versjonId for å skille mellom ulike versjoner av samme objekt. versjonId er en unik  identifikasjon av versjonen.\n\nNOTE Maksimum lengde er valgt for å tillate tidsregistrering i henhold til  ISO 8601, slik som  \"2007-02-12T12:12:12+05:30\" som versjonId.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "adresseId",
+        "navnerom"
+      ]
+    },
+    "IdentifikasjonAtkomst": {
+      "description": "Unik identifikasjon av et objekt, ivaretatt av den ansvarlige produsent/forvalter, som kan benyttes av eksterne applikasjoner som referanse til objektet.\n\nNOTE1 Denne eksterne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nNOTE 2 Denne unike identifikatoren vil ikke endres i løpet av objektets levetid.",
+      "type": "object",
+      "properties": {
+        "atkomstId": {
+          "description": "lokal identifikator, tildelt av dataleverendør/dataforvalter. Den lokale identifikatoren er unik innenfor navnerommet, ingen andre objekter har samme identifikator.\n\nNOTE: Det er data leverendørens ansvar å sørge for at denne lokale identifikatoren er unik innenfor navnerommet.",
+          "type": "string"
+        },
+        "navnerom": {
+          "description": "navnerom som unikt identifiserer datakilden til objektet, starter med to bokstavs kode jfr ISO 3166. Benytter understreking  (\"_\") dersom data produsenten ikke er assosiert med bare et land.\n\nNOTE 1 : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og vil registreres i \"INSPIRE external  Object Identifier Namespaces Register\"\n\nEksempel: NO for Norge.",
+          "type": "string"
+        },
+        "versjonId": {
+          "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans), maksimum lengde på 25 karakterers. Dersom spesifikasjonen av et geografisk objekt med en identifikasjon inkludererer livsløpssyklusinformasjon, benyttes denne versjonId for å skille mellom ulike versjoner av samme objekt. versjonId er en unik  identifikasjon av versjonen.\n\nNOTE Maksimum lengde er valgt for å tillate tidsregistrering i henhold til  ISO 8601, slik som  \"2007-02-12T12:12:12+05:30\" som versjonId.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "atkomstId",
+        "navnerom"
+      ]
+    },
+    "Kommunenummer": {
+      "description": "nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre\nMerknad: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+      "codelist": "http://skjema.geonorge.no/SOSI/kodeliste/AdmEnheter/2020/Kommunenummer",
+      "type": "string",
+      "format": "uri"
+    },
+    "Matrikkeladresse": {
+      "description": "offisiell adresse i form av et gårds- og bruksnummer og eventuelt et festenummer, eventuelt også et undernummer (Matrikkelforskriften § 2j)\n\nMerknad:\nMatrikkeladresse er adresseidentifikasjon i et område der det ikke er tildelt vegadresse.\n\nMerknad2: Eventuelle bruksenhetsnummer som del av offisiell adresse kan ligge som egenskaper til matrikkeladressen\n\nMerknad3: Seksjonsnummer er ikke en del av den logiske identen for matrikkeladresse, - se egenskapen adressetekst.",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Adresse"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "undernummer": {
+              "description": "Fortløpende nummerering av matrikkeladresser med samme gårds-, bruks- og festenummer.",
+              "type": "integer"
+            }
+          }
+        }
+      ]
+    },
+    "Matrikkelnummer": {
+      "description": "Entydig identifisering av matrikkelenhet innen kommune, definert i matrikkelforskrift § 7.\n\nMatrikkelnummeret for grunneiendom, anleggseiendom og jordsameie skal bestå av et gårdsnummer og et bruksnummer. Bruksnummeret inngår i en fortløpende nummerering innenfor gårdsnummeret.\n\nMatrikkelnummer for festegrunn skal bestå av gårdsnummer, bruksnummer og festenummer. Festenummeret inngår i en fortløpende nummerering av festegrunn på vedkommende grunneiendom eller jordsameie.\n\nMatrikkelnummer for eierseksjon skal bestå av gårdsnummer, bruksnummer og seksjonsnummer. Dersom eierseksjonen ligg på festegrunn, skal festenummeret være en del av matrikkelnummeret. Seksjonsnummeret inngår i en fortløpende nummerering av eierseksjonene på vedkommende grunneiendom, anleggseiendom eller festegrunn.",
+      "type": "object",
+      "properties": {
+        "kommunenummer": {
+          "description": "nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste\n\nMerknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.",
+          "$ref": "#/definitions/Kommunenummer"
+        },
+        "gardsnummer": {
+          "description": "En kommune er delt inn i flere gårder, og alle matrikkelenheter ligger på en gårdsenhet. Gårdsnummer er nummeret på en gårdsenhet i matrikkelen og er unikt innenfor hver kommune. Forkortelsen er gnr",
+          "type": "integer"
+        },
+        "bruksnummer": {
+          "description": "Hver gård er delt opp i et eller flere bruk. Neste ledige bruksnummer innen et gårdsnummer tildeles automatisk. Forkortelsen er bnr",
+          "type": "integer"
+        },
+        "festenummer": {
+          "description": "Fortløpende nummerering av fester under gårdsnummer/bruksnummer. Forkortelsen er fnr",
+          "type": "integer"
+        },
+        "seksjonsnummer": {
+          "description": "Fortløpende nummerering av seksjoner under gårdsnummer/bruksnummer og eventuelt festenummer.",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "bruksnummer",
+        "gardsnummer",
+        "kommunenummer"
+      ]
+    },
+    "PostnummerområdeId": {
+      "description": "unik identifikasjon av et postnummerområde i form av en kode eller et navn",
+      "type": "object",
+      "properties": {
+        "postnummer": {
+          "description": "firesifret kode som identifiserer et postnummerområde\n\nMerknad: Det første sifferet angir postsone, de to første sifrene angir postregion, de tre første sifrene angir postområde og alle fire sifrene angir postnummerområde/poststed.",
+          "type": "string"
+        },
+        "poststed": {
+          "description": "navn på poststed i henhold til Postens egne lister",
+          "type": "string"
+        }
+      },
+      "required": [
+        "postnummer"
+      ]
+    },
+    "SOSI_Objekt-Adresse": {
+      "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper\n\nMerknad:\nSpesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "identifikasjonAdresse": {
+          "description": "unik identifikasjon av et objekt",
+          "$ref": "#/definitions/IdentifikasjonAdresse"
+        },
+        "oppdateringsdato": {
+          "description": "dato for siste endring på objektetdataene\n\nMerknad:\nOppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).\n\n-Definition-\nDate and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+          "type": "string",
+          "format": "date"
+        },
+        "datauttaksdato": {
+          "description": "dato for uttak fra en database\n\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+          "type": "string",
+          "format": "date"
+        },
+        "stedfestingVerifisert": {
+          "description": "angivelse om stedfestingen (koordinatene) er  kontrollert  og funnet i orden (verifisert)",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "@type",
+        "identifikasjonAdresse",
+        "oppdateringsdato",
+        "stedfestingVerifisert"
+      ]
+    },
+    "SOSI_Objekt-AdresseAtkomst": {
+      "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper\n\nMerknad:\nSpesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "identifikasjonAtkomst": {
+          "description": "unik identifikasjon av et objekt",
+          "$ref": "#/definitions/IdentifikasjonAtkomst"
+        },
+        "oppdateringsdato": {
+          "description": "dato for siste endring på objektetdataene\n\nMerknad:\nOppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).\n\n-Definition-\nDate and time at which this version of the spatial object was inserted or changed in the spatial data set.",
+          "type": "string",
+          "format": "date"
+        },
+        "datauttaksdato": {
+          "description": "dato for uttak fra en database\n\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+          "type": "string",
+          "format": "date"
+        },
+        "opphav": {
+          "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\n\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+          "type": "string"
+        }
+      },
+      "required": [
+        "@type",
+        "identifikasjonAtkomst",
+        "oppdateringsdato",
+        "opphav"
+      ]
+    },
+    "SokneId": {
+      "description": "unik identifikasjon av et sokn",
+      "type": "object",
+      "properties": {
+        "soknenummer": {
+          "description": "unik identifikasjon av et sokn i form av 8-sifre\n\nMerknad:\nDe to første siffer står for bispedømme, to neste for prosti, to neste for prestegjeld (utgått, men inngår i nummerering) og to siste for sokn.",
+          "type": "string"
+        },
+        "organisasjonsnummer": {
+          "description": "entydig identifisering av foretak i Brønnøysundregisteret",
+          "type": "integer"
+        },
+        "soknenavn": {
+          "description": "navn på soknet",
+          "type": "string"
+        }
+      },
+      "required": [
+        "organisasjonsnummer"
+      ]
+    },
+    "TettstedId": {
+      "description": "unik identifikasjon av et tettsted i form av en 4-sifret kode eller et navn",
+      "type": "object",
+      "properties": {
+        "tettstednummer": {
+          "description": "består av en 4-sifret kode\n\nMerknad: Det skal benyttes ledende nuller.",
+          "type": "string"
+        },
+        "tettstednavn": {
+          "description": "navn på tettsted bestemt av SSB",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tettstednummer"
+      ]
+    },
+    "TypeAtkomst": {
+      "description": "ulike atkomster i forhold til årstid (f.eks ikke vinterbrøytede veger). Senere kan en tenke seg å utvide med atkomst vareleveranse osv",
+      "type": "string",
+      "format": "uri"
+    },
+    "ValgkretsId": {
+      "description": "unik identifikasjon av en valgkrets innenfor  en kommune i form av en kode eller et navn",
+      "type": "object",
+      "properties": {
+        "valgkretsnummer": {
+          "description": "løpenummer innenfor valgkretsens kommune",
+          "type": "string"
+        },
+        "valgkretsnavn": {
+          "description": "navn til valgkrets",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valgkretsnummer"
+      ]
+    },
+    "Vegadresse": {
+      "description": "Offisiell adresse i form av et adressenavn og et adressenummer (matrikkelforskriften § 2i).\n\nMerknad:\nVegadresser er enkeltadresser innen en \"veg\" (adresseområde) i en kommune. Vegadresse identifiseres innen kommunen ved adressekode, husnummer (nummer) og eventuelt bokstav\n\nMerknad2: Eventuelle bruksenhetsnummer som del av offisiell adresse kan ligge som egenskaper til Vegadressen",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Adresse"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "adressekode": {
+              "description": "Et nummer som entydig identifiserer adresserbare gater, veger, stier, plasser og områder som er ført i matrikkelen. For hvert adressenavn skal det således foreligge en adressekode, jf. matrikkelforskriften § 51.2.\nMerknad: Adressekode er unik innenfor kommunen\n\nMerknad (teknisk): Avledet fra Veg-objektet i matrikkelsystemet",
+              "type": "integer"
+            },
+            "adressenavn": {
+              "description": "Navn på gate, veg, sti, plass eller område som er ført i matrikkelen. (matrikkelforskriften § 2e)\n\nMerknad (teknisk): Avledet fra Veg-objektet",
+              "type": "string"
+            },
+            "bokstav": {
+              "description": "del av adressenummer (jfr Matrikkelforskrift § 2f).\n\nVed behov kan det i tillegg til tallet brukes en etterfølgende bokstav. Bokstav skal bare brukes for å unngå omnummerering i tidligere tildelte adresser. Bokstav skal gis i alfabetisk rekkefølge. (matrikkelforskrift § 52 tredje ledd).\n\nMerknad: Høyst en bokstav",
+              "type": "string"
+            },
+            "nummer": {
+              "description": "Del av adressenummer som er definert slik i matrikkelforskrift:\n\net nummer og en eventuell bokstav (husnummer) som entydig identifiserer eiendommer, anlegg, bygninger eller innganger til bygninger innenfor en adresserbar gate, veg, sti, plass eller område (Forskrift § 2f).",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "adressekode",
+            "adressenavn",
+            "nummer"
+          ]
+        }
+      ]
+    }
+  }
+}
