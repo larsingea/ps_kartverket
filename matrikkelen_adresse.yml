@@ -1,0 +1,11 @@
+metadataId: f7df7a18-b30f-4745-bd64-d0863812350c
+output_directory: produktspesifikasjon
+product_slug: matrikkelen_adresse
+updated: '2026-12-18'
+scopes:
+- name: Adresser fra datamodell
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/Matrikkelen-Adresse_20200501.xml
+  generator: xmi
+  description: Datamodellen er modellert i EA som UML
+  package: EAPK_6AE7E6F3_FDAC_4056_AD9C_523E7B507F52
+  package_name: Matrikkelen - Adresse
